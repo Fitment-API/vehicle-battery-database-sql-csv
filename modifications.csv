@@ -1,0 +1,1270 @@
+id,model_id,name,power_kw,power_hp,date_from,date_to,year_from,year_to,fuel_type,engine_cc,engine_liters,cylinders,body_type,drive_type,engine_codes,start_stop_type
+3556,1161,"2.0 Q4 (147 KW / 200 hp)",147,200,2016,2026,2016,2026,,,,,,,,"Yes (AGM/EFB)"
+3557,1161,"2.0 Q4 (949.Axa2A) (206 KW / 280 hp)",206,280,12/2016,2026,2016,2026,Petrol,1995,2.0,4,SUV,"All-wheel Drive","552 73 835, EC2","Yes (AGM/EFB)"
+3558,1161,"2.0 Q4 (949.Axf2A) (148 KW / 201 hp)",148,201,12/2016,2026,2016,2026,Petrol,1995,2.0,4,SUV,"All-wheel Drive","552 73 835","Yes (AGM/EFB)"
+3559,1161,"2.2 D (949.Axc1A) (132 KW / 180 hp)",132,180,12/2016,2026,2016,2026,Diesel,2143,2.2,4,SUV,"Rear-Wheel Drive","552 75 156","Yes (AGM/EFB)"
+3560,1161,"2.2 D (949.Axc1A) (140 KW / 190 hp)",140,190,08/2018,2026,2018,2026,Diesel,2143,2.2,4,SUV,"Rear-Wheel Drive","552 68 818, 552 84 529, 463 35 692","Yes (AGM/EFB)"
+3561,1161,"2.2 D (949.Axd1A) (110 KW / 150 hp)",110,150,12/2016,2026,2016,2026,Diesel,2143,2.2,4,SUV,"Rear-Wheel Drive","552 75 156","Yes (AGM/EFB)"
+3562,1161,"2.2 D (949.Axd1A) (118 KW / 160 hp)",118,160,08/2018,2026,2018,2026,Diesel,2143,2.2,4,SUV,"Rear-Wheel Drive","552 75 156, 463 35 692","Yes (AGM/EFB)"
+3563,1161,"2.2 D Q4 (949.Axb2A) (154 KW / 209 hp)",154,209,12/2016,2026,2016,2026,Diesel,2143,2.2,4,SUV,"All-wheel Drive","552 71 838, 552 84 529","Yes (AGM/EFB)"
+3564,1161,"2.2 D Q4 (949.Axe2A) (132 KW / 180 hp)",132,180,12/2016,2026,2016,2026,Diesel,2143,2.2,4,SUV,"All-wheel Drive","552 71 838","Yes (AGM/EFB)"
+3565,1161,"2.2 Jtdm Q4 (949.Axe2A) (140 KW / 190 hp)",140,190,08/2018,2026,2018,2026,Diesel,2143,2.2,4,SUV,"All-wheel Drive","552 68 818, 552 84 529, 463 35 692","Yes (AGM/EFB)"
+3566,1161,"2.9 (375 KW / 510 hp)",375,510,2016,2026,2016,2026,,,,,,,,"Yes (AGM/EFB)"
+3567,1161,"2.9 Q4 (949.Axg2A, 949.Axh2A, 949.Axs2A) (375 KW / 510 hp)",375,510,11/2017,2026,2017,2026,Petrol,2891,2.9,6,SUV,"All-wheel Drive","670 05 0436, 670 05 2670, 670 05 2695, 670 05 2784, 670 05 2786","Yes (AGM/EFB)"
+3568,1161,"2.9 Q4 (949.Axh2A) (382 KW / 519 hp)",382,519,11/2019,2026,2019,2026,Petrol,2891,2.9,6,SUV,"All-wheel Drive","670 05 0436, 670 05 2722, 670 05 2589","Yes (AGM/EFB)"
+3569,1162,"1.8 TS (937Cxr1A) (103 KW / 140 hp)",103,140,11/2003,09/2010,2003,2010,Petrol,1747,1.8,4,Coupe,"Front-Wheel Drive","AR 32205","Not required"
+3570,1162,"1.9 JTD (937Cxn1B, 937Cxz1B) (125 KW / 170 hp)",125,170,05/2008,09/2010,2008,2010,Diesel,1910,1.9,4,Coupe,"Front-Wheel Drive","937 A6.000","Not required"
+3571,1162,"1.9 JTD (937Cxn1B) (110 KW / 150 hp)",110,150,11/2003,09/2010,2003,2010,Diesel,1910,1.9,4,Coupe,"Front-Wheel Drive","937 A5.000","Not required"
+3572,1162,"2.0 JTS (937CXH11, 937Cxh1A, 937Cxt1A) (119 KW / 162 hp)",119,162,12/2006,09/2010,2006,2010,Petrol,1970,2.0,4,Coupe,"Front-Wheel Drive","932 A2.000","Not required"
+3573,1162,"2.0 JTS (937Cxh1A, 937CXH11) (121 KW / 165 hp)",121,165,11/2003,09/2010,2003,2010,Petrol,1970,2.0,4,Coupe,"Front-Wheel Drive","937 A1.000, 932 A2.000","Not required"
+3574,1162,"3.2 GTA (937Cxp1B) (176 KW / 240 hp)",176,240,11/2003,09/2010,2003,2010,Petrol,3179,3.2,6,Coupe,"Front-Wheel Drive","936 A.000","Not required"
+3575,1163,"1.8 TBi (939Dxn1B) (147 KW / 200 hp)",147,200,05/2009,06/2010,2009,2010,Petrol,1742,1.8,4,Hatchback,"Front-Wheel Drive","939 B1.000","Not required"
+3576,1163,"2.0 Jtdm (939Dxp1B) (125 KW / 170 hp)",125,170,05/2009,06/2010,2009,2010,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","939 B3.000","Not required"
+3577,1163,"2.0 Jtdm (939Dxq1B) (120 KW / 163 hp)",120,163,03/2008,06/2010,2008,2010,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","844 A2.000","Not required"
+3578,1163,"2.2 JTS (939.DXB11) (136 KW / 185 hp)",136,185,2006,05/2011,2006,2011,Petrol,2198,2.2,4,Hatchback,"Front-Wheel Drive","939 A5.000","Not required"
+3579,1163,"2.4 Jtdm 20V (939Dxd1B, 939DXD12) (147 KW / 200 hp)",147,200,2006,03/2011,2006,2011,Diesel,2387,2.4,5,Hatchback,"Front-Wheel Drive","939 A3.000","Not required"
+3580,1163,"2.4 Jtdm 20V (939Dxd1B, 939Dxm1B) (154 KW / 210 hp)",154,210,05/2007,03/2011,2007,2011,Diesel,2387,2.4,5,Hatchback,"Front-Wheel Drive","939 A9.000","Not required"
+3581,1163,"3.2 JTS (939Dxg2B, 939Dxg1B) (191 KW / 260 hp)",191,260,03/2008,06/2010,2008,2010,Petrol,3195,3.2,6,Hatchback,"Front-Wheel Drive","939 A.000","Not required"
+3582,1163,"3.2 JTS Q4 (939.DXG22) (191 KW / 260 hp)",191,260,2006,05/2011,2006,2011,Petrol,3195,3.2,6,Hatchback,"All-wheel Drive","939 A.000","Not required"
+3583,1165,"1.5 Mild Hybrid (96 KW / 131 hp)",96,131,03/2022,2026,2022,2026,Petrol/Electric,1469,1.5,4,SUV,"Front-Wheel Drive",46347812,
+3584,1166,"1.6 16V T.S. (167.A6A) (88 KW / 120 hp)",88,120,05/1996,1997,1996,1997,Petrol,1598,1.6,4,Saloon,"Front-Wheel Drive","AR 67601",
+3585,1166,"1.7 T.S. (167.A4D, 167.A4H) (85 KW / 115 hp)",85,115,04/1993,04/1996,1993,1996,Petrol,1748,1.7,4,Saloon,"Front-Wheel Drive","AR 67105",
+3586,1166,"1.7 T.S. (167.A4G) (83 KW / 113 hp)",83,113,04/1993,04/1996,1993,1996,Petrol,1748,1.7,4,Saloon,"Front-Wheel Drive","AR 67103",
+3587,1166,"1.7 T.S. 16V (167.A4N) (103 KW / 140 hp)",103,140,05/1996,1997,1996,1997,Petrol,1747,1.7,4,Saloon,"Front-Wheel Drive","AR 67106",
+3588,1166,"1.8 T.S. (167.A4C, 167.A) (77 KW / 105 hp)",77,105,02/1992,1997,1992,1997,Petrol,1756,1.8,4,Saloon,"Front-Wheel Drive","AR 67402",
+3589,1166,"1.8 T.S. (167A4) (95 KW / 129 hp)",95,129,02/1992,05/1994,1992,1994,Petrol,1773,1.8,4,Saloon,"Front-Wheel Drive","AR 67101",
+3590,1166,"1.8 T.S. Sport (167.A4A, 167.A4C, 167.A4E) (93 KW / 127 hp)",93,127,03/1992,1996,1992,1996,Petrol,1773,1.8,4,Saloon,"Front-Wheel Drive","AR 67101, AR 67102",
+3591,1166,"1.9 TD (167.A3B, 167.A3) (66 KW / 90 hp)",66,90,04/1993,1997,1993,1997,Diesel,1929,1.9,4,Saloon,"Front-Wheel Drive","AR 67501",
+3592,1166,"2.0 16V Turbo Q4 (167.A2B, 167.A2C, 167.A2E) (137 KW / 186 hp)",137,186,1992,1997,1992,1997,Petrol,1995,2.0,4,Saloon,"All-wheel Drive","AR 67203",
+3593,1166,"2.0 16V Turbo Q4 (167.A2B, 167.A2C, 167.A2E) (140 KW / 190 hp)",140,190,03/1992,1997,1992,1997,Petrol,1995,2.0,4,Saloon,"All-wheel Drive","AR 67203",
+3594,1166,"2.0 T.S. (167.A2A, 167.A2D) (104 KW / 141 hp)",104,141,02/1992,05/1995,1992,1995,Petrol,1995,2.0,4,Saloon,"Front-Wheel Drive","AR 67201, AR 67202",
+3595,1166,"2.0 T.S. (167.A2D) (106 KW / 144 hp)",106,144,02/1992,01/1995,1992,1995,Petrol,1995,2.0,4,Saloon,"Front-Wheel Drive","AR 67201, AR 67202",
+3596,1166,"2.0 T.S. 16V (167.A2G) (110 KW / 150 hp)",110,150,03/1995,1997,1995,1997,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","AR 67204, AR 67299",
+3597,1166,"2.5 TD (167.A1A, 167.A1G) (92 KW / 125 hp)",92,125,04/1993,1997,1993,1997,Diesel,2499,2.5,4,Saloon,"Front-Wheel Drive","VM 07 B, VM 31 B",
+3598,1166,"2.5 V6 (167.A1C, 167.A1) (121 KW / 165 hp)",121,165,03/1992,05/1995,1992,1995,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 67301",
+3599,1166,"2.5 V6 (167.A1C, 167.A1E) (120 KW / 163 hp)",120,163,09/1992,1997,1992,1997,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 67302, AR 67303",
+3600,1168,"1.8 16V (916C3) (106 KW / 144 hp)",106,144,05/1998,10/2005,1998,2005,Petrol,1747,1.8,4,Coupe,"Front-Wheel Drive","AR 32201",
+3601,1168,"2.0 JTS (916CXA00) (121 KW / 165 hp)",121,165,04/2003,10/2005,2003,2005,Petrol,1970,2.0,4,Coupe,"Front-Wheel Drive","937 A1.000",
+3602,1168,"2.0 T.spark 16V (916.C2__, 916C2C00) (110 KW / 150 hp)",110,150,06/1995,10/2005,1995,2005,Petrol,1970,2.0,4,Coupe,"Front-Wheel Drive","AR 16201, AR 32310",
+3603,1168,"2.0 T.spark 16V (916C2C) (114 KW / 155 hp)",114,155,09/1997,03/2003,1997,2003,Petrol,1970,2.0,4,Coupe,"Front-Wheel Drive","AR 32301",
+3604,1168,"2.0 V6 Turbo (916.C2A) (148 KW / 202 hp)",148,202,06/1995,09/1998,1995,1998,Petrol,1996,2.0,6,Coupe,"Front-Wheel Drive","AR 16202",
+3605,1168,"3.0 V6 24V (916.C1) (162 KW / 220 hp)",162,220,10/1996,10/2000,1996,2000,Petrol,2959,3.0,6,Coupe,"Front-Wheel Drive","AR 16102",
+3606,1168,"3.0 V6 24V (916.C1B__) (160 KW / 218 hp)",160,218,10/2000,10/2005,2000,2005,Petrol,2959,3.0,6,Coupe,"Front-Wheel Drive","AR 16105",
+3607,1168,"3.2 V6 24V (916CXB00) (176 KW / 240 hp)",176,240,04/2003,10/2005,2003,2005,Petrol,3179,3.2,6,Coupe,"Front-Wheel Drive","936 A6.000",
+3608,1169,"1.4 i.e. (930.B3) (66 KW / 90 hp)",66,90,12/1994,1996,1994,1996,Petrol,1351,1.4,4,Hatchback,"Front-Wheel Drive","AR 33501",
+3609,1169,"1.4 i.e. 16V T.S. (930.B3A) (76 KW / 103 hp)",76,103,11/1996,01/2001,1996,2001,Petrol,1370,1.4,4,Hatchback,"Front-Wheel Drive","AR 33503, AR 38501",
+3610,1169,"1.6 16V T.S. (930.B2C) (82 KW / 112 hp)",82,112,09/1997,2000,1997,2000,Petrol,1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 32102",
+3611,1169,"1.6 i.e. (930.B2) (76 KW / 103 hp)",76,103,12/1994,1996,1994,1996,Petrol,1596,1.6,4,Hatchback,"Front-Wheel Drive","AR 33201",
+3612,1169,"1.6 i.e. 16V T.S. (930.B2B, 930.B2C) (88 KW / 120 hp)",88,120,11/1996,10/2001,1996,2001,Petrol,1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 67601, AR 38201",
+3613,1169,"1.7 i.e. 16V (930.B1) (95 KW / 129 hp)",95,129,12/1994,1996,1994,1996,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 33401",
+3614,1169,"1.8 i.e. 16V T.S. (930.B1A) (103 KW / 140 hp)",103,140,11/1996,01/2001,1996,2001,Petrol,1747,1.8,4,Hatchback,"Front-Wheel Drive","AR 67106, AR 38401",
+3615,1169,"1.8 i.e. 16V T.S. (930.B1A) (106 KW / 144 hp)",106,144,03/1998,01/2001,1998,2001,Petrol,1747,1.8,4,Hatchback,"Front-Wheel Drive","AR 32201",
+3616,1169,"1.9 JTD (930.B4B) (77 KW / 105 hp)",77,105,02/1999,01/2001,1999,2001,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","AR 32302",
+3617,1169,"1.9 TD (930.B4A) (66 KW / 90 hp)",66,90,12/1994,02/1999,1994,1999,Diesel,1929,1.9,4,Hatchback,"Front-Wheel Drive","AR 67501, AR 33601",
+3618,1169,"2.0 16V (930.B5) (114 KW / 155 hp)",114,155,03/1997,10/2001,1997,2001,Petrol,1970,2.0,4,Hatchback,"Front-Wheel Drive","AR 32301",
+3619,1169,"2.0 16V T.S. (930.B5) (110 KW / 150 hp)",110,150,10/1995,01/2001,1995,2001,Petrol,1970,2.0,4,Hatchback,"Front-Wheel Drive","AR 67204",
+3620,1170,"2.0 (164A2C, 164A2L, 164A2H) (105 KW / 143 hp)",105,143,11/1987,10/1992,1987,1992,Petrol,1962,2.0,4,Saloon,"Front-Wheel Drive","AR 06420",
+3621,1170,"2.0 (164A2C) (102 KW / 138 hp)",102,138,06/1987,09/1998,1987,1998,Petrol,1962,2.0,4,Saloon,"Front-Wheel Drive","AR 06416",
+3622,1170,"2.0 Turbo (164A2B) (128 KW / 174 hp)",128,174,10/1987,09/1998,1987,1998,Petrol,1995,2.0,4,Saloon,"Front-Wheel Drive","AR 06476",
+3623,1170,"2.0 Turbo (164A2B) (129 KW / 175 hp)",129,175,02/1988,10/1992,1988,1992,Petrol,1995,2.0,4,Saloon,"Front-Wheel Drive","AR 06476",
+3624,1170,"2.0 Twin Spark (164.A2C, 164.A2L, 164A2H) (105 KW / 143 hp)",105,143,06/1987,09/1992,1987,1992,Petrol,1962,2.0,4,Saloon,"Front-Wheel Drive","AR 06416, AR 06420",
+3625,1170,"2.0 Twin Spark (164.A2H, 164.A2) (109 KW / 148 hp)",109,148,06/1987,09/1992,1987,1992,Petrol,1962,2.0,4,Saloon,"Front-Wheel Drive","AR 06420",
+3626,1170,"2.0 Twin Spark (164.H3) (106 KW / 144 hp)",106,144,09/1992,09/1998,1992,1998,Petrol,1995,2.0,4,Saloon,"Front-Wheel Drive","AR 64103",
+3627,1170,"2.0 Twin Spark (164A2) (109 KW / 148 hp)",109,148,06/1987,09/1992,1987,1992,Petrol,1962,2.0,4,Saloon,"Front-Wheel Drive","AR 06420",
+3628,1170,"2.0 Twin Spark (164A2C) (106 KW / 144 hp)",106,144,07/1990,10/1992,1990,1992,Petrol,1962,2.0,4,Saloon,"Front-Wheel Drive","AR 06416",
+3629,1170,"2.0 V6 Turbo (164.A2G, 164.A2F) (150 KW / 204 hp)",150,204,03/1991,09/1992,1991,1992,Petrol,1996,2.0,6,Saloon,"Front-Wheel Drive","AR 64101",
+3630,1170,"2.0 V6 Turbo (164.K3) (148 KW / 201 hp)",148,201,09/1992,09/1998,1992,1998,Petrol,1996,2.0,6,Saloon,"Front-Wheel Drive","AR 64102",
+3631,1170,"2.5 TD (164.A1A) (84 KW / 114 hp)",84,114,06/1987,09/1992,1987,1992,Diesel,2499,2.5,4,Saloon,"Front-Wheel Drive","VM 84 A",
+3632,1170,"2.5 TD (164.K2A, 164.K2B) (92 KW / 125 hp)",92,125,09/1992,09/1998,1992,1998,Diesel,2499,2.5,4,Saloon,"Front-Wheel Drive","VM 32 B, VM 08 B",
+3633,1170,"2.5 V6 (164A1C) (120 KW / 163 hp)",120,163,09/1992,09/1998,1992,1998,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 66201",
+3634,1170,"3.0 (164A) (138 KW / 188 hp)",138,188,11/1987,09/1991,1987,1991,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 06410",
+3635,1170,"3.0 (164AG, 164H1) (156 KW / 212 hp)",156,212,09/1993,1995,1993,1995,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 64304",
+3636,1170,"3.0 (164AG) (136 KW / 185 hp)",136,185,09/1990,1993,1990,1993,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 06410",
+3637,1170,"3.0 (164H1) (168 KW / 228 hp)",168,228,04/1993,02/1995,1993,1995,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 64304",
+3638,1170,"3.0 (164H1) (170 KW / 231 hp)",170,231,03/1995,08/1997,1995,1997,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 64304",
+3639,1170,"3.0 (164K1G) (157 KW / 213 hp)",157,213,03/1995,10/1997,1995,1997,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 66306",
+3640,1170,"3.0 24V (164.K1) (155 KW / 211 hp)",155,211,09/1992,09/1998,1992,1998,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 66301, AR 66302, AR 64306",
+3641,1170,"3.0 24V (164K1G, 164K1F) (154 KW / 209 hp)",154,209,03/1995,10/1997,1995,1997,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 66302",
+3642,1170,"3.0 24V Q4 (164.K1M, 164.K1C) (170 KW / 231 hp)",170,231,02/1994,09/1998,1994,1998,Petrol,2959,3.0,6,Saloon,"All-wheel Drive","AR 64308, AR 64307",
+3643,1170,"3.0 24V QV (164.H1) (171 KW / 233 hp)",171,233,09/1992,09/1998,1992,1998,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 64304",
+3644,1170,"3.0 24V QV Allrad (164K1H) (171 KW / 233 hp)",171,233,11/1992,10/1997,1992,1997,Petrol,2959,3.0,6,Saloon,"All-wheel Drive","AR 64304, AR 64307",
+3645,1170,"3.0 i.e. QV (164.AG) (147 KW / 200 hp)",147,200,09/1990,09/1992,1990,1992,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 06430, AR 64301",
+3646,1170,"3.0 V6 (164.A) (141 KW / 192 hp)",141,192,06/1987,09/1992,1987,1992,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 06410",
+3647,1170,"3.0 V6 (164.AD, 164.AH, 164.AB) (135 KW / 184 hp)",135,184,06/1987,09/1992,1987,1992,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 06412",
+3648,1170,"3.0 V6 (164.H1A, 164.H1B, 164.K1P) (132 KW / 180 hp)",132,180,09/1992,09/1998,1992,1998,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 66303, AR 64305, AR 64399, AR 64303",
+3649,1171,"2.0 T.Spark (936A3A__) (114 KW / 155 hp)",114,155,09/1998,10/2000,1998,2000,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","AR 34103",
+3650,1171,"2.0 T.Spark (936A3B00) (110 KW / 150 hp)",110,150,10/2000,06/2007,2000,2007,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","AR 36301",
+3651,1171,"2.0 V6 (936A3___) (151 KW / 205 hp)",151,205,09/1998,10/2000,1998,2000,Petrol,1996,2.0,6,Saloon,"Front-Wheel Drive","AR 34102",
+3652,1171,"2.4 JTD (936A2A__) (100 KW / 136 hp)",100,136,09/1998,10/2000,1998,2000,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","AR 34202",
+3653,1171,"2.4 JTD (936A2B__) (103 KW / 140 hp)",103,140,10/2000,06/2007,2000,2007,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","839 A6.000",
+3654,1171,"2.4 JTD (936AXA00, 936A3B00) (110 KW / 150 hp)",110,150,04/2002,06/2007,2002,2007,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 C000",
+3655,1171,"2.4 JTD (936AXC00, 936AXD01) (129 KW / 175 hp)",129,175,10/2003,06/2007,2003,2007,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 G.000, 841 H.000",
+3656,1171,"2.4 JTD (936AXC00, 936AXG00) (136 KW / 185 hp)",136,185,07/2005,06/2007,2005,2007,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","936 B.000, 841 M.000",
+3657,1171,"2.4 JTD (936AXC00) (132 KW / 180 hp)",132,180,07/2006,06/2007,2006,2007,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 M.000",
+3658,1171,"2.4 JTD (936AXD01, 936AXC00) (120 KW / 163 hp)",120,163,10/2003,06/2007,2003,2007,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 M.000, 841 N.000",
+3659,1171,"2.5 V6 24V (936A2___) (140 KW / 190 hp)",140,190,09/1998,2006,1998,2006,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 34201",
+3660,1171,"2.5 V6 24V (936A21__) (138 KW / 188 hp)",138,188,10/2000,06/2007,2000,2007,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 36201",
+3661,1171,"3.0 V6 24V (936A1000, 936A1001) (166 KW / 226 hp)",166,226,09/1998,06/2007,1998,2007,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 34301, AR 34302",
+3662,1171,"3.0 V6 24V (936A11__) (162 KW / 220 hp)",162,220,10/2000,06/2007,2000,2007,Petrol,2959,3.0,6,Saloon,"Front-Wheel Drive","AR 36101",
+3663,1171,"3.2 V6 24V (936AXB00, 936AXA00) (176 KW / 240 hp)",176,240,10/2003,06/2007,2003,2007,Petrol,3179,3.2,6,Saloon,"Front-Wheel Drive","936 A.000",
+3664,1172,"1.6 (162.B2B, 162.B2C) (81 KW / 110 hp)",81,110,05/1985,09/1989,1985,1989,Petrol,1567,1.6,4,Saloon,"Rear-Wheel Drive","AR 06100",
+3665,1172,"1.6 (162B2) (76 KW / 103 hp)",76,103,05/1985,09/1989,1985,1989,Petrol,1570,1.6,4,Saloon,"Rear-Wheel Drive","AR 61101",
+3666,1172,"1.6 Cat (162.B2B, 162.B2C) (81 KW / 110 hp)",81,110,05/1989,02/1992,1989,1992,Petrol,1567,1.6,4,Saloon,"Rear-Wheel Drive","AR 61101",
+3667,1172,"1.8 (162.B1A, 162.B1B) (85 KW / 116 hp)",85,116,09/1985,06/1989,1985,1989,Petrol,1779,1.8,4,Saloon,"Rear-Wheel Drive","AR 06202",
+3668,1172,"1.8 (162.B1H) (90 KW / 122 hp)",90,122,08/1989,02/1992,1989,1992,Petrol,1779,1.8,4,Saloon,"Rear-Wheel Drive","AR 61201",
+3669,1172,"1.8 (162.B1H) (95 KW / 129 hp)",95,129,08/1989,02/1992,1989,1992,Petrol,1773,1.8,4,Saloon,"Rear-Wheel Drive","AR 67101",
+3670,1172,"1.8 (162.B1L, 162.B1F) (88 KW / 120 hp)",88,120,09/1988,02/1992,1988,1992,Petrol,1779,1.8,4,Saloon,"Rear-Wheel Drive","AR 06168, AR 61202",
+3671,1172,"1.8 Turbo (162.B1C, 162.B1D, 162.B1G) (110 KW / 150 hp)",110,150,09/1986,02/1992,1986,1992,Petrol,1779,1.8,4,Saloon,"Rear-Wheel Drive","AR 06134",
+3672,1172,"1.8 Turbo i.e. (162.B1E) (114 KW / 155 hp)",114,155,02/1986,01/1990,1986,1990,Petrol,1779,1.8,4,Saloon,"Rear-Wheel Drive","AR 06134, AR 06158",
+3673,1172,"2.0 (162.BA) (94 KW / 128 hp)",94,128,05/1985,10/1988,1985,1988,Petrol,1962,2.0,4,Saloon,"Rear-Wheel Drive","AR 06212",
+3674,1172,"2.0 T.S Cat (162.B4A) (109 KW / 148 hp)",109,148,05/1985,02/1992,1985,1992,Petrol,1962,2.0,4,Saloon,"Rear-Wheel Drive","AR 06224",
+3675,1172,"2.0 T.S. (162.4CB, 162.B4, 162.B4A) (107 KW / 146 hp)",107,146,1987,02/1992,1987,1992,Petrol,1962,2.0,4,Saloon,"Rear-Wheel Drive","AR 06166, AR 06224",
+3676,1172,"2.0 TD (162.BD, 162.BG) (70 KW / 95 hp)",70,95,05/1985,09/1992,1985,1992,Diesel,1995,2.0,4,Saloon,"Rear-Wheel Drive","VM 80 A",
+3677,1172,"2.4 TD (162B5) (82 KW / 112 hp)",82,112,1989,02/1992,1989,1992,Diesel,2393,2.4,4,Saloon,"Rear-Wheel Drive","VM 81 A",
+3678,1172,"2.5 V6 (162.B3) (110 KW / 150 hp)",110,150,05/1985,08/1986,1985,1986,Petrol,2492,2.5,6,Saloon,"Rear-Wheel Drive","AR 01646, AR 01911, AR 01648",
+3679,1172,"2.5 V6 (162B3) (116 KW / 158 hp)",116,158,02/1986,1990,1986,1990,Petrol,2492,2.5,6,Saloon,"Rear-Wheel Drive","AR 01646",
+3680,1172,"2.5 V6 (162B3) (118 KW / 160 hp)",118,160,06/1986,05/1990,1986,1990,Petrol,2492,2.5,6,Saloon,"Rear-Wheel Drive","AR 01648",
+3681,1172,"3.0 V6 (162.B6C) (141 KW / 192 hp)",141,192,02/1990,02/1992,1990,1992,Petrol,2959,3.0,6,Saloon,"Rear-Wheel Drive","AR 61503",
+3682,1172,"3.0 V6 Cat (162.B6A) (136 KW / 185 hp)",136,185,1987,02/1992,1987,1992,Petrol,2959,3.0,6,Saloon,"Rear-Wheel Drive","AR 06124",
+3683,1173,"1.4 i.e. (930.A3) (66 KW / 90 hp)",66,90,07/1994,1996,1994,1996,Petrol,1351,1.4,4,Hatchback,"Front-Wheel Drive","AR 33501",
+3684,1173,"1.4 i.e. 16V T.S. (930.A3A) (76 KW / 103 hp)",76,103,12/1996,01/2001,1996,2001,Petrol,1370,1.4,4,Hatchback,"Front-Wheel Drive","AR 33503, AR 38501",
+3685,1173,"1.6 16V T.S. (930.A2C) (82 KW / 112 hp)",82,112,09/1997,2000,1997,2000,Petrol,1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 32102",
+3686,1173,"1.6 i.e. (930.A2) (76 KW / 103 hp)",76,103,10/1994,1996,1994,1996,Petrol,1596,1.6,4,Hatchback,"Front-Wheel Drive","AR 33201",
+3687,1173,"1.6 i.e. 16V T.S. (930.A2) (88 KW / 120 hp)",88,120,12/1996,01/2001,1996,2001,Petrol,1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 67601, AR 38201",
+3688,1173,"1.7 i.e. 16V (930.A1) (95 KW / 129 hp)",95,129,10/1994,1996,1994,1996,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 33401",
+3689,1173,"1.8 i.e. 16V (930.A1A) (106 KW / 144 hp)",106,144,03/1998,01/2001,1998,2001,Petrol,1747,1.8,4,Hatchback,"Front-Wheel Drive","AR 32201",
+3690,1173,"1.8 i.e. 16V T.S. (930.A1A) (103 KW / 140 hp)",103,140,12/1996,1998,1996,1998,Petrol,1747,1.8,4,Hatchback,"Front-Wheel Drive","AR 67106, AR 38401, AR 67199",
+3691,1173,"1.9 JTD (930.A4B) (77 KW / 105 hp)",77,105,02/1999,01/2001,1999,2001,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","AR 32302",
+3692,1173,"1.9 TD (930.A4) (66 KW / 90 hp)",66,90,10/1994,02/1999,1994,1999,Diesel,1929,1.9,4,Hatchback,"Front-Wheel Drive","AR 67501, AR 33601",
+3693,1173,"2.0 16V (930.A5) (114 KW / 155 hp)",114,155,03/1998,01/2001,1998,2001,Petrol,1970,2.0,4,Hatchback,"Front-Wheel Drive","AR 32301",
+3694,1173,"2.0 16V T.S. (930.A5) (110 KW / 150 hp)",110,150,10/1995,01/2001,1995,2001,Petrol,1970,2.0,4,Hatchback,"Front-Wheel Drive","AR 67204",
+3695,1174,"1.8 (960.Cxb1A) (177 KW / 241 hp)",177,241,03/2013,2020,2013,2020,Petrol,1742,1.8,4,Coupe,"Rear-Wheel Drive","960 A1.000","Not required"
+3696,1175,"1.8 (960.Dxb1A, 960Cxb1A) (177 KW / 241 hp)",177,241,10/2014,2020,2014,2020,Petrol,1742,1.8,4,Convertible,"Rear-Wheel Drive","960 A1.000","Not required"
+3697,1176,"4.7 (920Axa1A) (331 KW / 450 hp)",331,450,2007,10/2009,2007,2009,Petrol,4691,4.7,8,Coupe,"Rear-Wheel Drive",AR8C,
+3698,1177,"4.7 (920Bxa1A) (331 KW / 450 hp)",331,450,2008,10/2010,2008,2010,Petrol,4691,4.7,8,Convertible,"Rear-Wheel Drive",AR8C,"Depends on version"
+3699,1178,"4.7 (8CDV) (331 KW / 450 hp)",331,450,03/2012,08/2013,2012,2013,Petrol,4691,4.7,8,Coupe,"Rear-Wheel Drive",AR8C,"Not required"
+3700,1179,"3.0 V6 Zagato (162D1) (152 KW / 207 hp)",152,207,1992,1994,1992,1994,Petrol,2959,3.0,6,Convertible,"Rear-Wheel Drive","AR 61501",
+3701,1180,"3.0 V6 Zagato (162C1) (152 KW / 207 hp)",152,207,09/1988,08/1994,1988,1994,Petrol,2959,3.0,6,Coupe,"Rear-Wheel Drive","AR 61501",
+4480,1444,"0.4 (4 KW / 5 hp)",4,5,2012,2016,2012,2016,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,"Not required"
+4481,1444,"0.5 (6 KW / 8 hp)",6,8,2018,2026,2018,2026,Diesel,479,0.5,2,Hatchback,"Front-Wheel Drive","Z 482","Not required"
+4482,1444,"0.5 GTR (15 KW / 20 hp)",15,20,2012,2016,2012,2016,Petrol,505,0.5,2,Hatchback,"Front-Wheel Drive","LGW 523","Not required"
+4483,1444,"0.6 (11 KW / 15 hp)",11,15,2012,2016,2012,2016,Diesel,599,0.6,2,Hatchback,"Front-Wheel Drive",Z602,"Not required"
+4484,1445,"0.4 D (4 KW / 5 hp)",4,5,2005,2026,2005,2026,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,"Not required"
+4485,1446,"0.4 (4 KW / 5 hp)",4,5,2012,2016,2012,2016,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,"Not required"
+4486,1446,"0.5 (15 KW / 20 hp)",15,20,2012,2016,2012,2016,Petrol,505,0.5,2,Hatchback,"Front-Wheel Drive","LGW 523","Not required"
+4487,1446,"0.5 (6 KW / 8 hp)",6,8,10/2016,2026,2016,2026,Diesel,479,0.5,2,Hatchback,"Front-Wheel Drive","Z 482","Not required"
+4488,1446,"0.6 (11 KW / 15 hp)",11,15,2012,2016,2012,2016,Diesel,599,0.6,2,Hatchback,"Front-Wheel Drive",Z402B,"Not required"
+4489,1447,"0.4 (4 KW / 5 hp)",4,5,06/2000,08/2002,2000,2002,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,
+4490,1447,"0.5 (4 KW / 5 hp)",4,5,1996,2026,1996,2026,,,,,,,,"Not required"
+4491,1448,"0.4 (4 KW / 5 hp)",4,5,2012,2016,2012,2016,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,"Not required"
+4492,1448,"0.5 (6 KW / 8 hp)",6,8,10/2016,2026,2016,2026,Diesel,479,0.5,2,Hatchback,"Front-Wheel Drive","Z 482","Not required"
+4493,1448,"0.5 HDI (4 KW / 5 hp)",4,5,12/2015,2016,2015,2016,Diesel,480,0.5,2,Hatchback,"Front-Wheel Drive",LDW492,"Not required"
+4494,1448,"Electric (4 KW / 5 hp)",4,5,2012,2016,2012,2016,Electric,,,,Hatchback,"Front-Wheel Drive",AIX12,
+4495,1448,"Electric (6 KW / 8 hp)",6,8,03/2018,2026,2018,2026,Electric,,,,Hatchback,"Front-Wheel Drive",AIX12,
+4496,1449,"0.4 D (4 KW / 5 hp)",4,5,2005,2026,2005,2026,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,"Not required"
+4497,1450,"0.4 (4 KW / 5 hp)",4,5,2012,2016,2012,2016,Diesel,400,0.4,2,Coupe,"Front-Wheel Drive",Z402,"Not required"
+4498,1450,"0.5 (6 KW / 8 hp)",6,8,10/2016,2026,2016,2026,Diesel,479,0.5,2,Coupe,"Front-Wheel Drive","Z 482","Not required"
+4499,1450,"0.5 HDI (4 KW / 5 hp)",4,5,12/2015,2016,2015,2016,Diesel,480,0.5,2,Coupe,"Front-Wheel Drive",LDW492,"Not required"
+4500,1450,"Electric (4 KW / 5 hp)",4,5,2012,2016,2012,2016,Electric,,,,Coupe,"Front-Wheel Drive",AIX12,
+4501,1450,"Electric (6 KW / 8 hp)",6,8,03/2018,2026,2018,2026,Electric,,,,Coupe,"Front-Wheel Drive",AIX12,
+4502,1451,"0.4 D (4 KW / 5 hp)",4,5,2007,2026,2007,2026,Diesel,400,0.4,2,Platform/Chassis,"Front-Wheel Drive",Z400LL,"Not required"
+4503,1451,"0.5 (15 KW / 20 hp)",15,20,09/2003,2010,2003,2010,Petrol,505,0.5,2,Platform/Chassis,"Front-Wheel Drive","LGW 523","Not required"
+4504,1451,"0.5 D (10 KW / 14 hp)",10,14,09/2003,2026,2003,2026,Diesel,479,0.5,2,Platform/Chassis,"Front-Wheel Drive",Z482A,"Not required"
+4505,1451,"0.5 D (9 KW / 12 hp)",9,12,09/2003,2011,2003,2011,Diesel,479,0.5,2,Platform/Chassis,"Front-Wheel Drive",Z482A,"Not required"
+4506,1451,"0.6 D (11 KW / 15 hp)",11,15,2010,2026,2010,2026,Diesel,599,0.6,2,Platform/Chassis,"Front-Wheel Drive",Z402B,"Not required"
+4507,1451,"Electric (4 KW / 5 hp)",4,5,2007,2011,2007,2011,Electric,,,,Platform/Chassis,"Front-Wheel Drive",,
+4508,1451,"Electric (8 KW / 11 hp)",8,11,2010,2026,2010,2026,Electric,,,,Platform/Chassis,"Front-Wheel Drive",,
+4509,1452,"0.5 (6 KW / 8 hp)",6,8,03/2018,2026,2018,2026,Diesel,479,0.5,2,Hatchback,"Front-Wheel Drive","Z 482","Not required"
+4510,1453,"0.4 (4 KW / 5 hp)",4,5,2012,2026,2012,2026,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",Z402,"Not required"
+4511,1455,"0.4 (4 KW / 5 hp)",4,5,2012,2026,2012,2026,Diesel,400,0.4,2,Van,"Front-Wheel Drive",Z400LL,"Not required"
+4512,1455,"0.5 (6 KW / 8 hp)",6,8,02/2018,2026,2018,2026,Diesel,479,0.5,2,Van,"Front-Wheel Drive","Z 482","Not required"
+4513,1455,"0.6 (11 KW / 15 hp)",11,15,05/2015,2026,2015,2026,Diesel,599,0.6,2,Van,"Front-Wheel Drive",Z402B,"Not required"
+4514,1456,"0.4 (4 KW / 5 hp)",4,5,04/2007,2026,2007,2026,Diesel,400,0.4,2,Convertible,"Front-Wheel Drive",Z402,"Not required"
+4515,1456,"0.5 (15 KW / 20 hp)",15,20,08/2007,07/2012,2007,2012,Petrol,505,0.5,2,Convertible,"Front-Wheel Drive","LGW 523","Not required"
+4516,1457,"0.5 (15 KW / 20 hp)",15,20,07/2005,03/2010,2005,2010,Petrol,505,0.5,2,Hatchback,"Front-Wheel Drive","LGW 523","Not required"
+4517,1457,"0.5 D (10 KW / 14 hp)",10,14,2005,03/2010,2005,2010,Diesel,479,0.5,2,Hatchback,"Front-Wheel Drive","Z 482","Not required"
+4518,1458,"0.4 (4 KW / 5 hp)",4,5,2012,2026,2012,2026,Diesel,400,0.4,2,Pickup,"Front-Wheel Drive",Z400LL,"Not required"
+4519,1458,"0.6 (11 KW / 15 hp)",11,15,05/2015,2026,2015,2026,Diesel,599,0.6,2,Pickup,"Front-Wheel Drive",Z402B,"Not required"
+4520,1459,"0.4 (4 KW / 5 hp)",4,5,2012,2026,2012,2026,Diesel,400,0.4,2,Platform/Chassis,"Front-Wheel Drive",Z400LL,"Not required"
+4521,1459,"0.5 (6 KW / 8 hp)",6,8,02/2018,2026,2018,2026,Diesel,479,0.5,2,Platform/Chassis,"Front-Wheel Drive","Z 482","Not required"
+4522,1459,"0.6 (11 KW / 15 hp)",11,15,05/2015,2026,2015,2026,Diesel,599,0.6,2,Platform/Chassis,"Front-Wheel Drive",Z402B,"Not required"
+4523,1460,"0.4 (4 KW / 5 hp)",4,5,09/2009,07/2012,2009,2012,Diesel,400,0.4,2,Hatchback,"Front-Wheel Drive",,"Not required"
+4524,1460,"0.6 (11 KW / 15 hp)",11,15,09/2009,07/2012,2009,2012,Diesel,599,0.6,2,Hatchback,"Front-Wheel Drive",Z402B,"Not required"
+4949,1585,"1.4 (312.Axd1A) (99 KW / 135 hp)",99,135,08/2008,2026,2008,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 A1.000","Not required"
+4950,1585,"1.4 (312.AXF11, 312.Axf1A, 312.Axd1A) (118 KW / 160 hp)",118,160,08/2008,2026,2008,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 A1.000, 312 A3.000, 312 B4.000","Not required"
+4951,1585,"1.4 (312.AXF11, 312.Axf1A) (132 KW / 180 hp)",132,180,08/2008,2026,2008,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 A3.000","Not required"
+4952,1585,"1.4 (312.Axf1A, 312.Axd1A) (103 KW / 140 hp)",103,140,05/2010,2026,2010,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 A3.000","Not required"
+4953,1585,"1.4 (312.Axt1A) (140 KW / 190 hp)",140,190,08/2008,2026,2008,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 A1.000, 312 A9.000","Not required"
+4954,1585,"1.4 (312.AXY11, 312.Axy1A) (107 KW / 145 hp)",107,145,05/2016,2026,2016,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 B4.000","Depends on version"
+4955,1585,"1.4 (312.AXZ11) (121 KW / 165 hp)",121,165,05/2016,2026,2016,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 B3.000","Depends on version"
+4956,1585,"1.4 (312.AYB11, 312.Ayb1A) (120 KW / 163 hp)",120,163,06/2016,2026,2016,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","312 B6.000","Not required"
+4957,1586,"1.4 (312.Axd1A) (99 KW / 135 hp)",99,135,05/2008,2026,2008,2026,Petrol,1368,1.4,4,Convertible,"Front-Wheel Drive","312 A1.000","Depends on version"
+4958,1586,"1.4 (312.AXF11, 312.Axf1A) (132 KW / 180 hp)",132,180,06/2010,2026,2010,2026,Petrol,1368,1.4,4,Convertible,"Front-Wheel Drive","312 A3.000","Not required"
+4959,1586,"1.4 (312.Axf1A, 312.Axd1A) (118 KW / 160 hp)",118,160,05/2011,2026,2011,2026,Petrol,1368,1.4,4,Convertible,"Front-Wheel Drive","312 A1.000, 312 A3.000, 312 B4.000","Depends on version"
+4960,1586,"1.4 (312.Axf1A, 312.AXF11, 312.Axd1A) (103 KW / 140 hp)",103,140,09/2009,2026,2009,2026,Petrol,1368,1.4,4,Convertible,"Front-Wheel Drive","312 A1.000, 312 A3.000","Not required"
+4961,1586,"1.4 (312.Axy1A, 312.AXY11) (107 KW / 145 hp)",107,145,05/2016,2026,2016,2026,Petrol,1368,1.4,4,Convertible,"Front-Wheel Drive","312 B4.000","Not required"
+4962,1586,"1.4 (312.Axz1A) (121 KW / 165 hp)",121,165,05/2016,2026,2016,2026,Petrol,1368,1.4,4,Convertible,"Front-Wheel Drive","312 B3.000","Not required"
+4963,1587,"1.4 (199.Axx1B) (120 KW / 163 hp)",120,163,03/2012,2026,2012,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A8.000","Yes (AGM/EFB)"
+4964,1587,"1.4 Supersport (199.Axx1B) (132 KW / 180 hp)",132,180,03/2012,2026,2012,2026,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A8.000","Depends on version"
+4965,1588,"1.4 (348) (125 KW / 170 hp)",125,170,03/2016,2026,2016,2026,Petrol,1368,1.4,4,Convertible,"Rear-Wheel Drive","552 53 268","Yes (AGM/EFB)"
+4966,1589,"1.4 (199.Axn1B) (114 KW / 155 hp)",114,155,07/2007,06/2010,2007,2010,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","199 A8.000","Not required"
+4967,1589,"1.4 Esseesse / Supersport (199.Axx1B) (132 KW / 180 hp)",132,180,05/2008,06/2010,2008,2010,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","199 A8.000","Depends on version"
+4968,1590,"1.4 (199.Axx1B) (120 KW / 163 hp)",120,163,10/2009,02/2012,2009,2012,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A8.000","Yes (AGM/EFB)"
+4969,1590,"1.4 (199.Axx1B) (132 KW / 180 hp)",132,180,2008,2012,2008,2012,,,,,,,,"Depends on version"
+5838,1901,"EV (150 KW / 204 hp)",150,204,09/2020,2026,2020,2026,Electric,,,,SUV,"Front-Wheel Drive",TZ220XS003,
+5858,1917,"3.0 (201 KW / 274 hp)",201,274,1990,08/1997,1990,1997,Petrol,2977,3.0,6,Coupe,"Rear-Wheel Drive",C30A3,
+5859,1917,"3.2 (206 KW / 280 hp)",206,280,08/1997,2005,1997,2005,Petrol,3179,3.2,6,Coupe,"Rear-Wheel Drive",C32B2,
+5860,1917,"R 3.0 (188 KW / 256 hp)",188,256,1992,08/1997,1992,1997,Petrol,2977,3.0,6,Coupe,"Rear-Wheel Drive",C30A4,
+5861,1918,"T 3.0 (188 KW / 256 hp)",188,256,1995,1997,1995,1997,Petrol,2977,3.0,6,Targa,"Rear-Wheel Drive",C30A4,
+5862,1919,"3.0 (196 KW / 267 hp)",196,267,06/2013,05/2018,2013,2018,Petrol,2997,3.0,6,SUV,"Front-Wheel Drive","J30Y1, J30A6","Not required"
+5863,1919,"3.5 (204 KW / 277 hp)",204,277,2013,05/2015,2013,2015,Petrol,3471,3.5,6,SUV,"Front-Wheel Drive",J35Z2,"Not required"
+5864,1919,"3.5 AWD (204 KW / 277 hp)",204,277,2012,08/2015,2012,2015,Petrol,3471,3.5,6,SUV,"All-wheel Drive",J35Z2,"Not required"
+5865,1920,"3.5 (153 KW / 208 hp)",153,208,10/2000,09/2004,2000,2004,Petrol,3474,3.5,6,Saloon,"Front-Wheel Drive",C35A5,
+5866,1921,"2.0 Sport (118 KW / 160 hp)",118,160,10/2001,10/2006,2001,2006,Petrol,1998,2.0,4,Coupe,"Front-Wheel Drive",K20A3,
+5867,1922,"3.2 4WD (140 KW / 190 hp)",140,190,11/1995,09/1999,1995,1999,Petrol,3165,3.2,6,"Closed Off-Road Vehicle","All-wheel Drive","6VD1 (DOHC)",
+5868,1923,"3.2 Type S (191 KW / 260 hp)",191,260,06/2001,09/2003,2001,2003,Petrol,3210,3.2,6,Saloon,"Front-Wheel Drive",J32A4,
+5869,1924,"3.7 AWD (227 KW / 309 hp)",227,309,2012,2026,2012,2026,Petrol,3664,3.7,6,Saloon,"All-wheel Drive",J37A4,"Not required"
+5870,1925,"3.5 i-Vtec AWD (216 KW / 294 hp)",216,294,07/2014,2026,2014,2026,Petrol,3471,3.5,6,Saloon,"All-wheel Drive",J35Y6,"Not required"
+5871,1926,"2.4 Vtec (147 KW / 200 hp)",147,200,10/2003,2008,2003,2008,Petrol,2354,2.4,4,Saloon,"Front-Wheel Drive",K24A2,
+5872,1927,"2.4 (150 KW / 204 hp)",150,204,09/2010,2026,2010,2026,Petrol,2354,2.4,4,Saloon,"Front-Wheel Drive",K24Z3,"Not required"
+5873,1928,"2.5 (140 KW / 190 hp)",140,190,09/1991,09/1994,1991,1994,Petrol,2451,2.5,5,Saloon,"Front-Wheel Drive",G25A,
+5874,1929,"3.7 AWD (227 KW / 309 hp)",227,309,11/2011,2026,2011,2026,Petrol,3664,3.7,6,SUV,"All-wheel Drive",J37A5,"Not required"
+6834,2217,"3.0 Allrad (170 KW / 231 hp)",170,231,10/1993,03/1995,1993,1995,Petrol,2997,3.0,6,Saloon,"All-wheel Drive","M30 B30 (30C20)",
+6835,2217,"3.4 (187 KW / 254 hp)",187,254,04/1988,1992,1988,1992,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34C20)",
+6836,2217,"3.4 Biturbo (265 KW / 360 hp)",265,360,1989,06/1993,1989,1993,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34T36)",
+6837,2217,"4.0 (232 KW / 316 hp)",232,316,04/1993,11/1994,1993,1994,Petrol,3982,4.0,8,Saloon,"Rear-Wheel Drive","M60 B40 (408S1K)",
+6838,2217,"4.6 (250 KW / 340 hp)",250,340,03/1994,04/1995,1994,1995,Petrol,4619,4.6,8,Saloon,"Rear-Wheel Drive","M62 B46 (468S4K)",
+6839,2218,"3.2 (191 KW / 260 hp)",191,260,08/1997,1998,1997,1998,Petrol,3152,3.2,6,Saloon,"Rear-Wheel Drive","M60 B30 (308S6K)",
+6840,2218,"3.3 (206 KW / 280 hp)",206,280,1999,02/2003,1999,2003,Petrol,3300,3.3,6,Saloon,"Rear-Wheel Drive","M52 B28 (286S7T)",
+6841,2218,"4.6 V8 (250 KW / 340 hp)",250,340,12/1996,10/1998,1996,1998,Petrol,4619,4.6,8,Saloon,"Rear-Wheel Drive","M62 B46 (468S72)",
+6842,2218,"4.6 V8 (255 KW / 347 hp)",255,347,10/1998,09/2002,1998,2002,Petrol,4619,4.6,8,Saloon,"Rear-Wheel Drive","M62 B46 (468S72)",
+6843,2218,"V8 S 4.8 (276 KW / 375 hp)",276,375,2002,05/2004,2002,2004,Petrol,4837,4.8,8,Saloon,"Rear-Wheel Drive","N62 B48 A (F5)",
+6844,2219,"3.0 Allrad (170 KW / 231 hp)",170,231,11/1993,04/1996,1993,1996,Petrol,2997,3.0,6,Estate,"All-wheel Drive","M30 B30 (30C20)",
+6845,2219,"4.0 (232 KW / 316 hp)",232,316,04/1994,09/1994,1994,1994,Petrol,3982,4.0,8,Estate,"Rear-Wheel Drive","M60 B40 (408S1K)",
+6846,2219,"4.6 (250 KW / 340 hp)",250,340,06/1994,06/1995,1994,1995,Petrol,4619,4.6,8,Estate,"Rear-Wheel Drive","M62 B46 (468S4K)",
+6847,2220,"3.2 (191 KW / 260 hp)",191,260,08/1997,1998,1997,1998,Petrol,3152,3.2,6,Estate,"Rear-Wheel Drive","M60 B30 (308S6K)",
+6848,2220,"3.3 (206 KW / 280 hp)",206,280,02/1999,10/2003,1999,2003,Petrol,3300,3.3,6,Estate,"Rear-Wheel Drive","M52 B28 (286S7T)",
+6849,2220,"4.6 V8 (250 KW / 340 hp)",250,340,1997,10/1998,1997,1998,Petrol,4619,4.6,8,Estate,"Rear-Wheel Drive","M62 B46 (468S72)",
+6850,2220,"4.6 V8 (255 KW / 347 hp)",255,347,10/1998,09/2002,1998,2002,Petrol,4619,4.6,8,Estate,"Rear-Wheel Drive","M62 B46 (468S72)",
+6851,2220,"V8 S 4.8 (276 KW / 375 hp)",276,375,2002,05/2004,2002,2004,Petrol,4837,4.8,8,Estate,"Rear-Wheel Drive","N62 B48 A (F5)",
+6852,2221,"3.4 (177 KW / 241 hp)",177,241,07/1987,09/1987,1987,1987,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34E20)",
+6853,2221,"3.4 (184 KW / 250 hp)",184,250,1987,09/1987,1987,1987,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34C20)",
+6854,2221,"3.4 (187 KW / 254 hp)",187,254,10/1987,1993,1987,1993,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34C20)",
+6855,2221,"4.0 (232 KW / 316 hp)",232,316,05/1993,02/1994,1993,1994,Petrol,3982,4.0,8,Saloon,"Rear-Wheel Drive","M60 B40 (408S1K)",
+6856,2222,"5.0 (258 KW / 351 hp)",258,351,07/1988,01/1994,1988,1994,Petrol,4988,5.0,12,Saloon,"Rear-Wheel Drive","M70 B50 (5012KA)",
+6857,2223,"5.7 (285 KW / 388 hp)",285,388,12/1995,09/1998,1995,1998,Petrol,5646,5.7,12,Saloon,"Rear-Wheel Drive","M70 B57 (5714K2)",
+6858,2223,"6.0 (316 KW / 430 hp)",316,430,07/1999,07/2001,1999,2001,Petrol,5980,6.0,12,Saloon,"Rear-Wheel Drive","M73 B54 (5412AG)",
+6859,2224,"5.0 (258 KW / 351 hp)",258,351,06/1990,05/1994,1990,1994,Petrol,4988,5.0,12,Coupe,"Rear-Wheel Drive","M70 B50 (5012KA)",
+6860,2224,"5.6 (306 KW / 416 hp)",306,416,11/1992,1996,1992,1996,Petrol,5646,5.6,12,Coupe,"Rear-Wheel Drive","M70 B57 (5714KA)",
+6861,2225,"2.7 (150 KW / 204 hp)",150,204,09/1987,06/1992,1987,1992,Petrol,2693,2.7,6,Saloon,"Rear-Wheel Drive","M20 B27 (27EH2)",
+6862,2225,"2.7 Allrad (150 KW / 204 hp)",150,204,09/1987,06/1992,1987,1992,Petrol,2693,2.7,6,Saloon,"All-wheel Drive","M20 B27 (27EH2)",
+6863,2226,"3.0 (184 KW / 250 hp)",184,250,04/1993,1995,1993,1995,Petrol,2997,3.0,6,Saloon,"Rear-Wheel Drive","M60 B30 (308S1K)",
+6864,2226,"3.2 (195 KW / 265 hp)",195,265,04/1996,04/1999,1996,1999,Petrol,3152,3.2,6,Saloon,"Rear-Wheel Drive","M60 B30 (308S)",
+6865,2227,"3.3 (206 KW / 280 hp)",206,280,03/1999,07/2002,1999,2002,Petrol,3300,3.3,6,Saloon,"Rear-Wheel Drive","M52 B28 (286S)",
+6866,2227,"3.3 Allrad (206 KW / 280 hp)",206,280,11/2001,01/2005,2001,2005,Petrol,3300,3.3,6,Saloon,"All-wheel Drive","M52 B28 (286S7T)",
+6867,2227,"3.4 S (224 KW / 305 hp)",224,305,08/2002,01/2006,2002,2006,Petrol,3346,3.4,6,Saloon,"Rear-Wheel Drive","M52 B28 (286ST5)",
+6868,2228,"Bi-Turbo (265 KW / 360 hp)",265,360,09/2007,03/2010,2007,2010,Petrol,2979,3.0,6,Saloon,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6869,2228,"Bi-Turbo Allrad (265 KW / 360 hp)",265,360,03/2008,03/2010,2008,2010,Petrol,2979,3.0,6,Saloon,"All-wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6870,2228,"S Bi-Turbo (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Saloon,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6871,2228,"S Bi-Turbo Allrad (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Saloon,"All-wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6872,2229,"Biturbo (301 KW / 409 hp)",301,409,03/2013,02/2017,2013,2017,Petrol,2979,3.0,6,Saloon,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6873,2229,"Biturbo Allrad (301 KW / 409 hp)",301,409,03/2013,02/2017,2013,2017,Petrol,2979,3.0,6,Saloon,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6874,2229,"S Biturbo (324 KW / 440 hp)",324,440,03/2017,08/2018,2017,2018,Petrol,2979,3.0,6,Saloon,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6875,2229,"S Biturbo Allrad (324 KW / 440 hp)",324,440,03/2017,08/2018,2017,2018,Petrol,2979,3.0,6,Saloon,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6876,2230,"Biturbo Allrad (340 KW / 462 hp)",340,462,09/2019,2026,2019,2026,Petrol,2993,3.0,6,Saloon,"All-wheel Drive","S58 B30 A","Yes (AGM/EFB)"
+6877,2231,"2.7 (150 KW / 204 hp)",150,204,09/1987,06/1992,1987,1992,Petrol,2693,2.7,6,Convertible,"Rear-Wheel Drive","M20 B27 (27EH2)",
+6878,2232,"3.0 (184 KW / 250 hp)",184,250,04/1993,02/1996,1993,1996,Petrol,2997,3.0,6,Convertible,"Rear-Wheel Drive","M60 B30 (308S1K)",
+6879,2232,"3.2 (195 KW / 265 hp)",195,265,04/1996,03/1999,1996,1999,Petrol,3152,3.2,6,Convertible,"Rear-Wheel Drive","M60 B30 (308S)",
+6880,2233,"3.3 (206 KW / 280 hp)",206,280,10/2000,07/2002,2000,2002,Petrol,3300,3.3,6,Convertible,"Rear-Wheel Drive","M52 B28 (286S7T)",
+6881,2233,"3.4 S (224 KW / 305 hp)",224,305,11/2002,2005,2002,2005,Petrol,3346,3.4,6,Convertible,"Rear-Wheel Drive","M52 B28 (286ST5)",
+6882,2234,"BiTurbo (265 KW / 360 hp)",265,360,09/2007,03/2010,2007,2010,Petrol,2979,3.0,6,Convertible,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6883,2234,"S Bi-Turbo (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Convertible,"Rear-Wheel Drive","N54 B30 B","Yes (AGM/EFB)"
+6884,2235,"3.2 (195 KW / 265 hp)",195,265,04/1996,03/1999,1996,1999,Petrol,3152,3.2,6,Coupe,"Rear-Wheel Drive","M60 B30 (308S)",
+6885,2236,"3.3 (206 KW / 280 hp)",206,280,03/1999,07/2002,1999,2002,Petrol,3300,3.3,6,Coupe,"Rear-Wheel Drive","M52 B28 (286S)",
+6886,2236,"3.4 S (224 KW / 305 hp)",224,305,11/2002,01/2006,2002,2006,Petrol,3346,3.4,6,Coupe,"Rear-Wheel Drive","M52 B28 (286ST5)",
+6887,2237,"Bi-Turbo (265 KW / 360 hp)",265,360,09/2007,03/2010,2007,2010,Petrol,2979,3.0,6,Coupe,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6888,2237,"Bi-Turbo Allrad (265 KW / 360 hp)",265,360,03/2008,03/2010,2008,2010,Petrol,2979,3.0,6,Coupe,"All-wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6889,2237,"GT3 (300 KW / 408 hp)",300,408,03/2012,2013,2012,2013,Petrol,2979,3.0,6,Coupe,"Rear-Wheel Drive","N54 B30 A","Not required"
+6890,2237,"S Bi-Turbo (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Coupe,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6891,2237,"S Bi-Turbo Allrad (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Coupe,"All-wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6892,2238,"2.7 (150 KW / 204 hp)",150,204,09/1987,06/1992,1987,1992,Petrol,2693,2.7,6,Estate,"Rear-Wheel Drive","M20 B27 (27EH2)",
+6893,2239,"3.0 (184 KW / 250 hp)",184,250,04/1993,02/1996,1993,1996,Petrol,2997,3.0,6,Estate,"Rear-Wheel Drive","M60 B30 (308S1K)",
+6894,2239,"3.2 (195 KW / 265 hp)",195,265,04/1996,03/1999,1996,1999,Petrol,3152,3.2,6,Estate,"Rear-Wheel Drive","M60 B30 (308S6K)",
+6895,2240,"3.3 (206 KW / 280 hp)",206,280,03/1999,07/2002,1999,2002,Petrol,3300,3.3,6,Estate,"Rear-Wheel Drive","M52 B28 (286S)",
+6896,2240,"3.3 Allrad (206 KW / 280 hp)",206,280,11/2001,01/2005,2001,2005,Petrol,3300,3.3,6,Estate,"All-wheel Drive","M52 B28 (286S7T)",
+6897,2240,"3.4 S (224 KW / 305 hp)",224,305,08/2002,01/2006,2002,2006,Petrol,3346,3.4,6,Estate,"Rear-Wheel Drive","M52 B28 (286ST5)",
+6898,2241,"Bi-Turbo (265 KW / 360 hp)",265,360,09/2007,03/2010,2007,2010,Petrol,2979,3.0,6,Estate,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6899,2241,"Bi-Turbo Allrad (265 KW / 360 hp)",265,360,03/2008,03/2010,2008,2010,Petrol,2979,3.0,6,Estate,"All-wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6900,2241,"S Bi-Turbo (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Estate,"Rear-Wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6901,2241,"S Bi-Turbo Allrad (294 KW / 400 hp)",294,400,04/2010,05/2013,2010,2013,Petrol,2979,3.0,6,Estate,"All-wheel Drive","N54 B30 A","Yes (AGM/EFB)"
+6902,2242,"Biturbo (301 KW / 409 hp)",301,409,03/2013,02/2017,2013,2017,Petrol,2979,3.0,6,Estate,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6903,2242,"Biturbo Allrad (301 KW / 409 hp)",301,409,03/2013,02/2017,2013,2017,Petrol,2979,3.0,6,Estate,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6904,2242,"S Biturbo (324 KW / 440 hp)",324,440,03/2017,06/2019,2017,2019,Petrol,2979,3.0,6,Estate,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6905,2242,"S Biturbo Allrad (324 KW / 440 hp)",324,440,03/2017,06/2019,2017,2019,Petrol,2979,3.0,6,Estate,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6906,2243,"Biturbo Allrad (340 KW / 462 hp)",340,462,09/2019,2026,2019,2026,Petrol,2993,3.0,6,Estate,"All-wheel Drive","S58 B30 A","Yes (AGM/EFB)"
+6907,2244,"Biturbo (301 KW / 409 hp)",301,409,03/2014,02/2017,2014,2017,Petrol,2979,3.0,6,Convertible,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6908,2244,"S Biturbo (324 KW / 440 hp)",324,440,03/2017,08/2018,2017,2018,Petrol,2979,3.0,6,Convertible,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6909,2244,"S Biturbo (332 KW / 452 hp)",332,452,09/2018,2026,2018,2026,Petrol,2979,3.0,6,Convertible,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6910,2245,"3.0 B4 BiTurbo (301 KW / 409 hp)",301,409,03/2014,02/2017,2014,2017,Petrol,2979,3.0,6,Coupe,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6911,2245,"3.0 B4 BiTurbo Allrad (301 KW / 409 hp)",301,409,03/2014,02/2017,2014,2017,Petrol,2979,3.0,6,Coupe,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6912,2245,"S Biturbo (324 KW / 440 hp)",324,440,03/2017,08/2018,2017,2018,Petrol,2979,3.0,6,Coupe,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6913,2245,"S Biturbo (332 KW / 452 hp)",332,452,09/2018,2026,2018,2026,Petrol,2979,3.0,6,Coupe,"Rear-Wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6914,2245,"S Biturbo Allrad (324 KW / 440 hp)",324,440,03/2017,08/2018,2017,2018,Petrol,2979,3.0,6,Coupe,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6915,2245,"S Biturbo Allrad (332 KW / 452 hp)",332,452,09/2018,2026,2018,2026,Petrol,2979,3.0,6,Coupe,"All-wheel Drive","N55 B30 A","Yes (AGM/EFB)"
+6916,2246,"4.4 (368 KW / 500 hp)",368,500,03/2005,09/2010,2005,2010,Petrol,4398,4.4,8,Saloon,"Rear-Wheel Drive",N62B44A19,"Not required"
+6917,2246,"S (390 KW / 530 hp)",390,530,10/2007,03/2010,2007,2010,Petrol,4398,4.4,8,Saloon,"Rear-Wheel Drive","N62 B44 FB","Not required"
+6918,2247,"Biturbo (373 KW / 507 hp)",373,507,09/2010,2011,2010,2011,Petrol,4395,4.4,8,Saloon,"Rear-Wheel Drive","N63 B44 A","Not required"
+6919,2247,"Biturbo (397 KW / 540 hp)",397,540,2012,2014,2012,2014,Petrol,4395,4.4,8,Saloon,"Rear-Wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6920,2247,"Biturbo (441 KW / 600 hp)",441,600,2015,2016,2015,2016,Petrol,4395,4.4,8,Saloon,"Rear-Wheel Drive","N63 B44 A","Not required"
+6921,2248,"Biturbo (447 KW / 608 hp)",447,608,03/2017,06/2020,2017,2020,Petrol,4395,4.4,8,Saloon,"All-wheel Drive","N63 B44 C, N63 M30 A","Not required"
+6922,2249,"4.4 (368 KW / 500 hp)",368,500,03/2005,09/2010,2005,2010,Petrol,4398,4.4,8,Estate,"Rear-Wheel Drive",N62B44A19,"Not required"
+6923,2249,"S (390 KW / 530 hp)",390,530,10/2007,03/2010,2007,2010,Petrol,4398,4.4,8,Estate,"Rear-Wheel Drive","N62 B44 FB","Yes (AGM/EFB)"
+6924,2250,"Biturbo (373 KW / 507 hp)",373,507,09/2010,2011,2010,2011,Petrol,4395,4.4,8,Estate,"Rear-Wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6925,2250,"Biturbo (397 KW / 540 hp)",397,540,2012,2014,2012,2014,Petrol,4395,4.4,8,Estate,"Rear-Wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6926,2250,"Biturbo (441 KW / 600 hp)",441,600,2015,2016,2015,2016,Petrol,4395,4.4,8,Estate,"Rear-Wheel Drive","N63 B44 A","Not required"
+6927,2251,"Biturbo (447 KW / 608 hp)",447,608,03/2017,06/2020,2017,2020,Petrol,4395,4.4,8,Estate,"All-wheel Drive","N63 B44 C, N63 M30 A","Not required"
+6928,2252,"2.8 (154 KW / 209 hp)",154,209,11/1983,07/1986,1983,1986,Petrol,2788,2.8,6,Saloon,"Rear-Wheel Drive","M30 B28 (28EP2)",
+6929,2252,"3.4 (187 KW / 254 hp)",187,254,08/1986,1990,1986,1990,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34C20)",
+6930,2252,"3.4 (192 KW / 261 hp)",192,261,08/1984,07/1987,1984,1987,Petrol,3430,3.4,6,Saloon,"Rear-Wheel Drive","M30 B34 (34C20)",
+6931,2253,"2.8 (177 KW / 241 hp)",177,241,03/1992,07/1993,1992,1993,Petrol,2753,2.8,6,Saloon,"Rear-Wheel Drive","M30 B28 (28C40)",
+6932,2254,"4.4 (368 KW / 500 hp)",368,500,04/2006,08/2007,2006,2007,Petrol,4398,4.4,8,Convertible,"Rear-Wheel Drive","N62 B44 A",
+6933,2254,"4.4 (390 KW / 530 hp)",390,530,08/2007,08/2010,2007,2010,Petrol,4398,4.4,8,Convertible,"Rear-Wheel Drive","N62 B44 A","Not required"
+6934,2255,"Biturbo (397 KW / 540 hp)",397,540,09/2011,09/2014,2011,2014,Petrol,4395,4.4,8,Convertible,"Rear-Wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6935,2255,"Biturbo (441 KW / 600 hp)",441,600,2015,03/2016,2015,2016,Petrol,4395,4.4,8,Convertible,"Rear-Wheel Drive","N63 B44 B","Not required"
+6936,2256,"4.4 (368 KW / 500 hp)",368,500,04/2006,08/2007,2006,2007,Petrol,4398,4.4,8,Coupe,"Rear-Wheel Drive","N62 B44 A",
+6937,2256,"4.4 (390 KW / 530 hp)",390,530,08/2007,08/2010,2007,2010,Petrol,4398,4.4,8,Coupe,"Rear-Wheel Drive","N62 B44 A","Not required"
+6938,2257,"Biturbo (397 KW / 540 hp)",397,540,09/2011,09/2014,2011,2014,Petrol,4395,4.4,8,Coupe,"Rear-Wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6939,2257,"Biturbo (441 KW / 600 hp)",441,600,2015,03/2016,2015,2016,Petrol,4395,4.4,8,Coupe,"Rear-Wheel Drive","N63 B44 B","Not required"
+6940,2258,"Biturbo Allrad (397 KW / 540 hp)",397,540,04/2014,2014,2014,2014,Petrol,4395,4.4,8,Coupe,"All-wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6941,2258,"Biturbo Allrad (441 KW / 600 hp)",441,600,2015,03/2016,2015,2016,Petrol,4395,4.4,8,Coupe,"All-wheel Drive","N63 B44 B","Not required"
+6942,2259,"4.4 (368 KW / 500 hp)",368,500,12/2003,06/2008,2003,2008,Petrol,4398,4.4,8,Saloon,"Rear-Wheel Drive",N62B44A19,
+6943,2260,"Biturbo (373 KW / 507 hp)",373,507,03/2009,06/2012,2009,2012,Petrol,4395,4.4,8,Saloon,"Rear-Wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6944,2260,"Biturbo (397 KW / 540 hp)",397,540,07/2012,07/2015,2012,2015,Petrol,4395,4.4,8,Saloon,"Rear-Wheel Drive","N63 B44 B","Not required"
+6945,2260,"Biturbo Allrad (373 KW / 507 hp)",373,507,09/2010,06/2012,2010,2012,Petrol,4395,4.4,8,Saloon,"All-wheel Drive","N63 B44 A","Yes (AGM/EFB)"
+6946,2260,"Biturbo Allrad (397 KW / 540 hp)",397,540,07/2012,07/2015,2012,2015,Petrol,4395,4.4,8,Saloon,"All-wheel Drive","N63 B44 B","Not required"
+6947,2261,"Biturbo Allrad (447 KW / 608 hp)",447,608,02/2016,2026,2016,2026,Petrol,4395,4.4,8,Saloon,"All-wheel Drive","N63 B44 C, N63 M30 A, N63 M50 A","Yes (AGM/EFB)"
+6948,2261,"Biturbo Heckantrieb (447 KW / 608 hp)",447,608,03/2017,2026,2017,2026,Petrol,4395,4.4,8,Saloon,"Rear-Wheel Drive","N63 B44 C, N63 M30 A, N63 M50 A","Yes (AGM/EFB)"
+6949,2262,"4.6 (245 KW / 333 hp)",245,333,1995,03/1998,1995,1998,Petrol,4619,4.6,8,Saloon,"Rear-Wheel Drive","F2/1 (M60 B46)",
+6950,2263,"4.6 (245 KW / 333 hp)",245,333,1995,11/1998,1995,1998,Petrol,4619,4.6,8,Convertible,"Rear-Wheel Drive","F2/1 (M60 B46)",
+6951,2264,"4.6 (245 KW / 333 hp)",245,333,1995,03/1998,1995,1998,Petrol,4619,4.6,8,Coupe,"Rear-Wheel Drive","F2/1 (M60 B46)",
+6952,2265,"4.6 (245 KW / 333 hp)",245,333,1995,03/1998,1995,1998,Petrol,4619,4.6,8,Estate,"Rear-Wheel Drive","F2/1 (M60 B46)",
+6953,2266,"3.0 D Biturbo (180 KW / 245 hp)",180,245,04/2000,10/2003,2000,2003,Diesel,2926,3.0,6,Saloon,"Rear-Wheel Drive","M57 D30 (306DE1)",
+6954,2267,"3.0 D Biturbo (180 KW / 245 hp)",180,245,04/2000,10/2003,2000,2003,Diesel,2926,3.0,6,Estate,"Rear-Wheel Drive","M57 D30 (306DE1)",
+6955,2268,"2.0 (147 KW / 200 hp)",147,200,12/2005,04/2008,2005,2008,Diesel,1995,2.0,4,Saloon,"Rear-Wheel Drive","M47 D20 (204D4)",
+6956,2268,"2.0 Bi-Turbo (157 KW / 214 hp)",157,214,07/2008,05/2013,2008,2013,Diesel,1995,2.0,4,Saloon,"Rear-Wheel Drive","N47 D20 D","Yes (AGM/EFB)"
+6957,2269,"Biturbo (257 KW / 350 hp)",257,350,07/2013,07/2018,2013,2018,Diesel,2993,3.0,6,Saloon,"Rear-Wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6958,2270,"S (261 KW / 355 hp)",261,355,05/2020,2026,2020,2026,Diesel/Electro,2993,3.0,6,Saloon,"All-wheel Drive","B57 D30 B",
+6959,2271,"2.0 Bi-Turbo (157 KW / 214 hp)",157,214,07/2008,05/2013,2008,2013,Diesel,1995,2.0,4,Coupe,"Rear-Wheel Drive","N47 D20 D","Yes (AGM/EFB)"
+6960,2272,"2.0 (147 KW / 200 hp)",147,200,12/2005,04/2008,2005,2008,Diesel,1995,2.0,4,Estate,"Rear-Wheel Drive","M47 D20 (204D4)",
+6961,2272,"2.0 Bi-Turbo (157 KW / 214 hp)",157,214,07/2008,05/2013,2008,2013,Diesel,1995,2.0,4,Estate,"Rear-Wheel Drive","N47 D20 D","Yes (AGM/EFB)"
+6962,2273,"Biturbo (257 KW / 350 hp)",257,350,07/2013,07/2018,2013,2018,Diesel,2993,3.0,6,Estate,"Rear-Wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6963,2273,"Biturbo Allrad (257 KW / 350 hp)",257,350,07/2013,07/2018,2013,2018,Diesel,2993,3.0,6,Estate,"All-wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6964,2274,"S (261 KW / 355 hp)",261,355,05/2020,2026,2020,2026,Diesel/Electro,2993,3.0,6,Estate,"All-wheel Drive","B57 D30 B",
+6965,2275,"Biturbo (257 KW / 350 hp)",257,350,09/2014,2026,2014,2026,Diesel,2993,3.0,6,Convertible,"Rear-Wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6966,2276,"Biturbo (257 KW / 350 hp)",257,350,09/2014,2026,2014,2026,Diesel,2993,3.0,6,Coupe,"Rear-Wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6967,2277,"Biturbo (257 KW / 350 hp)",257,350,09/2011,2016,2011,2016,Diesel,2993,3.0,6,Saloon,"Rear-Wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6968,2278,"S Allrad (240 KW / 326 hp)",240,326,11/2018,10/2020,2018,2020,Diesel,2993,3.0,6,Saloon,"All-wheel Drive","B57 D30 C","Yes (AGM/EFB)"
+6969,2278,"S Allrad (285 KW / 388 hp)",285,388,07/2017,06/2020,2017,2020,Diesel,2993,3.0,6,Saloon,"All-wheel Drive","B57 D30 C","Yes (AGM/EFB)"
+6970,2279,"Biturbo (257 KW / 350 hp)",257,350,09/2011,2016,2011,2016,Diesel,2993,3.0,6,Estate,"Rear-Wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6971,2280,"S Allrad (285 KW / 388 hp)",285,388,07/2017,06/2020,2017,2020,Diesel,2993,3.0,6,Estate,"All-wheel Drive","B57 D30 C","Yes (AGM/EFB)"
+6972,2281,"2.7 (147 KW / 200 hp)",147,200,08/1990,09/1991,1990,1991,Petrol,2693,2.7,6,Convertible,"Rear-Wheel Drive",C2/6,
+6973,2282,"3.3 (221 KW / 300 hp)",221,300,07/2003,2005,2003,2005,Petrol,3346,3.3,6,Convertible,"Rear-Wheel Drive","E 5/2",
+6974,2283,"4.8 V8 (280 KW / 381 hp)",280,381,06/2002,10/2003,2002,2003,Petrol,4837,4.8,8,Convertible,"Rear-Wheel Drive","M62 B48 (488S2)",
+6975,2284,"Biturbo (457 KW / 621 hp)",457,621,05/2020,2026,2020,2026,Petrol,4395,4.4,8,SUV,"All-wheel Drive","N63 B44 D","Yes (AGM/EFB)"
+6976,2285,"Biturbo Allrad (257 KW / 350 hp)",257,350,04/2013,06/2018,2013,2018,Diesel,2993,3.0,6,SUV,"All-wheel Drive","N57 D30 B","Yes (AGM/EFB)"
+6977,2286,"Biturbo Allrad (245 KW / 333 hp)",245,333,11/2018,10/2020,2018,2020,Diesel,2993,3.0,6,SUV,"All-wheel Drive","B57 D30 A","Yes (AGM/EFB)"
+6978,2286,"Biturbo Allrad (285 KW / 388 hp)",285,388,07/2018,2026,2018,2026,Diesel,2993,3.0,6,SUV,"All-wheel Drive","B57 D30 A","Yes (AGM/EFB)"
+6979,2287,"Biturbo Allrad (285 KW / 388 hp)",285,388,07/2018,2026,2018,2026,Diesel,2993,3.0,6,SUV,"All-wheel Drive","B57 D30 A","Yes (AGM/EFB)"
+30842,4918,"1.4 BiFuel (940Fxa1A, 940Fxt1A) (88 KW / 120 hp)",88,120,12/2011,02/2017,2011,2017,"Petrol/Liquified Petroleum Gas (LPG)",1368,1.4,4,Hatchback,"Front-Wheel Drive","198 A4.000","Yes (AGM/EFB)"
+30843,4918,"1.4 TB (940.Fya1A) (110 KW / 150 hp)",110,150,09/2014,10/2018,2014,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","940 C2.000","Yes (AGM/EFB)"
+30844,4918,"1.4 TB (940Fxa1A, 940Fxt1A) (88 KW / 120 hp)",88,120,04/2010,2020,2010,2020,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","198 A4.000, 940 B7.000","Yes (AGM/EFB)"
+30845,4918,"1.4 TB (940Fxb1A, 940FXB11) (125 KW / 170 hp)",125,170,04/2010,10/2018,2010,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","940 A2.000","Yes (AGM/EFB)"
+30846,4918,"1.4 TB (940Fxf1A) (85 KW / 116 hp)",85,116,04/2010,02/2016,2010,2016,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","940 A6.000","Yes (AGM/EFB)"
+30847,4918,"1.4 TB (940Fxg1A) (120 KW / 163 hp)",120,163,04/2010,10/2018,2010,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A8.000","Yes (AGM/EFB)"
+30848,4918,"1.4 TB (940Fxn1A, 940Fxu1A) (77 KW / 105 hp)",77,105,04/2011,02/2017,2011,2017,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","940 B1.000, 940 B8.000","Yes (AGM/EFB)"
+30849,4918,"1.6 Jtdm (940Fxd1A) (77 KW / 105 hp)",77,105,04/2010,02/2016,2010,2016,Diesel,1598,1.6,4,Hatchback,"Front-Wheel Drive","940 A3.000","Yes (AGM/EFB)"
+30850,4918,"1.6 Jtdm (940FYB11, 940Fyb1A, 940FYF11, 940Fyf1A) (88 KW / 120 hp)",88,120,02/2015,2020,2015,2020,Diesel,1598,1.6,4,Hatchback,"Front-Wheel Drive","940 C5.000, 940 C1.000, 552 80 444","Yes (AGM/EFB)"
+30851,4918,"1.6 Jtdm (940FYE11, 940Fye1A) (85 KW / 116 hp)",85,116,09/2015,10/2018,2015,2018,Diesel,1598,1.6,4,Hatchback,"Front-Wheel Drive","940 C5.000","Yes (AGM/EFB)"
+30852,4918,"1.8 TBi (940Fxc1A) (169 KW / 230 hp)",169,230,04/2010,09/2013,2010,2013,Petrol,1742,1.8,4,Hatchback,"Front-Wheel Drive","940 A1.000","Not required"
+30853,4918,"1.8 TBi (940Fxc1A) (173 KW / 235 hp)",173,235,04/2010,02/2016,2010,2016,Petrol,1742,1.8,4,Hatchback,"Front-Wheel Drive","940 A1.000","Not required"
+30854,4918,"1.8 TBi (940FXR11) (177 KW / 241 hp)",177,241,09/2013,10/2018,2013,2018,Petrol,1742,1.8,4,Hatchback,"Front-Wheel Drive","940 B2.000","Not required"
+30855,4918,"2.0 Jtdm (940.Fxl1A) (103 KW / 140 hp)",103,140,04/2010,2020,2010,2020,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","940 A5.000","Yes (AGM/EFB)"
+30856,4918,"2.0 Jtdm (940Fxe1A, 940FXG11) (125 KW / 170 hp)",125,170,04/2010,2020,2010,2020,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","940 A4.000, 552 83 099","Yes (AGM/EFB)"
+30857,4918,"2.0 Jtdm (940Fxh1A, 940FXH11, 940FXZ11, 940Fxz1A) (120 KW / 163 hp)",120,163,04/2010,10/2018,2010,2018,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","940 A7.000, 940 B9.000","Yes (AGM/EFB)"
+30858,4918,"2.0 Jtdm (940Fxm1A, 940Fxs1A, 940Fyd1A) (100 KW / 136 hp)",100,136,04/2010,02/2016,2010,2016,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","940 A8.000, 940 B6.000, 940 C4.000","Yes (AGM/EFB)"
+30859,4918,"2.0 Jtdm (940Fxq1A, 940Fyc1A) (110 KW / 150 hp)",110,150,08/2013,10/2018,2013,2018,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","940 B5.000, 940 C3.000","Yes (AGM/EFB)"
+30860,4918,"2.0 Jtdm (940FXV11) (129 KW / 175 hp)",129,175,11/2013,10/2018,2013,2018,Diesel,1956,2.0,4,Hatchback,"Front-Wheel Drive","940 B4.000","Yes (AGM/EFB)"
+30861,4919,"1.4 (940Fxa1A) (88 KW / 120 hp)",88,120,04/2011,02/2016,2011,2016,Petrol,1368,1.4,4,"Hatchback Van","Front-Wheel Drive","198 A4.000","Yes (AGM/EFB)"
+30862,4919,"1.4 (940Fxb1A) (125 KW / 170 hp)",125,170,04/2011,2020,2011,2020,Petrol,1368,1.4,4,"Hatchback Van","Front-Wheel Drive","940 A2.000","Yes (AGM/EFB)"
+30863,4919,"1.6 Jtdm (940Fxd1A) (77 KW / 105 hp)",77,105,04/2011,02/2016,2011,2016,Diesel,1598,1.6,4,"Hatchback Van","Front-Wheel Drive","940 A3.000","Yes (AGM/EFB)"
+30864,4919,"1.8 (940Fxc1A) (173 KW / 235 hp)",173,235,04/2011,02/2016,2011,2016,Petrol,1742,1.8,4,"Hatchback Van","Front-Wheel Drive","940 A1.000","Not required"
+30865,4919,"2.0 Jtdm (940Fxe1A) (125 KW / 170 hp)",125,170,04/2011,02/2016,2011,2016,Diesel,1956,2.0,4,"Hatchback Van","Front-Wheel Drive","940 A4.000","Yes (AGM/EFB)"
+30866,4919,"2.0 Jtdm (940Fxl1A) (103 KW / 140 hp)",103,140,07/2013,02/2016,2013,2016,Diesel,1956,2.0,4,"Hatchback Van","Front-Wheel Drive","940 A5.000","Yes (AGM/EFB)"
+30867,4919,"2.0 Jtdm (940Fxq1A) (110 KW / 150 hp)",110,150,08/2013,02/2016,2013,2016,Diesel,1956,2.0,4,"Hatchback Van","Front-Wheel Drive","940 B5.000","Yes (AGM/EFB)"
+30868,4919,"2.0 Jtdm (940FXV11) (129 KW / 175 hp)",129,175,05/2015,2020,2015,2020,Diesel,1956,2.0,4,"Hatchback Van","Front-Wheel Drive","940 B4.000","Yes (AGM/EFB)"
+30869,4920,"1.8 MPI (939Axl1A) (103 KW / 140 hp)",103,140,06/2005,11/2011,2005,2011,Petrol,1796,1.8,4,Saloon,"Front-Wheel Drive","939 A4.000","Not required"
+30870,4920,"1.8 TBi (939.Axn1B) (147 KW / 200 hp)",147,200,05/2009,2012,2009,2012,Petrol,1742,1.8,4,Saloon,"Front-Wheel Drive","939 B1.000","Not required"
+30871,4920,"1.9 Jtdm 16V (939Axc1B, 939AXC12) (110 KW / 150 hp)",110,150,09/2005,11/2011,2005,2011,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","939 A2.000","Not required"
+30872,4920,"1.9 Jtdm 16V (939Axf1B, 939Axc1B) (100 KW / 136 hp)",100,136,09/2005,11/2011,2005,2011,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","939 A8.000, 937 A8.000","Not required"
+30873,4920,"1.9 Jtdm 8V (939Axe1B, 939Bxe1B, 939Bxh1B) (85 KW / 115 hp)",85,115,09/2005,11/2011,2005,2011,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","939 A7.000, 937 A7.000","Not required"
+30874,4920,"1.9 Jtdm 8V (939Axe1B) (88 KW / 120 hp)",88,120,09/2005,11/2011,2005,2011,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","939 A1.000","Not required"
+30875,4920,"1.9 JTS (939Axa1B) (118 KW / 160 hp)",118,160,09/2005,11/2011,2005,2011,Petrol,1859,1.9,4,Saloon,"Front-Wheel Drive","939 A6.000","Not required"
+30876,4920,"2.0 Jtdm (939Axp1B) (125 KW / 170 hp)",125,170,05/2009,11/2011,2009,2011,Diesel,1956,2.0,4,Saloon,"Front-Wheel Drive","939 B3.000","Not required"
+30877,4920,"2.0 Jtdm (939Axq1B) (120 KW / 163 hp)",120,163,05/2009,11/2011,2009,2011,Diesel,1956,2.0,4,Saloon,"Front-Wheel Drive","844 A2.000","Not required"
+30878,4920,"2.0 Jtdm (939Axr1B) (100 KW / 136 hp)",100,136,06/2010,11/2011,2010,2011,Diesel,1956,2.0,4,Saloon,"Front-Wheel Drive","939 B4.000","Not required"
+30879,4920,"2.2 JTS (939Axb1B, 939AXB11) (136 KW / 185 hp)",136,185,09/2005,11/2011,2005,2011,Petrol,2198,2.2,4,Saloon,"Front-Wheel Drive","939 A5.000","Not required"
+30880,4920,"2.4 Jtdm (939AXD) (154 KW / 210 hp)",154,210,07/2007,11/2011,2007,2011,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","939 A9.000","Not required"
+30881,4920,"2.4 Jtdm (939AXD12, 939Axd1B) (147 KW / 200 hp)",147,200,09/2005,11/2011,2005,2011,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","939 A3.000","Not required"
+30882,4920,"2.4 Jtdm Q4 (939Axmb2) (154 KW / 210 hp)",154,210,05/2007,11/2011,2007,2011,Diesel,2387,2.4,5,Saloon,"All-wheel Drive","939 A9.000","Not required"
+30883,4920,"3.2 JTS (939Axg2B) (191 KW / 260 hp)",191,260,2008,11/2011,2008,2011,Petrol,3195,3.2,6,Saloon,"Front-Wheel Drive","939 A.000","Not required"
+30884,4920,"3.2 JTS Q4 (939Axh1B, 939AXG22) (191 KW / 260 hp)",191,260,12/2005,11/2011,2005,2011,Petrol,3195,3.2,6,Saloon,"All-wheel Drive","939 A.000","Not required"
+30885,4921,"1.8 MPI (939Bxl1A) (103 KW / 140 hp)",103,140,06/2005,11/2011,2005,2011,Petrol,1796,1.8,4,Estate,"Front-Wheel Drive","939 A4.000","Not required"
+30886,4921,"1.8 TBi (939Bxn1B) (147 KW / 200 hp)",147,200,07/2009,11/2011,2009,2011,Petrol,1742,1.8,4,Estate,"Front-Wheel Drive","939 B1.000","Not required"
+30887,4921,"1.9 Jtdm 16V (939Bxc1B, 939BXC12) (110 KW / 150 hp)",110,150,03/2006,11/2011,2006,2011,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","939 A2.000","Not required"
+30888,4921,"1.9 Jtdm 16V (939Bxc1B) (100 KW / 136 hp)",100,136,03/2006,11/2011,2006,2011,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","937 A8.000","Not required"
+30889,4921,"1.9 Jtdm 8V (939Axh1B, 939Bxh1B) (85 KW / 115 hp)",85,115,03/2006,11/2011,2006,2011,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","937 A7.000","Not required"
+30890,4921,"1.9 Jtdm 8V (939Bxe1B) (88 KW / 120 hp)",88,120,03/2006,11/2011,2006,2011,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","939 A1.000","Not required"
+30891,4921,"1.9 JTS (939Bxa1B) (118 KW / 160 hp)",118,160,03/2006,11/2011,2006,2011,Petrol,1859,1.9,4,Estate,"Front-Wheel Drive","939 A6.000","Not required"
+30892,4921,"2.0 Jtdm (939Bxp1B) (125 KW / 170 hp)",125,170,07/2009,11/2011,2009,2011,Diesel,1956,2.0,4,Estate,"Front-Wheel Drive","939 B3.000","Not required"
+30893,4921,"2.0 Jtdm (939Bxq1B) (120 KW / 163 hp)",120,163,05/2009,11/2011,2009,2011,Diesel,1956,2.0,4,Estate,"Front-Wheel Drive","844 A2.000","Not required"
+30894,4921,"2.0 Jtdm (939Bxr1B) (100 KW / 136 hp)",100,136,06/2010,11/2011,2010,2011,Diesel,1956,2.0,4,Estate,"Front-Wheel Drive","939 B4.000","Not required"
+30895,4921,"2.2 JTS (939Bxb1B, 939BXB11) (136 KW / 185 hp)",136,185,03/2006,11/2011,2006,2011,Petrol,2198,2.2,4,Estate,"Front-Wheel Drive","939 A5.000","Not required"
+30896,4921,"2.4 Jtdm (939.Bxm1B) (154 KW / 210 hp)",154,210,05/2007,2012,2007,2012,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","939 A9.000","Not required"
+30897,4921,"2.4 Jtdm (939Bxd1B, 939BXD12) (147 KW / 200 hp)",147,200,03/2006,11/2011,2006,2011,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","939 A3.000","Not required"
+30898,4921,"2.4 Jtdm Q4 (939Bxm2B) (154 KW / 210 hp)",154,210,05/2007,11/2011,2007,2011,Diesel,2387,2.4,5,Estate,"All-wheel Drive","939 A9.000","Not required"
+30899,4921,"3.2 JTS (939Bxh1B) (191 KW / 260 hp)",191,260,02/2008,11/2011,2008,2011,Petrol,3195,3.2,6,Estate,"Front-Wheel Drive","939 A.000","Not required"
+30900,4921,"3.2 JTS Q4 (939Bxg2B, 939BXG22) (191 KW / 260 hp)",191,260,03/2006,11/2011,2006,2011,Petrol,3195,3.2,6,Estate,"All-wheel Drive","939 A.000","Not required"
+30901,4922,"0.9 TwinAir (955.Axw1B) (63 KW / 86 hp)",63,86,07/2011,2013,2011,2013,Petrol,875,0.9,2,Hatchback,"Front-Wheel Drive","312 A2.000","Yes (AGM/EFB)"
+30902,4922,"0.9 TwinAir (955Axy1B, 955Axz1B) (74 KW / 101 hp)",74,101,12/2013,08/2018,2013,2018,Petrol,875,0.9,2,Hatchback,"Front-Wheel Drive","199 B6.000","Depends on version"
+30903,4922,"0.9 TwinAir (955Axy1B) (77 KW / 105 hp)",77,105,04/2013,08/2018,2013,2018,Petrol,875,0.9,2,Hatchback,"Front-Wheel Drive","199 B6.000","Depends on version"
+30904,4922,"1.3 MultiJet (955Axh1B, 955Axt1A) (66 KW / 90 hp)",66,90,08/2008,08/2010,2008,2010,Diesel,1248,1.3,4,Hatchback,"Front-Wheel Drive","199 A3.000, 955 B2.000","Not required"
+30905,4922,"1.3 MultiJet (955Axp1A, 955Ayc1A) (70 KW / 95 hp)",70,95,09/2009,10/2018,2009,2018,Diesel,1248,1.3,4,Hatchback,"Front-Wheel Drive","199 B1.000, 330 A1.000","Depends on version"
+30906,4922,"1.3 MultiJet (955Axt1A, 955Aya1A) (59 KW / 80 hp)",59,80,12/2013,2015,2013,2015,Diesel,1248,1.3,4,Hatchback,"Front-Wheel Drive","199 B8.000","Depends on version"
+30907,4922,"1.3 MultiJet (955Axt1A) (62 KW / 84 hp)",62,84,2011,2015,2011,2015,Diesel,1248,1.3,4,Hatchback,"Front-Wheel Drive","199 B4.000","Yes (AGM/EFB)"
+30908,4922,"1.4 (955.Axb1B, 955.Axu1A) (57 KW / 78 hp)",57,78,03/2011,10/2018,2011,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","350 A1.000","Yes (AGM/EFB)"
+30909,4922,"1.4 (955Axb1B, 955.Axf1B) (70 KW / 95 hp)",70,95,09/2008,08/2013,2008,2013,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","199 A6.000","Not required"
+30910,4922,"1.4 (955Axb1B) (57 KW / 78 hp)",57,78,2008,2018,2008,2018,,,,,,,,"Depends on version"
+30911,4922,"1.4 (955Axb1B) (58 KW / 78 hp)",58,78,08/2008,08/2013,2008,2013,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A1.000","Depends on version"
+30912,4922,"1.4 (955Axv1A) (51 KW / 69 hp)",51,69,05/2011,10/2018,2011,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A9.000","Not required"
+30913,4922,"1.4 Bifuel (955.Axg1A) (88 KW / 120 hp)",88,120,04/2016,10/2018,2016,2018,"Petrol/Compressed Natural Gas (CNG)",1368,1.4,4,Hatchback,"Front-Wheel Drive","198 A4.000","Depends on version"
+30914,4922,"1.4 MultiAir (955Axl1B) (77 KW / 105 hp)",77,105,09/2009,08/2013,2009,2013,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A6.000","Yes (AGM/EFB)"
+30915,4922,"1.4 MultiAir (955Axn1B) (125 KW / 170 hp)",125,170,09/2009,10/2018,2009,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","940 A2.000","Depends on version"
+30916,4922,"1.4 TB (955.AYB11, 955.Axb1B) (103 KW / 140 hp)",103,140,12/2013,10/2018,2013,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 B1.000","Depends on version"
+30917,4922,"1.4 TJet (955Axa1B) (114 KW / 155 hp)",114,155,08/2008,06/2011,2008,2011,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","199 A8.000","Not required"
+30918,4922,"1.4 TJet (955Axd1B) (110 KW / 150 hp)",110,150,09/2008,06/2011,2008,2011,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","198 A1.000","Not required"
+30919,4922,"1.4 TJet (955Axg1A) (88 KW / 120 hp)",88,120,08/2008,08/2013,2008,2013,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","198 A4.000","Not required"
+30920,4922,"1.4 Turbo MultiAir (955Axm1A, 955AXR11) (99 KW / 135 hp)",99,135,10/2009,2014,2009,2014,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A2.000, 955 A7.000","Depends on version"
+30921,4922,"1.4 Turbo MultiAir (955Axs1B, 955AXS11) (120 KW / 163 hp)",120,163,10/2009,10/2018,2009,2018,Petrol,1368,1.4,4,Hatchback,"Front-Wheel Drive","955 A8.000","Yes (AGM/EFB)"
+30922,4922,"1.6 Jtdm (955Axc1B) (88 KW / 120 hp)",88,120,08/2008,08/2015,2008,2015,Diesel,1598,1.6,4,Hatchback,"Front-Wheel Drive","198 A2.000, 955 A3.000","Depends on version"
+30923,4922,"1.6 Jtdm (955Axe1B) (85 KW / 115 hp)",85,115,08/2008,08/2015,2008,2015,Diesel,1598,1.6,4,Hatchback,"Front-Wheel Drive","955 A4.000","Depends on version"
+30924,4923,"2.0 (952Aba25B) (147 KW / 200 hp)",147,200,08/2016,2026,2016,2026,Petrol,1995,2.0,4,Saloon,"Rear-Wheel Drive","552 73 835","Yes (AGM/EFB)"
+30925,4923,"2.0 (952ACA25) (206 KW / 280 hp)",206,280,08/2016,2026,2016,2026,Petrol,1995,2.0,4,Saloon,"Rear-Wheel Drive","552 73 835, EC2","Yes (AGM/EFB)"
+30926,4923,"2.0 Q4 (952ACA45, 952ACA25) (206 KW / 280 hp)",206,280,08/2016,2026,2016,2026,Petrol,1995,2.0,4,Saloon,"All-wheel Drive","552 73 835, EC2","Yes (AGM/EFB)"
+30927,4923,"2.2 D (952AEM250, 952AEA250) (110 KW / 150 hp)",110,150,10/2015,2026,2015,2026,Diesel,2143,2.2,4,Saloon,"Rear-Wheel Drive","552 66 388, 552 68 532","Yes (AGM/EFB)"
+30928,4923,"2.2 D (952AEM250, 952AEA250) (118 KW / 160 hp)",118,160,08/2018,2026,2018,2026,Diesel,2143,2.2,4,Saloon,"Rear-Wheel Drive","552 75 156, 552 84 636, 463 35 975","Yes (AGM/EFB)"
+30929,4923,"2.2 D (952AFA25, 952AFM25, 952ALA25) (132 KW / 180 hp)",132,180,10/2015,2026,2015,2026,Diesel,2143,2.2,4,Saloon,"Rear-Wheel Drive","552 66 388, 552 68 532, 552 71 040","Yes (AGM/EFB)"
+30930,4923,"2.2 D (952AGA250, 952AGM250, 952ASM2, 952ASA2) (100 KW / 136 hp)",100,136,10/2015,2026,2015,2026,Diesel,2143,2.2,4,Saloon,"Rear-Wheel Drive","552 66 388, 552 68 532, 552 84 636, 463 35 975","Yes (AGM/EFB)"
+30931,4923,"2.2 D (952ALA25, 952AFM25, 952APA2) (140 KW / 190 hp)",140,190,08/2018,2026,2018,2026,Diesel,2143,2.2,4,Saloon,"Rear-Wheel Drive","552 68 818, 552 84 636, 463 35 975","Yes (AGM/EFB)"
+30932,4923,"2.2 D Q4 (952Afa45M, 952ANA4) (140 KW / 190 hp)",140,190,08/2018,2026,2018,2026,Diesel,2143,2.2,4,Saloon,"All-wheel Drive","552 68 818, 552 84 529","Yes (AGM/EFB)"
+30933,4923,"2.2 D Q4 (952Afa45M) (132 KW / 180 hp)",132,180,04/2017,2026,2017,2026,Diesel,2143,2.2,4,Saloon,"All-wheel Drive","552 68 818","Yes (AGM/EFB)"
+30934,4923,"2.2 D Q4 (952AHA45, 952AMA4) (154 KW / 209 hp)",154,209,11/2016,2026,2016,2026,Diesel,2143,2.2,4,Saloon,"All-wheel Drive","552 68 818, 552 84 529","Yes (AGM/EFB)"
+30935,4923,"2.9 (952AAM24) (382 KW / 519 hp)",382,519,11/2019,2026,2019,2026,Petrol,2891,2.9,6,Saloon,"Rear-Wheel Drive","670 05 0436","Yes (AGM/EFB)"
+30936,4923,"2.9 GTA (952AAM24) (397 KW / 540 hp)",397,540,05/2020,2026,2020,2026,Petrol,2891,2.9,6,Saloon,"Rear-Wheel Drive","670 05 0436","Yes (AGM/EFB)"
+30937,4923,"2.9 Quadrifoglio (952AAM24) (375 KW / 510 hp)",375,510,10/2015,2026,2015,2026,Petrol,2891,2.9,6,Saloon,"Rear-Wheel Drive","670 05 0436, EED, 670 05 2721","Yes (AGM/EFB)"
+30938,4924,"1.6 16V T.spark (937.Axa1A, 937.Axb1A, 937.Bxb1A) (88 KW / 120 hp)",88,120,2001,03/2010,2001,2010,Petrol,1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 32104","Not required"
+30939,4924,"1.6 16V T.spark ECO (937.Axa1A, 937.Bxa1A) (77 KW / 105 hp)",77,105,2001,03/2010,2001,2010,Petrol,1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 37203","Not required"
+30940,4924,"1.6 LPG (937Axa1A) (77 KW / 105 hp)",77,105,2009,03/2010,2009,2010,"Petrol/Liquified Petroleum Gas (LPG)",1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 37203","Not required"
+30941,4924,"1.6 LPG (937Bxb1A) (88 KW / 120 hp)",88,120,03/2001,2009,2001,2009,"Petrol/Liquified Petroleum Gas (LPG)",1598,1.6,4,Hatchback,"Front-Wheel Drive","AR 32104",
+30942,4924,"1.9 JTD (937.Axd1A, 937.Bxd1A, 937.Axv1A, 937.Bxb1A,... (85 KW / 115 hp)",85,115,04/2001,03/2010,2001,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","937 A2.000","Not required"
+30943,4924,"1.9 JTD (937.Axf1A, 937.Bxf1A) (74 KW / 101 hp)",74,101,06/2003,03/2010,2003,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","182 B9.000","Not required"
+30944,4924,"1.9 JTD (937Axd1A, 937Bxd1A) (81 KW / 110 hp)",81,110,10/2000,08/2002,2000,2002,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","937 A2.000",
+30945,4924,"1.9 JTD 16V (937.Axg1B, 937.Bxg1B) (103 KW / 140 hp)",103,140,11/2002,03/2010,2002,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","192 A5.000","Not required"
+30946,4924,"1.9 JTD 16V (937.Axg1B, 937.Bxg1B) (93 KW / 126 hp)",93,126,09/2003,09/2004,2003,2004,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","937 A4.000",
+30947,4924,"1.9 JTD 16V (937.Axm1B, 937.Axs1B) (100 KW / 136 hp)",100,136,10/2004,03/2010,2004,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","192 B1.000","Not required"
+30948,4924,"1.9 Jtdm (937.Axd1A, 937.Axv1A, 937.Bxb1A) (85 KW / 115 hp)",85,115,10/2004,03/2010,2004,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","939 A7.000","Not required"
+30949,4924,"1.9 Jtdm 16V (937.Axn1B, 937.Axz1B) (125 KW / 170 hp)",125,170,06/2008,03/2010,2008,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","937 A6.000","Not required"
+30950,4924,"1.9 Jtdm 16V (937.Axn1B, 937.Bxn1B) (110 KW / 150 hp)",110,150,09/2004,03/2010,2004,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","937 A5.000","Not required"
+30951,4924,"1.9 Jtdm 8V (937.Axd1A, 937.Axu1A, 937.Bxu1A) (88 KW / 120 hp)",88,120,07/2005,03/2010,2005,2010,Diesel,1910,1.9,4,Hatchback,"Front-Wheel Drive","937 A3.000","Not required"
+30952,4924,"2.0 16V T.spark (937.AXA1, 937.AXC1, 937.BXC1) (110 KW / 150 hp)",110,150,2001,03/2010,2001,2010,Petrol,1970,2.0,4,Hatchback,"Front-Wheel Drive","AR 32310","Not required"
+30953,4924,"3.2 GTA (937.AXL1) (184 KW / 250 hp)",184,250,02/2003,03/2010,2003,2010,Petrol,3179,3.2,6,Hatchback,"Front-Wheel Drive","932 A.000","Not required"
+30954,4925,"1.6 16V T.spark (932.A4, 932.A4100) (88 KW / 120 hp)",88,120,09/1997,09/2005,1997,2005,Petrol,1598,1.6,4,Saloon,"Front-Wheel Drive","AR 67601, AR 32102, AR 32104, AR 32103",
+30955,4925,"1.6 16V T.spark (932A4) (82 KW / 112 hp)",82,112,09/1997,09/2005,1997,2005,Petrol,1598,1.6,4,Saloon,"Front-Wheel Drive","AR 32102",
+30956,4925,"1.8 16V T.spark (932.A3) (106 KW / 144 hp)",106,144,09/1997,10/2000,1997,2000,Petrol,1747,1.8,4,Saloon,"Front-Wheel Drive","AR 32201",
+30957,4925,"1.8 16V T.spark (932.A3100) (103 KW / 140 hp)",103,140,09/1997,09/2005,1997,2005,Petrol,1747,1.8,4,Saloon,"Front-Wheel Drive","AR 32205",
+30958,4925,"1.9 JTD (932.A2B00, 932.A2C00) (85 KW / 115 hp)",85,115,05/2001,09/2005,2001,2005,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","937 A2.000",
+30959,4925,"1.9 JTD (932.A2B00) (81 KW / 110 hp)",81,110,10/2000,05/2001,2000,2001,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","AR 37101",
+30960,4925,"1.9 JTD (932.AXN00, 932.BXE00) (110 KW / 150 hp)",110,150,07/2004,09/2005,2004,2005,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","937 A5.000",
+30961,4925,"1.9 JTD (932AXE00) (100 KW / 136 hp)",100,136,11/2002,11/2004,2002,2004,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","192 B1.000",
+30962,4925,"1.9 JTD (932AXE00) (93 KW / 126 hp)",93,126,11/2003,09/2005,2003,2005,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","937 A4.000",
+30963,4925,"1.9 JTD (932B2) (77 KW / 105 hp)",77,105,09/1997,10/2000,1997,2000,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","AR 32302",
+30964,4925,"1.9 JTD 16V (932AXE00) (103 KW / 140 hp)",103,140,11/2002,09/2005,2002,2005,Diesel,1910,1.9,4,Saloon,"Front-Wheel Drive","192 A5.000",
+30965,4925,"2.0 16V T.spark (932A2) (114 KW / 155 hp)",114,155,09/1997,06/2002,1997,2002,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","AR 32301, AR 32310",
+30966,4925,"2.0 16V T.spark (932A21__) (110 KW / 150 hp)",110,150,10/2000,03/2002,2000,2002,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","AR 32310",
+30967,4925,"2.0 JTS (932AXA) (122 KW / 166 hp)",122,166,03/2002,09/2005,2002,2005,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","937 A1.000",
+30968,4925,"2.0 JTS (932AXD00, 932AXD01) (119 KW / 162 hp)",119,162,03/2001,09/2005,2001,2005,Petrol,1970,2.0,4,Saloon,"Front-Wheel Drive","932 A2.000",
+30969,4925,"2.4 JTD (932A1B__) (103 KW / 140 hp)",103,140,10/2000,09/2005,2000,2005,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","839 A6.000",
+30970,4925,"2.4 JTD (932AXC) (110 KW / 150 hp)",110,150,03/2002,09/2005,2002,2005,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 C000",
+30971,4925,"2.4 JTD (932AXF00) (120 KW / 163 hp)",120,163,06/2003,09/2005,2003,2005,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 M.000, 841 N.000",
+30972,4925,"2.4 JTD (932AXF00) (129 KW / 175 hp)",129,175,10/2003,09/2005,2003,2005,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","841 G.000",
+30973,4925,"2.4 JTD (932B1) (100 KW / 136 hp)",100,136,09/1997,09/2003,1997,2003,Diesel,2387,2.4,5,Saloon,"Front-Wheel Drive","AR 32501",
+30974,4925,"2.5 V6 24V (932A1) (140 KW / 190 hp)",140,190,09/1997,09/2002,1997,2002,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 32401, AR 32402",
+30975,4925,"2.5 V6 24V (932A11_) (141 KW / 192 hp)",141,192,10/2000,09/2005,2000,2005,Petrol,2492,2.5,6,Saloon,"Front-Wheel Drive","AR 32405",
+30976,4925,"3.2 GTA (932AXB) (184 KW / 250 hp)",184,250,03/2002,09/2005,2002,2005,Petrol,3179,3.2,6,Saloon,"Front-Wheel Drive","932 A.000",
+30977,4926,"1.6 16V T.spark (932A4) (82 KW / 112 hp)",82,112,2000,09/2005,2000,2005,Petrol,1598,1.6,4,Estate,"Front-Wheel Drive","AR 32102",
+30978,4926,"1.6 16V T.spark. (932.B4B00) (81 KW / 110 hp)",81,110,1997,2006,1997,2006,,,,,,,,"Not required"
+30979,4926,"1.6 16V T.spark. (932B4100) (88 KW / 120 hp)",88,120,05/2000,05/2006,2000,2006,Petrol,1598,1.6,4,Estate,"Front-Wheel Drive","AR 67601, AR 32102, AR 32104, AR 32103",
+30980,4926,"1.8 16V T.spark (932A3) (106 KW / 144 hp)",106,144,05/2000,10/2000,2000,2000,Petrol,1747,1.8,4,Estate,"Front-Wheel Drive","AR 32201",
+30981,4926,"1.8 16V T.spark (932B31__) (103 KW / 140 hp)",103,140,02/1997,05/2006,1997,2006,Petrol,1747,1.8,4,Estate,"Front-Wheel Drive","AR 32205",
+30982,4926,"1.9 JTD (932.B2B00) (81 KW / 110 hp)",81,110,10/2000,05/2001,2000,2001,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","AR 37101",
+30983,4926,"1.9 JTD (932B2) (77 KW / 105 hp)",77,105,05/2000,10/2000,2000,2000,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","AR 32302",
+30984,4926,"1.9 JTD (932B2B, 932B2C) (85 KW / 115 hp)",85,115,05/2001,05/2006,2001,2006,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","937 A2.000",
+30985,4926,"1.9 JTD (932BXE00, 932BXN00) (110 KW / 150 hp)",110,150,03/2005,05/2006,2005,2006,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","937 A5.000",
+30986,4926,"1.9 JTD (932BXE00) (100 KW / 136 hp)",100,136,11/2002,11/2004,2002,2004,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","192 B1.000",
+30987,4926,"1.9 JTD (932BXE00) (93 KW / 126 hp)",93,126,11/2003,05/2006,2003,2006,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","937 A4.000",
+30988,4926,"1.9 JTD 16V (932BXE00) (103 KW / 140 hp)",103,140,11/2002,05/2006,2002,2006,Diesel,1910,1.9,4,Estate,"Front-Wheel Drive","192 A5.000",
+30989,4926,"1.9 JTD 16V Q4 (932BXN20) (110 KW / 150 hp)",110,150,07/2004,05/2006,2004,2006,Diesel,1910,1.9,4,Estate,"All-wheel Drive","937 A5.000",
+30990,4926,"2.0 16V T.spark (932A2) (114 KW / 155 hp)",114,155,05/2000,06/2002,2000,2002,Petrol,1970,2.0,4,Estate,"Front-Wheel Drive","AR 32301, AR 32310",
+30991,4926,"2.0 16V T.spark (932B21__) (110 KW / 150 hp)",110,150,10/2000,03/2002,2000,2002,Petrol,1970,2.0,4,Estate,"Front-Wheel Drive","AR 32310",
+30992,4926,"2.0 JTS (932BXA) (122 KW / 166 hp)",122,166,03/2002,05/2006,2002,2006,Petrol,1970,2.0,4,Estate,"Front-Wheel Drive","937 A1.000",
+30993,4926,"2.0 JTS (932BXD00, 932BXD01) (119 KW / 162 hp)",119,162,03/2002,05/2006,2002,2006,Petrol,1970,2.0,4,Estate,"Front-Wheel Drive","932 A2.000",
+30994,4926,"2.4 JTD (932.B1B00) (103 KW / 140 hp)",103,140,10/2000,05/2006,2000,2006,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","839 A6.000",
+30995,4926,"2.4 JTD (932.BXC00) (110 KW / 150 hp)",110,150,03/2002,05/2006,2002,2006,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","841 C000",
+30996,4926,"2.4 JTD (932B1) (100 KW / 136 hp)",100,136,05/2000,09/2003,2000,2003,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","AR 32501",
+30997,4926,"2.4 JTD (932BXF00) (120 KW / 163 hp)",120,163,06/2003,05/2006,2003,2006,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","841 M.000, 841 N.000",
+30998,4926,"2.4 JTD (932BXF00) (129 KW / 175 hp)",129,175,10/2003,05/2006,2003,2006,Diesel,2387,2.4,5,Estate,"Front-Wheel Drive","841 G.000",
+30999,4926,"2.5 V6 24V (932A1) (140 KW / 190 hp)",140,190,02/1997,08/2003,1997,2003,Petrol,2492,2.5,6,Estate,"Front-Wheel Drive","AR 32401",
+31000,4926,"2.5 V6 24V (932B1100) (141 KW / 192 hp)",141,192,02/1997,05/2006,1997,2006,Petrol,2492,2.5,6,Estate,"Front-Wheel Drive","AR 32405",
+31001,4926,"3.2 GTA (932.BXB00) (184 KW / 250 hp)",184,250,03/2002,05/2006,2002,2006,Petrol,3179,3.2,6,Estate,"Front-Wheel Drive","932 A.000",
+31002,4927,"1600 (11507) (80 KW / 109 hp)",80,109,03/1971,1979,1971,1979,Petrol,1570,1.6,4,Convertible,"Rear-Wheel Drive","AR 00536",
+31003,4927,"1600 (11535) (76 KW / 103 hp)",76,103,03/1976,1990,1976,1990,Petrol,1570,1.6,4,Convertible,"Rear-Wheel Drive","AR 00526",
+31004,4927,"1600 (115620, 115621) (75 KW / 102 hp)",75,102,1980,1989,1980,1989,Petrol,1570,1.6,4,Convertible,"Rear-Wheel Drive","AR 00526",
+31005,4927,"1600 (115A2) (79 KW / 107 hp)",79,107,1990,1993,1990,1993,Petrol,1570,1.6,4,Convertible,"Rear-Wheel Drive","AR 01563",
+31006,4927,"2.0 (115A1A) (81 KW / 110 hp)",81,110,1974,1984,1974,1984,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 01615",
+31007,4927,"2.0 (115A1A) (89 KW / 120 hp)",89,120,09/1989,1990,1989,1990,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 01588",
+31008,4927,"2000 (11538, 115661) (92 KW / 125 hp)",92,125,08/1986,1990,1986,1990,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 00515",
+31009,4927,"2000 (11538, 115A1) (93 KW / 126 hp)",93,126,1977,1993,1977,1993,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 00515, AR 01590",
+31010,4927,"2000 (115680, 115681) (85 KW / 116 hp)",85,116,08/1986,1990,1986,1990,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 01544",
+31011,4927,"2000 (115A1A) (88 KW / 120 hp)",88,120,1990,1993,1990,1993,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 01588",
+31012,4927,"2000 (94 KW / 128 hp)",94,128,1975,1986,1975,1986,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 00515",
+31013,4927,"2000 (96 KW / 131 hp)",96,131,1971,1977,1971,1977,Petrol,1962,2.0,4,Convertible,"Rear-Wheel Drive","AR 10520",
+31014,4928,"1.8 16V (916S3) (106 KW / 144 hp)",106,144,05/1998,04/2005,1998,2005,Petrol,1747,1.8,4,Convertible,"Front-Wheel Drive","AR 32201",
+31015,4928,"2.0 JTS (916SXA00) (121 KW / 165 hp)",121,165,04/2003,04/2005,2003,2005,Petrol,1970,2.0,4,Convertible,"Front-Wheel Drive","937 A1.000",
+31016,4928,"2.0 T.spark 16V (916S2B) (114 KW / 155 hp)",114,155,05/1998,08/2000,1998,2000,Petrol,1970,2.0,4,Convertible,"Front-Wheel Drive","AR 32301",
+31017,4928,"2.0 T.spark 16V (916S2C00) (110 KW / 150 hp)",110,150,06/1995,04/2005,1995,2005,Petrol,1970,2.0,4,Convertible,"Front-Wheel Drive","AR 16201, AR 32310",
+31018,4928,"2.0 V6 Turbo (916S2A) (148 KW / 202 hp)",148,202,05/1998,04/2005,1998,2005,Petrol,1996,2.0,6,Convertible,"Front-Wheel Drive","AR 16202",
+31019,4928,"3.0 V6 (916S1) (141 KW / 192 hp)",141,192,06/1995,04/2005,1995,2005,Petrol,2959,3.0,6,Convertible,"Front-Wheel Drive","AR 16101",
+31020,4928,"3.0 V6 (916S1B00) (160 KW / 218 hp)",160,218,09/1994,04/2005,1994,2005,Petrol,2959,3.0,6,Convertible,"Front-Wheel Drive","AR 16105",
+31021,4928,"3.0 V6 24V (916S1) (162 KW / 220 hp)",162,220,1999,10/2003,1999,2003,Petrol,2959,3.0,6,Convertible,"Front-Wheel Drive","AR 16102",
+31022,4928,"3.2 V6 24V (916SXB00) (176 KW / 240 hp)",176,240,04/2003,04/2005,2003,2005,Petrol,3179,3.2,6,Convertible,"Front-Wheel Drive","936 A6.000",
+31023,4929,"1.8 TBi (939Dxn1B) (147 KW / 200 hp)",147,200,05/2009,03/2011,2009,2011,Petrol,1742,1.8,4,Convertible,"Front-Wheel Drive","939 B1.000","Not required"
+31024,4929,"2.0 Jtdm (939Dxp1B, 939Exp1B) (125 KW / 170 hp)",125,170,05/2009,06/2010,2009,2010,Diesel,1956,2.0,4,Convertible,"Front-Wheel Drive","939 B3.000","Not required"
+31025,4929,"2.0 Jtdm (939Dxq1B) (120 KW / 163 hp)",120,163,04/2009,03/2011,2009,2011,Diesel,1956,2.0,4,Convertible,"Front-Wheel Drive","844 A2.000","Not required"
+31026,4929,"2.2 JTS (939Exb1B, 939EXB11) (136 KW / 185 hp)",136,185,03/2006,03/2011,2006,2011,Petrol,2198,2.2,4,Convertible,"Front-Wheel Drive","939 A5.000","Not required"
+31027,4929,"2.4 Jtdm (939Dxm1B, 939Exm1B) (154 KW / 210 hp)",154,210,03/2008,03/2011,2008,2011,Diesel,2387,2.4,5,Convertible,"Front-Wheel Drive","939 A9.000","Not required"
+31028,4929,"2.4 Jtdm (939Exd1B, 939EXD12) (147 KW / 200 hp)",147,200,03/2006,03/2011,2006,2011,Diesel,2387,2.4,5,Convertible,"Front-Wheel Drive","939 A3.000","Not required"
+31029,4929,"3.2 JTS (939Exg2B) (191 KW / 260 hp)",191,260,03/2008,03/2011,2008,2011,Petrol,3195,3.2,6,Convertible,"Front-Wheel Drive","939 A.000","Not required"
+31030,4929,"3.2 JTS Q4 (939Exg2B, 939EXG22) (191 KW / 260 hp)",191,260,03/2006,03/2011,2006,2011,Petrol,3195,3.2,6,Convertible,"All-wheel Drive","939 A.000","Not required"
+31031,4930,"1.2 (905.A) (50 KW / 68 hp)",50,68,06/1983,1989,1983,1989,Petrol,1186,1.2,4,Hatchback,"Front-Wheel Drive","AR 30585",
+31032,4930,"1.3 (905.A1A, 905.A1C, 905.A1D, 905.A1F, 905.A1H) (63 KW / 86 hp)",63,86,10/1984,1989,1984,1989,Petrol,1351,1.3,4,Hatchback,"Front-Wheel Drive","AR 30168, AR 30587",
+31033,4930,"1.3 (905.A1B, 905.A1C, 905.A1G) (55 KW / 75 hp)",55,75,06/1983,1989,1983,1989,Petrol,1351,1.3,4,Hatchback,"Front-Wheel Drive","AR 30502, AR 30586",
+31034,4930,"1.3 (905A1) (58 KW / 79 hp)",58,79,05/1983,1989,1983,1989,Petrol,1351,1.3,4,Hatchback,"Front-Wheel Drive","AR 30502",
+31035,4930,"1.3 (905AD1) (66 KW / 90 hp)",66,90,06/1983,06/1990,1983,1990,Petrol,1351,1.3,4,Hatchback,"Front-Wheel Drive","AR 30168, AR 30587",
+31036,4930,"1.5 (905.A2) (75 KW / 102 hp)",75,102,07/1986,1989,1986,1989,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30588",
+31037,4930,"1.5 (905.A2A) (62 KW / 84 hp)",62,84,05/1983,1987,1983,1987,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30504, AR 30143",
+31038,4930,"1.5 (905.A2G) (66 KW / 90 hp)",66,90,06/1983,1986,1983,1986,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30520",
+31039,4930,"1.5 (905A1) (70 KW / 95 hp)",70,95,05/1983,1993,1983,1993,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30182",
+31040,4930,"1.5 (905A2G) (79 KW / 107 hp)",79,107,07/1987,06/1990,1987,1990,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30520",
+31041,4930,"1.5 4X4 (905.A2) (62 KW / 84 hp)",62,84,11/1983,1984,1983,1984,Petrol,1490,1.5,4,Hatchback,"All-wheel Drive","AR 30504, AR 30143",
+31042,4930,"1.5 4X4 (905.A2) (75 KW / 102 hp)",75,102,07/1986,1989,1986,1989,Petrol,1490,1.5,4,Hatchback,"All-wheel Drive","AR 30588",
+31043,4930,"1.5 4X4 (905.A2A) (70 KW / 95 hp)",70,95,1984,1989,1984,1989,Petrol,1490,1.5,4,Hatchback,"All-wheel Drive","AR 30514",
+31044,4930,"1.5 4X4 (905.A2F) (66 KW / 90 hp)",66,90,1985,09/1986,1985,1986,Petrol,1490,1.5,4,Hatchback,"All-wheel Drive","AR 30520",
+31045,4930,"1.5 4X4 (905.A2M, 905.A2T) (77 KW / 105 hp)",77,105,09/1986,1989,1986,1989,Petrol,1490,1.5,4,Hatchback,"All-wheel Drive","AR 30146, AR 30588",
+31046,4930,"1.5 QV (905.A2N, 905.A2V) (77 KW / 105 hp)",77,105,06/1984,1989,1984,1989,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30146, AR 30508, AR 30588",
+31047,4930,"1.7 (905A2A) (95 KW / 129 hp)",95,129,1986,1989,1986,1989,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30550",
+31048,4930,"1.7 (905A3) (87 KW / 118 hp)",87,118,1986,06/1990,1986,1990,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30550",
+31049,4930,"1.7 i.e. (905.A3D) (77 KW / 105 hp)",77,105,09/1988,1989,1988,1989,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30558",
+31050,4930,"1.7 QV (905.A3) (84 KW / 114 hp)",84,114,03/1988,1989,1988,1989,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30550",
+31051,4930,"1.8 TD (905A4) (54 KW / 73 hp)",54,73,1986,06/1990,1986,1990,Diesel,1779,1.8,3,Hatchback,"Front-Wheel Drive","VM 82 A",
+31052,4931,"1.2 (907A4) (57 KW / 78 hp)",57,78,07/1990,09/1992,1990,1992,Petrol,1186,1.2,4,Hatchback,"Front-Wheel Drive","AR 30743",
+31053,4931,"1.4 i.e. (907.A3A, 907.A3B) (65 KW / 88 hp)",65,88,06/1991,09/1994,1991,1994,Petrol,1351,1.4,4,Hatchback,"Front-Wheel Drive","AR 30753, AR 30755",
+31054,4931,"1.4 i.e. (907.A3A, 907.A3B) (66 KW / 90 hp)",66,90,06/1991,09/1994,1991,1994,Petrol,1351,1.4,4,Hatchback,"Front-Wheel Drive","AR 30753, AR 30755",
+31055,4931,"1.5 (907A2) (77 KW / 105 hp)",77,105,1990,04/1993,1990,1993,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30734",
+31056,4931,"1.5 i.e (907A2B) (71 KW / 97 hp)",71,97,1990,09/1994,1990,1994,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30751",
+31057,4931,"1.5 i.e. (907A2A) (74 KW / 101 hp)",74,101,07/1990,08/1991,1990,1991,Petrol,1490,1.5,4,Hatchback,"Front-Wheel Drive","AR 30750",
+31058,4931,"1.7 16V (907.A1B) (101 KW / 137 hp)",101,137,1990,03/1992,1990,1992,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30746",
+31059,4931,"1.7 16V (907.A1C) (95 KW / 129 hp)",95,129,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30747",
+31060,4931,"1.7 16V (907.A1C) (97 KW / 132 hp)",97,132,1990,03/1992,1990,1992,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30747",
+31061,4931,"1.7 16V 4X4 (907.A1G) (95 KW / 129 hp)",95,129,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Hatchback,"All-wheel Drive","AR 30747",
+31062,4931,"1.7 16V 4X4 (907.A1G) (97 KW / 132 hp)",97,132,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Hatchback,"All-wheel Drive","AR 30747",
+31063,4931,"1.7 16V 4X4 (907A1F) (101 KW / 137 hp)",101,137,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Hatchback,"All-wheel Drive","AR 30746",
+31064,4931,"1.7 i.e. (907.A1A) (77 KW / 105 hp)",77,105,04/1992,09/1994,1992,1994,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30737 A",
+31065,4931,"1.7 i.e. (907.A1A) (79 KW / 107 hp)",79,107,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Hatchback,"Front-Wheel Drive","AR 30736, AR 30737",
+31066,4931,"1.7 i.e. 4X4 (907.A1G) (79 KW / 107 hp)",79,107,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Hatchback,"All-wheel Drive","AR 30736, AR 30737",
+31067,4931,"1.8 TD (907A5) (62 KW / 84 hp)",62,84,07/1990,09/1994,1990,1994,Diesel,1779,1.8,3,Hatchback,"Front-Wheel Drive","VM 96 A",
+31068,4932,"1.4 i.e. (907B3B) (65 KW / 88 hp)",65,88,06/1991,09/1994,1991,1994,Petrol,1351,1.4,4,Estate,"Front-Wheel Drive","AR 30753, AR 30755",
+31069,4932,"1.4 i.e. (907B3B) (66 KW / 90 hp)",66,90,06/1991,09/1994,1991,1994,Petrol,1351,1.4,4,Estate,"Front-Wheel Drive","AR 30755",
+31070,4932,"1.4 i.e. 4X4 (907B3) (66 KW / 90 hp)",66,90,07/1990,09/1994,1990,1994,Petrol,1351,1.4,4,Estate,"All-wheel Drive","AR 30755",
+31071,4932,"1.5 i.e (907B2B) (71 KW / 97 hp)",71,97,1990,09/1994,1990,1994,Petrol,1490,1.5,4,Estate,"Front-Wheel Drive","AR 30751",
+31072,4932,"1.7 16V (907.B1G) (95 KW / 129 hp)",95,129,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Estate,"Front-Wheel Drive","AR 30747",
+31073,4932,"1.7 16V (907.B1G) (97 KW / 132 hp)",97,132,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Estate,"Front-Wheel Drive","AR 30747",
+31074,4932,"1.7 16V (907B1B) (101 KW / 137 hp)",101,137,07/1990,09/1994,1990,1994,Petrol,1712,1.7,4,Estate,"Front-Wheel Drive","AR 30746",
+31075,4932,"1.7 16V 4X4 (907.B1H) (95 KW / 129 hp)",95,129,1990,09/1994,1990,1994,Petrol,1712,1.7,4,Estate,"All-wheel Drive","AR 30747",
+31076,4932,"1.7 16V 4X4 (907.B1H) (97 KW / 132 hp)",97,132,1990,03/1992,1990,1992,Petrol,1712,1.7,4,Estate,"All-wheel Drive","AR 30747",
+31077,4932,"1.7 16V 4X4 (907B1H) (101 KW / 137 hp)",101,137,07/1990,09/1994,1990,1994,Petrol,1712,1.7,4,Estate,"All-wheel Drive","AR 30746",
+31078,4932,"1.7 i.e. (907.B1A) (77 KW / 105 hp)",77,105,04/1992,09/1994,1992,1994,Petrol,1712,1.7,4,Estate,"Front-Wheel Drive","AR 30737",
+31079,4932,"1.7 i.e. (907.B1A) (79 KW / 107 hp)",79,107,1990,03/1992,1990,1992,Petrol,1712,1.7,4,Estate,"Front-Wheel Drive","AR 30736, AR 30737",
+31080,4932,"1.7 i.e. 4X4 (907.B1E) (79 KW / 107 hp)",79,107,1990,03/1992,1990,1992,Petrol,1712,1.7,4,Estate,"All-wheel Drive","AR 30736, AR 30737",
+31081,4932,"1.7 i.e. 4X4 (907B1D) (77 KW / 105 hp)",77,105,04/1992,09/1994,1992,1994,Petrol,1712,1.7,4,Estate,"All-wheel Drive","AR 30737",
+34242,5317,"0.5 D (10 KW / 14 hp)",10,14,10/1996,07/2007,1996,2007,Diesel,479,0.5,2,Convertible,"Front-Wheel Drive","Z 482",
+34243,5318,"0.5 (10 KW / 14 hp)",10,14,10/1990,09/1996,1990,1996,Diesel,479,0.5,2,"Estate Van","Front-Wheel Drive","Z 482",
+34244,5319,"0.5 (15 KW / 20 hp)",15,20,09/2003,07/2005,2003,2005,Petrol,505,0.5,2,Hatchback,"Front-Wheel Drive","LGW 523",
+34245,5319,"0.5 D (10 KW / 14 hp)",10,14,12/1997,03/2004,1997,2004,Diesel,479,0.5,2,Hatchback,"Front-Wheel Drive","Z 482",
+34246,5320,"0.5 (15 KW / 20 hp)",15,20,09/2003,2004,2003,2004,Petrol,505,0.5,2,"Hatchback Van","Front-Wheel Drive","LGW 523",
+36122,5629,"3.5 (216 KW / 294 hp)",216,294,11/2013,2026,2013,2026,Petrol,3471,3.5,6,SUV,"Front-Wheel Drive",J35Y4,"Not required"
+36123,5629,"3.5 iVtec AWD (213 KW / 290 hp)",213,290,2014,2017,2014,2017,Petrol,3471,3.5,6,SUV,"All-wheel Drive",J35Y5,"Not required"
+36124,5630,"3.5 Allrad (179 KW / 243 hp)",179,243,03/2001,2005,2001,2005,Petrol,3471,3.5,6,SUV,"All-wheel Drive",J35A3,
+36125,5630,"3.5 Allrad (186 KW / 253 hp)",186,253,08/2005,09/2006,2005,2006,Petrol,3471,3.5,6,SUV,"All-wheel Drive",J35A4,
+36126,5630,"3.5 Allrad (193 KW / 262 hp)",193,262,08/2000,2005,2000,2005,Petrol,3471,3.5,6,SUV,"All-wheel Drive",J35A4,
+36127,5631,"3.7 AWD (220 KW / 299 hp)",220,299,10/2006,04/2013,2006,2013,Petrol,3664,3.7,6,SUV,"All-wheel Drive",J37A2,"Not required"
+36128,5631,"3.7 AWD (224 KW / 305 hp)",224,305,10/2006,04/2013,2006,2013,Petrol,3664,3.7,6,SUV,"All-wheel Drive",J37A2,"Not required"
+36129,5631,"3.7 AWD (227 KW / 309 hp)",227,309,10/2006,2026,2006,2026,Petrol,3664,3.7,6,SUV,"All-wheel Drive",J37A1,"Not required"
+36130,5632,"1.5 (63 KW / 85 hp)",63,85,1985,1990,1985,1990,Petrol,1488,1.5,4,Coupe,"Front-Wheel Drive",D15A1,
+36131,5632,"1.6 (74 KW / 100 hp)",74,100,1985,1990,1985,1990,Petrol,1590,1.6,4,Coupe,"Front-Wheel Drive",D16A3,
+36132,5632,"1.6 i (88 KW / 120 hp)",88,120,1985,1990,1985,1990,Petrol,1590,1.6,4,Coupe,"Front-Wheel Drive",D16A8,
+36133,5633,"1.5 (63 KW / 85 hp)",63,85,1985,1990,1985,1990,Petrol,1488,1.5,4,Hatchback,"Front-Wheel Drive",D15A1,
+36134,5633,"1.6 (74 KW / 100 hp)",74,100,1985,1990,1985,1990,Petrol,1590,1.6,4,Hatchback,"Front-Wheel Drive",D16A1,
+36135,5633,"1.6 i (88 KW / 120 hp)",88,120,1985,1990,1985,1990,Petrol,1590,1.6,4,Hatchback,"Front-Wheel Drive",D16A8,
+36136,5634,"1.5 (63 KW / 85 hp)",63,85,1985,1990,1985,1990,Petrol,1488,1.5,4,Saloon,"Front-Wheel Drive",D15A1,
+36137,5634,"1.6 (74 KW / 100 hp)",74,100,1985,1990,1985,1990,Petrol,1590,1.6,4,Saloon,"Front-Wheel Drive",D16A3,
+36138,5634,"1.6 i (88 KW / 120 hp)",88,120,1985,1990,1985,1990,Petrol,1590,1.6,4,Saloon,"Front-Wheel Drive",D16A8,
+36139,5635,"2.7 (130 KW / 177 hp)",130,177,1987,08/1991,1987,1991,Petrol,2675,2.7,6,Coupe,"Front-Wheel Drive",C27A1,
+36140,5636,"3.2 (151 KW / 205 hp)",151,205,08/1991,08/1996,1991,1996,Petrol,3206,3.2,6,Saloon,"Front-Wheel Drive",C32A,
+36141,5637,"3.2 (151 KW / 205 hp)",151,205,08/1991,08/1996,1991,1996,Petrol,3206,3.2,6,Coupe,"Front-Wheel Drive",C32A2,
+40684,6190,"Shiver 750 (RA) (25 KW / 34 hp)",25,34,07/2007,2026,2007,2026,Petrol,,,2,,Chain,,
+40685,6190,"Shiver 750 (RA) (70 KW / 95 hp)",70,95,07/2007,2026,2007,2026,Petrol,,,2,,Chain,,
+40686,6190,"Shiver 900 (KH1, KH) (70 KW / 95 hp)",70,95,2017,2026,2017,2026,Petrol,,,2,,Chain,,
+40687,6190,"Shiver 900 (YB1, YB) (35 KW / 48 hp)",35,48,2017,2026,2017,2026,Petrol,,,2,,Chain,,
+40688,6191,"SR 125 (PX) (10 KW / 13 hp)",10,13,1999,2002,1999,2002,Mixture,,,1,,Vario,,
+40689,6191,"SR 125 Motard (M70) (7 KW / 10 hp)",7,10,09/2010,2026,2010,2026,Petrol,,,1,,Vario,,
+40690,6191,"SR 125 Racing (PX) (10 KW / 13 hp)",10,13,2000,2002,2000,2002,Mixture,,,1,,Vario,,
+40691,6191,"SR 150 (PX) (11 KW / 15 hp)",11,15,1999,2000,1999,2000,Mixture,,,1,,Vario,,
+40692,6191,"SR 50 CatCon. (LB) (2 KW / 3 hp)",2,3,1993,1997,1993,1997,Mixture,,,1,,Vario,,
+40693,6191,"SR 50 LC CatCon. (LB) (3 KW / 4 hp)",3,4,1996,1997,1996,1997,Mixture,,,1,,Vario,,
+40694,6191,"SR 50 LC Ditech (RL) (4 KW / 5 hp)",4,5,2001,2004,2001,2004,Mixture,,,1,,Vario,,
+40695,6191,"SR 50 LC Ditech Racing (RL) (2 KW / 3 hp)",2,3,2001,2003,2001,2003,Mixture,,,1,,Vario,,
+40696,6191,"SR 50 LC Ditech Racing (RL) (3 KW / 4 hp)",3,4,2001,2003,2001,2003,Mixture,,,1,,Vario,,
+40697,6191,"SR 50 LC Ditech Replica (TE) (4 KW / 5 hp)",4,5,2003,2004,2003,2004,Mixture,,,1,,Vario,,
+40698,6191,"SR 50 LC Ditech Sport Pro (LC) (4 KW / 5 hp)",4,5,2003,2003,2003,2003,Mixture,,,1,,Vario,,
+40699,6191,"SR 50 LC Funmaster (RL) (3 KW / 4 hp)",3,4,2003,2004,2003,2004,Mixture,,,1,,Vario,,
+40700,6191,"SR 50 LC Funmaster Racing (RL) (3 KW / 4 hp)",3,4,2004,2004,2004,2004,Mixture,,,1,,Vario,,
+40701,6191,"SR 50 LC Racing CatCon. (RL) (2 KW / 3 hp)",2,3,1999,2001,1999,2001,Mixture,,,1,,Vario,,
+40702,6191,"SR 50 LC Sport CatCon. (3 KW / 4 hp)",3,4,2000,2002,2000,2002,Mixture,,,1,,Vario,,
+40703,6191,"SR 50 LC Sport CatCon. (RL) (2 KW / 3 hp)",2,3,2000,2002,2000,2002,Mixture,,,1,,Vario,,
+40704,6191,"SR 50 LC Sport Ditech (RL) (2 KW / 3 hp)",2,3,2001,2003,2001,2003,Mixture,,,1,,Vario,,
+40705,6191,"SR 50 LC Sport Ditech (RL) (3 KW / 4 hp)",3,4,2001,2003,2001,2003,Mixture,,,1,,Vario,,
+40706,6191,"SR 50 Motard (C50) (3 KW / 4 hp)",3,4,09/2010,2026,2010,2026,Mixture,,,1,,Vario,,
+40707,6191,"SR 50 Netscaper CatCon. (MZ) (3 KW / 4 hp)",3,4,1997,1998,1997,1998,Mixture,,,1,,Vario,,
+40708,6191,"SR 50 R (VF) (3 KW / 4 hp)",3,4,2005,2026,2005,2026,Mixture,,,1,,Vario,,
+40709,6191,"SR 50 R Alitalia Replica (VF) (3 KW / 4 hp)",3,4,06/2010,2013,2010,2013,Mixture,,,1,,Vario,,
+40710,6191,"SR 50 R Factory (VF) (4 KW / 5 hp)",4,5,2005,2013,2005,2013,Mixture,,,1,,Vario,,
+40711,6191,"SR 50 R Factory Alitalia Replica (VF) (4 KW / 5 hp)",4,5,06/2010,2013,2010,2013,Mixture,,,1,,Vario,,
+40712,6191,"SR 50 Stelth CatCon. (MZ) (3 KW / 4 hp)",3,4,1997,1999,1997,1999,Mixture,,,1,,Vario,,
+40713,6191,"SR 50 Street (VF) (3 KW / 4 hp)",3,4,2005,2026,2005,2026,Mixture,,,1,,Vario,,
+40714,6191,"SR 50 WWW CatCon. (LY) (3 KW / 4 hp)",3,4,1997,2002,1997,2002,Mixture,,,1,,Vario,,
+40715,6192,"SX 125 (KT) (11 KW / 15 hp)",11,15,2022,2026,2022,2026,Petrol,,,1,,Chain,,
+40716,6192,"SX 125 (KX1, KX) (11 KW / 15 hp)",11,15,2018,2021,2018,2021,Petrol,,,1,,Chain,,
+40717,6192,"SX 125 (Sx125My) (11 KW / 15 hp)",11,15,05/2008,2011,2008,2011,Mixture,,,1,,Chain,,
+40718,6192,"SX 125 (Sx125My) (16 KW / 22 hp)",16,22,05/2008,2010,2008,2010,Mixture,,,1,,Chain,,
+40719,6193,"Atlantic 125 (SP) (10 KW / 14 hp)",10,14,2003,2013,2003,2013,Petrol,,,1,,Vario,,
+40720,6193,"Atlantic 125 (SP) (7 KW / 10 hp)",7,10,2003,2013,2003,2013,Petrol,,,1,,Vario,,
+40721,6193,"Atlantic 200 (SP) (14 KW / 19 hp)",14,19,2002,2005,2002,2005,Petrol,,,1,,Vario,,
+40722,6193,"Atlantic 250 (SP) (15 KW / 20 hp)",15,20,2004,2009,2004,2009,Petrol,,,1,,Vario,,
+40723,6193,"Atlantic 250 i.e. (SP) (15 KW / 20 hp)",15,20,2006,2009,2006,2009,Petrol,,,1,,Vario,,
+40724,6193,"Atlantic 300 i.e. (SPG) (17 KW / 23 hp)",17,23,03/2010,2026,2010,2026,Petrol,,,1,,Vario,,
+40725,6193,"Atlantic 400 Sprint (VL) (25 KW / 34 hp)",25,34,2006,2009,2006,2009,Petrol,,,1,,Vario,,
+40726,6193,"Atlantic 500 (PT) (29 KW / 39 hp)",29,39,2002,2026,2002,2026,Petrol,,,1,,Vario,,
+40727,6193,"Atlantic 500 Sprint (VL) (28 KW / 38 hp)",28,38,2005,2010,2005,2010,Petrol,,,1,,Vario,,
+40728,6194,"Scarabeo 100 4T (10 KW / 14 hp)",10,14,2006,2010,2006,2010,Petrol,,,1,,Vario,,
+40729,6194,"Scarabeo 100 4T (VA) (5 KW / 7 hp)",5,7,2014,2026,2014,2026,Petrol,,,1,,Vario,,
+40730,6194,"Scarabeo 100 RE 4T (RE) (6 KW / 8 hp)",6,8,2001,2004,2001,2004,Petrol,,,1,,Vario,,
+40731,6194,"Scarabeo 125 (PC) (9 KW / 12 hp)",9,12,1999,2003,1999,2003,Petrol,,,1,,Vario,,
+40732,6194,"Scarabeo 125 (RB, TD) (11 KW / 15 hp)",11,15,03/2008,2026,2008,2026,Petrol,,,1,,Vario,,
+40733,6194,"Scarabeo 125 (SD) (9 KW / 12 hp)",9,12,2002,2002,2002,2002,Petrol,,,1,,Vario,,
+40734,6194,"Scarabeo 125 (TD) (10 KW / 13 hp)",10,13,2003,2007,2003,2007,Petrol,,,1,,Vario,,
+40735,6194,"Scarabeo 125 Touring (PC) (9 KW / 12 hp)",9,12,2000,2003,2000,2003,Petrol,,,1,,Vario,,
+40736,6194,"Scarabeo 150 (PC) (7 KW / 10 hp)",7,10,1999,2004,1999,2004,Petrol,,,1,,Vario,,
+40737,6194,"Scarabeo 200 (RB) (14 KW / 19 hp)",14,19,03/2008,2026,2008,2026,Petrol,,,1,,Vario,,
+40738,6194,"Scarabeo 200 (SD) (13 KW / 18 hp)",13,18,2001,2026,2001,2026,Petrol,,,1,,Vario,,
+40739,6194,"Scarabeo 200 (TD) (13 KW / 18 hp)",13,18,2003,2026,2003,2026,Petrol,,,1,,Vario,,
+40740,6194,"Scarabeo 250 (TD) (16 KW / 22 hp)",16,22,2004,2006,2004,2006,Petrol,,,1,,Vario,,
+40741,6194,"Scarabeo 250 (VR) (16 KW / 22 hp)",16,22,2007,2026,2007,2026,Petrol,,,1,,Vario,,
+40742,6194,"Scarabeo 300 (VR) (16 KW / 22 hp)",16,22,2009,2012,2009,2012,Petrol,,,1,,Vario,,
+40743,6194,"Scarabeo 400 i.e. (VR) (25 KW / 34 hp)",25,34,2006,2011,2006,2011,Petrol,,,1,,Vario,,
+40744,6194,"Scarabeo 50 4T (3 KW / 4 hp)",3,4,2003,2006,2003,2006,Petrol,,,1,,Vario,,
+40745,6194,"Scarabeo 50 Ditech (4 KW / 5 hp)",4,5,2000,2007,2000,2007,Mixture,,,1,,Vario,,
+40746,6194,"Scarabeo 50 Street (3 KW / 4 hp)",3,4,2005,2010,2005,2010,Mixture,,,1,,Vario,,
+40747,6194,"Scarabeo 500 (RT) (28 KW / 38 hp)",28,38,05/2003,2004,2003,2004,Mixture,,,1,,Vario,,
+40748,6194,"Scarabeo 500 (VR) (29 KW / 39 hp)",29,39,2006,2012,2006,2012,Petrol,,,1,,Vario,,
+40749,6194,"Scarabeo 500 GT ABS (29 KW / 39 hp)",29,39,2002,2007,2002,2007,Petrol,,,1,,Vario,,
+40750,6194,"Scarabeo 500 i.e. (VR) (29 KW / 39 hp)",29,39,2008,2012,2008,2012,Petrol,,,1,,Vario,,
+40751,6194,"Scarabeo AC 50 CatCon. (MS) (2 KW / 3 hp)",2,3,1994,2001,1994,2001,Mixture,,,1,,Vario,,
+40752,6194,"Scarabeo AC Ditech (4 KW / 5 hp)",4,5,2003,2004,2003,2004,Mixture,,,1,,Vario,,
+40753,6194,"Scarabeo AC Ditech (SC) (3 KW / 4 hp)",3,4,2003,2004,2003,2004,Mixture,,,1,,Vario,,
+40754,6195,"Dorsoduro 1200 (TV) (96 KW / 131 hp)",96,131,10/2010,2013,2010,2013,Petrol,,,2,,Chain,,
+40755,6195,"Dorsoduro 1200 ABS/ATC (TV) (96 KW / 131 hp)",96,131,10/2010,2026,2010,2026,Petrol,,,2,,Chain,,
+40756,6195,"Dorsoduro 750 (M551M, SM) (67 KW / 91 hp)",67,91,05/2008,2013,2008,2013,Petrol,,,2,,Chain,,
+40757,6195,"Dorsoduro 750 ABS (SM) (67 KW / 91 hp)",67,91,2014,2026,2014,2026,Petrol,,,2,,Chain,,
+40758,6195,"Dorsoduro 750 Factory (M551M, SM) (67 KW / 91 hp)",67,91,05/2010,2013,2010,2013,Petrol,,,2,,Chain,,
+40759,6195,"Dorsoduro 900 (KB1, KB) (70 KW / 95 hp)",70,95,2017,2026,2017,2026,Petrol,,,2,,Chain,,
+40760,6195,"Dorsoduro 900 (YA1) (35 KW / 48 hp)",35,48,2017,2026,2017,2026,Petrol,,,2,,Chain,,
+40761,6196,"Habana 125 (PM) (8 KW / 10 hp)",8,10,2000,2001,2000,2001,Petrol,,,1,,Vario,,
+40762,6196,"Habana 125 Custom (PM) (8 KW / 10 hp)",8,10,2000,2001,2000,2001,Petrol,,,1,,Vario,,
+40763,6196,"Habana 50 CatCon. (PK) (2 KW / 3 hp)",2,3,1999,2001,1999,2001,Mixture,,,1,,Vario,,
+40764,6196,"Habana 50 Custom CatCon. (PK) (2 KW / 3 hp)",2,3,1999,2001,1999,2001,Mixture,,,1,,Vario,,
+40765,6197,"Pegaso 125 (18 KW / 24 hp)",18,24,1992,1995,1992,1995,Mixture,,,1,,Chain,,
+40766,6197,"Pegaso 600 (FP) (33 KW / 45 hp)",33,45,1988,1991,1988,1991,Petrol,,,1,,Chain,,
+40767,6197,"Pegaso 600 (FP) (35 KW / 48 hp)",35,48,1990,2026,1990,2026,Petrol,,,1,,Chain,,
+40768,6197,"Pegaso 650 (GA) (25 KW / 34 hp)",25,34,1992,1996,1992,1996,Petrol,,,1,,Chain,,
+40769,6197,"Pegaso 650 (GA) (34 KW / 46 hp)",34,46,1992,1996,1992,1996,Petrol,,,1,,Chain,,
+40770,6197,"Pegaso 650 (ML) (36 KW / 49 hp)",36,49,1992,1996,1992,1996,Petrol,,,1,,Chain,,
+40771,6197,"Pegaso 650 (VD) (35 KW / 48 hp)",35,48,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40772,6197,"Pegaso 650 CatCon. (ML) (25 KW / 34 hp)",25,34,1997,2000,1997,2000,Petrol,,,1,,Chain,,
+40773,6197,"Pegaso 650 CatCon. (ML) (34 KW / 46 hp)",34,46,1997,2000,1997,2000,Petrol,,,1,,Chain,,
+40774,6197,"Pegaso 650 CatCon. (RW) (36 KW / 49 hp)",36,49,2001,2004,2001,2004,Petrol,,,1,,Chain,,
+40775,6197,"Pegaso 650 Factory (VD) (25 KW / 34 hp)",25,34,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40776,6197,"Pegaso 650 Factory (VD) (35 KW / 48 hp)",35,48,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40777,6197,"Pegaso 650 Garda (ML) (25 KW / 34 hp)",25,34,1997,2000,1997,2000,Petrol,,,1,,Chain,,
+40778,6197,"Pegaso 650 Garda (ML) (34 KW / 46 hp)",34,46,1997,2000,1997,2000,Petrol,,,1,,Chain,,
+40779,6197,"Pegaso 650 Garda (ML) (36 KW / 49 hp)",36,49,1997,2000,1997,2000,Petrol,,,1,,Chain,,
+40780,6197,"Pegaso 650 I.E. (RW) (25 KW / 34 hp)",25,34,2001,2004,2001,2004,Petrol,,,1,,Chain,,
+40781,6197,"Pegaso 650 I.E. (RW) (36 KW / 49 hp)",36,49,2001,2004,2001,2004,Petrol,,,1,,Chain,,
+40782,6197,"Pegaso 650 I.E. Garda (RW) (25 KW / 34 hp)",25,34,2001,2004,2001,2004,Petrol,,,1,,Chain,,
+40783,6197,"Pegaso 650 I.E. Garda (RW) (36 KW / 49 hp)",36,49,2001,2004,2001,2004,Petrol,,,1,,Chain,,
+40784,6197,"Pegaso 650 Strada (VD) (25 KW / 34 hp)",25,34,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40785,6197,"Pegaso 650 Strada (VD) (35 KW / 48 hp)",35,48,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40786,6197,"Pegaso 650 Trail (VD) (25 KW / 34 hp)",25,34,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40787,6197,"Pegaso 650 Trail (VD) (35 KW / 48 hp)",35,48,2005,2009,2005,2009,Petrol,,,1,,Chain,,
+40788,6198,"Mana 850 (RC) (56 KW / 76 hp)",56,76,11/2007,2013,2007,2013,Petrol,,,2,,Chain,,
+40789,6198,"Mana 850 GT (56 KW / 77 hp)",56,77,04/2009,2013,2009,2013,Petrol,,,2,,Chain,,
+40790,6198,"Mana 850 GT ABS (RC) (56 KW / 76 hp)",56,76,2014,2026,2014,2026,Petrol,,,2,,Chain,,
+40791,6199,"RX 125 (6 KW / 8 hp)",6,8,1985,2026,1985,2026,Mixture,,,1,,Chain,,
+40792,6199,"RX 125 (KT) (11 KW / 15 hp)",11,15,2022,2026,2022,2026,Petrol,,,1,,Chain,,
+40793,6199,"RX 125 (KX1, KX) (11 KW / 15 hp)",11,15,2018,2021,2018,2021,Petrol,,,1,,Chain,,
+40794,6199,"RX 125 (RV) (11 KW / 15 hp)",11,15,04/2008,2026,2008,2026,Mixture,,,1,,Chain,,
+40795,6199,"RX 125 (SX) (17 KW / 23 hp)",17,23,04/2008,2013,2008,2013,Mixture,,,1,,Chain,,
+40796,6199,"RX 250 (13 KW / 18 hp)",13,18,1985,2026,1985,2026,Mixture,,,1,,Chain,,
+40797,6199,"RX 250 Tuareg Ralley (13 KW / 18 hp)",13,18,1985,2026,1985,2026,Mixture,,,1,,Chain,,
+40798,6199,"RX 50 (ST) (2 KW / 3 hp)",2,3,1990,1994,1990,1994,Mixture,,,1,,Chain,,
+40799,6199,"RX 50 (ST) (3 KW / 4 hp)",3,4,1990,2026,1990,2026,Mixture,,,1,,Chain,,
+40800,6200,"SR Max 125 i.e (M35) (11 KW / 15 hp)",11,15,2012,2026,2012,2026,Petrol,,,1,,Vario,,
+40801,6200,"SR Max 300 i.e. (M35) (16 KW / 22 hp)",16,22,2012,2026,2012,2026,Petrol,,,1,,Vario,,
+40802,6201,"RS 125 (KC, KC1, XA) (11 KW / 15 hp)",11,15,2017,2026,2017,2026,Petrol,,,1,,Chain,,
+40803,6201,"RS 125 (MP, GS) (23 KW / 31 hp)",23,31,1995,1997,1995,1997,Mixture,,,1,,Chain,,
+40804,6201,"RS 125 (MP) (11 KW / 15 hp)",11,15,1995,2001,1995,2001,Mixture,,,1,,Chain,,
+40805,6201,"RS 125 (MP) (18 KW / 24 hp)",18,24,1995,1998,1995,1998,Mixture,,,1,,Chain,,
+40806,6201,"RS 125 (PY, RM) (5 KW / 7 hp)",5,7,02/2006,2026,2006,2026,Mixture,,,1,,Chain,,
+40807,6201,"RS 125 (PY) (11 KW / 15 hp)",11,15,2010,2012,2010,2012,Mixture,,,1,,Chain,,
+40808,6201,"RS 125 (PY) (21 KW / 29 hp)",21,29,02/2006,2026,2006,2026,Mixture,,,1,,Chain,,
+40809,6201,"RS 125 (RD, SX) (17 KW / 23 hp)",17,23,2007,2009,2007,2009,Mixture,,,1,,Chain,,
+40810,6201,"RS 125 (RD) (11 KW / 15 hp)",11,15,2007,2009,2007,2009,Mixture,,,1,,Chain,,
+40811,6201,"RS 125 (RD) (22 KW / 29 hp)",22,29,2007,2007,2007,2007,Mixture,,,1,,Chain,,
+40812,6201,"RS 125 Extrema (GS) (11 KW / 15 hp)",11,15,1992,1994,1992,1994,Mixture,,,1,,Chain,,
+40813,6201,"RS 125 Extrema (GS) (23 KW / 31 hp)",23,31,1992,1995,1992,1995,Mixture,,,1,,Chain,,
+40814,6201,"RS 125 Extrema (MP) (22 KW / 29 hp)",22,29,1995,2001,1995,2001,Mixture,,,1,,Chain,,
+40815,6201,"RS 125 Extrema (PY) (22 KW / 29 hp)",22,29,2010,2012,2010,2012,Mixture,,,1,,Chain,,
+40816,6201,"RS 125 Extrema (RD) (22 KW / 29 hp)",22,29,2007,2009,2007,2009,Mixture,,,1,,Chain,,
+40817,6201,"RS 125 Extrema (SF) (22 KW / 29 hp)",22,29,2002,2006,2002,2006,Mixture,,,1,,Chain,,
+40818,6201,"RS 125 Replica (GS, MP) (11 KW / 15 hp)",11,15,1992,1994,1992,1994,Mixture,,,1,,Chain,,
+40819,6201,"RS 125 Replica (GS) (23 KW / 31 hp)",23,31,1992,1994,1992,1994,Mixture,,,1,,Chain,,
+40820,6201,"RS 125 Replica (MP) (22 KW / 29 hp)",22,29,1995,2001,1995,2001,Mixture,,,1,,Chain,,
+40821,6201,"RS 125 Replica (PY) (22 KW / 29 hp)",22,29,2010,2012,2010,2012,Mixture,,,1,,Chain,,
+40822,6201,"RS 125 Replica (RD) (22 KW / 29 hp)",22,29,2007,2009,2007,2009,Mixture,,,1,,Chain,,
+40823,6201,"RS 125 Replica (SF) (22 KW / 29 hp)",22,29,2002,2006,2002,2006,Mixture,,,1,,Chain,,
+40824,6201,"RS 125 Spain's No. 1-Replica (SF) (11 KW / 15 hp)",11,15,2007,2009,2007,2009,Mixture,,,1,,Chain,,
+40825,6201,"RS 125 Spain's No. 1-Replica (SF) (17 KW / 23 hp)",17,23,2008,2009,2008,2009,Mixture,,,1,,Chain,,
+40826,6201,"RS 125 Spain's No. 1-Replica (SF) (22 KW / 29 hp)",22,29,2007,2007,2007,2007,Mixture,,,1,,Chain,,
+40827,6201,"RS 125 Talmasci-Replica (RD) (11 KW / 15 hp)",11,15,07/2008,2009,2008,2009,Mixture,,,1,,Chain,,
+40828,6201,"RS 125 Talmasci-Replica (RD) (17 KW / 23 hp)",17,23,07/2008,2009,2008,2009,Mixture,,,1,,Chain,,
+40829,6201,"RS 125 Tuono (SF) (22 KW / 29 hp)",22,29,2003,2004,2003,2004,Mixture,,,1,,Chain,,
+40830,6201,"RS 250 (LD) (40 KW / 54 hp)",40,54,1995,1996,1995,1996,Mixture,,,2,,Chain,,
+40831,6201,"RS 250 (LD) (40 KW / 55 hp)",40,55,1997,2002,1997,2002,Mixture,,,2,,Chain,,
+40832,6201,"RS 250 Replica (LD) (40 KW / 54 hp)",40,54,2000,2002,2000,2002,Mixture,,,2,,Chain,,
+40833,6201,"RS 50 (HP) (2 KW / 3 hp)",2,3,1994,1997,1994,1997,Mixture,,,1,,Chain,,
+40834,6201,"RS 50 Extrema (HP) (2 KW / 3 hp)",2,3,1993,1997,1993,1997,Mixture,,,1,,Chain,,
+40835,6201,"RS 50 Replica (PG) (2 KW / 3 hp)",2,3,1999,2001,1999,2001,Mixture,,,1,,Chain,,
+40836,6201,"RS 50 Replica (PL) (2 KW / 3 hp)",2,3,2006,2010,2006,2010,Mixture,,,1,,Chain,,
+40837,6201,"RS 50 Replica (SE) (2 KW / 3 hp)",2,3,2002,2003,2002,2003,Mixture,,,1,,Chain,,
+40838,6202,"Sportcity 125 (11 KW / 15 hp)",11,15,2004,2026,2004,2026,Petrol,,,1,,Vario,,
+40839,6202,"Sportcity 125 (VB) (9 KW / 12 hp)",9,12,2005,2008,2005,2008,Petrol,,,1,,Vario,,
+40840,6202,"Sportcity 125 One (SG) (7 KW / 10 hp)",7,10,12/2005,2013,2005,2013,Mixture,,,1,,Vario,,
+40841,6202,"Sportcity 200 (19 KW / 25 hp)",19,25,2004,2008,2004,2008,Petrol,,,1,,Vario,,
+40842,6202,"Sportcity 200 (VB) (13 KW / 18 hp)",13,18,2006,2007,2006,2007,Petrol,,,1,,Vario,,
+40843,6202,"Sportcity 250 i.e. (VB) (17 KW / 23 hp)",17,23,2005,2009,2005,2009,Petrol,,,1,,Vario,,
+40844,6202,"Sportcity Cube 125 (VB) (11 KW / 15 hp)",11,15,06/2008,2013,2008,2013,Mixture,,,1,,Vario,,
+40845,6202,"Sportcity Cube 125 Black Line (11 KW / 15 hp)",11,15,06/2010,2013,2010,2013,Mixture,,,1,,Vario,,
+40846,6202,"Sportcity Cube 200 (VB) (15 KW / 20 hp)",15,20,05/2006,2026,2006,2026,Petrol,,,1,,Vario,,
+40847,6202,"Sportcity Cube 250 (VB) (17 KW / 23 hp)",17,23,05/2006,2026,2006,2026,Petrol,,,1,,Vario,,
+40848,6202,"Sportcity One 2T (4 KW / 5 hp)",4,5,06/2008,2013,2008,2013,Mixture,,,1,,Vario,,
+40849,6202,"Sportcity One 4T (2 KW / 3 hp)",2,3,06/2008,2010,2008,2010,Mixture,,,1,,Vario,,
+40850,6202,"Sportcity Street 300 (VB) (16 KW / 22 hp)",16,22,07/2008,2026,2008,2026,Petrol,,,1,,Vario,,
+40851,6203,"ETV 1000 Caponord (PS) (72 KW / 98 hp)",72,98,1998,2004,1998,2004,Petrol,,,2,,Chain,,
+40852,6203,"ETV 1000 Caponord ABS (PS) (72 KW / 98 hp)",72,98,2004,2007,2004,2007,Petrol,,,2,,Chain,,
+40853,6203,"ETV 1000 Caponord Rally (PS) (72 KW / 98 hp)",72,98,2004,2004,2004,2004,Petrol,,,2,,Chain,,
+40854,6203,"ETV 1000 Raid ABS (PS) (72 KW / 98 hp)",72,98,2006,01/2006,2006,2006,Petrol,,,2,,Chain,,
+40855,6204,"RS4 125 (TW) (11 KW / 15 hp)",11,15,04/2011,2026,2011,2026,Petrol,,,1,,Chain,,
+40856,6204,"RS4 125 SBK Replica 2012 (TW) (11 KW / 15 hp)",11,15,06/2012,2026,2012,2026,Petrol,,,1,,Chain,,
+40857,6204,"RS4 50 (2 KW / 3 hp)",2,3,04/2015,2026,2015,2026,Mixture,,,1,,Chain,,
+40858,6205,"Amico 25 CatCon. (MK) (1 KW / 1 hp)",1,1,1994,2001,1994,2001,Mixture,,,1,,Vario,,
+40859,6205,"Amico 50 CatCon. (GC) (2 KW / 3 hp)",2,3,1990,1994,1990,1994,Mixture,,,1,,Vario,,
+40860,6205,"Amico 50 GL CatCon. (HV) (2 KW / 3 hp)",2,3,1993,1999,1993,1999,Mixture,,,1,,Vario,,
+40861,6205,"Amico 50 LX CatCon. (GC) (2 KW / 3 hp)",2,3,1995,1996,1995,1996,Mixture,,,1,,Vario,,
+40862,6205,"Amico 50 Sport CatCon. (GC) (2 KW / 3 hp)",2,3,1992,1993,1992,1993,Mixture,,,1,,Vario,,
+40863,6206,"RXV 450 (VP, VS) (14 KW / 19 hp)",14,19,2007,2007,2007,2007,Petrol,,,2,,Chain,,
+40864,6206,"RXV 450 (VP) (25 KW / 34 hp)",25,34,2006,2006,2006,2006,Petrol,,,2,,Chain,,
+40865,6206,"RXV 450 (VPT, VP) (13 KW / 18 hp)",13,18,2008,2010,2008,2010,Petrol,,,2,,Chain,,
+40866,6206,"RXV 550 (VP) (15 KW / 20 hp)",15,20,2007,2007,2007,2007,Petrol,,,2,,Chain,,
+40867,6206,"RXV 550 (VP) (25 KW / 34 hp)",25,34,2006,2006,2006,2006,Petrol,,,2,,Chain,,
+40868,6206,"RXV 550 (VPX, VP) (14 KW / 19 hp)",14,19,2009,2026,2009,2026,Petrol,,,2,,Chain,,
+40869,6207,"SRV 850 i.e. (M55) (56 KW / 76 hp)",56,76,06/2012,2013,2012,2013,Petrol,,,2,,Vario,,
+40870,6207,"SRV 850 i.e. ABS (M55) (56 KW / 77 hp)",56,77,2014,2026,2014,2026,Petrol,,,2,,Vario,,
+40871,6208,"AF-1 125 (20 KW / 27 hp)",20,27,1988,1992,1988,1992,Mixture,,,1,,Chain,,
+40872,6208,"AF-1 125 Futura (18 KW / 24 hp)",18,24,1989,1992,1989,1992,Mixture,,,1,,Chain,,
+40873,6208,"AF-1 125 Replica (18 KW / 24 hp)",18,24,1992,1992,1992,1992,Mixture,,,1,,Chain,,
+40874,6208,"AF-1 125 Replica (20 KW / 27 hp)",20,27,1990,1992,1990,1992,Mixture,,,1,,Chain,,
+40875,6208,"AF-1 125 Sinesi Replica (20 KW / 27 hp)",20,27,1988,1989,1988,1989,Mixture,,,1,,Chain,,
+40876,6208,"AF-1 125 Sport Pro (18 KW / 24 hp)",18,24,1992,1993,1992,1993,Mixture,,,1,,Chain,,
+40877,6208,"AF-1 50 (3 KW / 4 hp)",3,4,1988,1992,1988,1992,Mixture,,,1,,Chain,,
+40878,6208,"AF-1 50 Futura (2 KW / 3 hp)",2,3,1988,1992,1988,1992,Mixture,,,1,,Chain,,
+40879,6208,"AF-1 50 Replica (2 KW / 3 hp)",2,3,1987,1990,1987,1990,Mixture,,,1,,Chain,,
+40880,6209,"Area 51 CatCon. (MY) (3 KW / 4 hp)",3,4,1998,2003,1998,2003,Mixture,,,1,,Vario,,
+40881,6209,"Area 51 Replica (MY) (3 KW / 4 hp)",3,4,2000,2003,2000,2003,Mixture,,,1,,Vario,,
+40882,6209,"Area 51 SBK CatCon. (MY) (3 KW / 4 hp)",3,4,2000,2002,2000,2002,Mixture,,,1,,Vario,,
+40883,6210,"Caponord 1200 (VK) (92 KW / 125 hp)",92,125,2013,2026,2013,2026,Petrol,,,2,,Chain,,
+40884,6210,"Caponord 1200 Rally (VK) (92 KW / 125 hp)",92,125,2013,2026,2013,2026,Petrol,,,2,,Chain,,
+40885,6211,"Classic 125 (MF) (8 KW / 11 hp)",8,11,1997,2001,1997,2001,Mixture,,,1,,Chain,,
+40886,6211,"Classic 50 (GI) (2 KW / 2 hp)",2,2,1993,1998,1993,1998,Mixture,,,1,,Chain,,
+40887,6212,"Cube 300 i.e. (17 KW / 23 hp)",17,23,06/2008,2013,2008,2013,Mixture,,,1,,Vario,,
+40888,6212,"Cube 300 i.e. Black Line (17 KW / 23 hp)",17,23,06/2010,2013,2010,2013,Mixture,,,1,,Vario,,
+40889,6213,"ET 50 (3 KW / 4 hp)",3,4,1988,2026,1988,2026,Mixture,,,1,,Chain,,
+40890,6213,"ET 50 (4 KW / 5 hp)",4,5,1987,2026,1987,2026,Mixture,,,1,,Chain,,
+40891,6213,"ET 50 Fire (3 KW / 4 hp)",3,4,1989,2026,1989,2026,Mixture,,,1,,Chain,,
+40892,6213,"ET 50 Tuareg (4 KW / 5 hp)",4,5,1987,2026,1987,2026,Mixture,,,1,,Chain,,
+40893,6214,"ETX 125 (PH) (11 KW / 15 hp)",11,15,1998,2003,1998,2003,Mixture,,,1,,Chain,,
+40894,6214,"ETX 350 (20 KW / 27 hp)",20,27,1985,1988,1985,1988,Petrol,,,1,,Chain,,
+40895,6214,"ETX 6.35 (20 KW / 27 hp)",20,27,1988,2026,1988,2026,Petrol,,,1,,Chain,,
+40896,6215,"Europa (2 KW / 3 hp)",2,3,1990,2026,1990,2026,Mixture,,,1,,Chain,,
+40897,6216,"Gulliver AC CatCon. (LH) (3 KW / 4 hp)",3,4,1995,1998,1995,1998,Mixture,,,1,,Vario,,
+40898,6216,"Gulliver LC CatCon. (LH) (3 KW / 4 hp)",3,4,1997,1999,1997,1999,Mixture,,,1,,Vario,,
+40899,6217,"Leonardo 125 (MB) (9 KW / 12 hp)",9,12,1996,2001,1996,2001,Petrol,,,1,,Vario,,
+40900,6217,"Leonardo 125 ST (TB) (9 KW / 12 hp)",9,12,2002,2004,2002,2004,Mixture,,,1,,Vario,,
+40901,6217,"Leonardo 150 (MB) (10 KW / 14 hp)",10,14,1997,2000,1997,2000,Petrol,,,1,,Vario,,
+40902,6217,"Leonardo 150 (TB) (10 KW / 13 hp)",10,13,2002,2026,2002,2026,Petrol,,,1,,Vario,,
+40903,6217,"Leonardo 250 (PD) (14 KW / 19 hp)",14,19,1999,2001,1999,2001,Petrol,,,1,,Vario,,
+40904,6217,"Leonardo 250 (SV) (14 KW / 19 hp)",14,19,2002,2026,2002,2026,Petrol,,,1,,Vario,,
+40905,6217,"Leonardo 300 (SV) (15 KW / 20 hp)",15,20,2005,2006,2005,2006,Petrol,,,1,,Vario,,
+40906,6218,"MC Gulliver CatCon. (LH) (3 KW / 4 hp)",3,4,1996,1999,1996,1999,Mixture,,,1,,Vario,,
+40907,6219,"Mojito 125 (RY) (6 KW / 9 hp)",6,9,2000,2026,2000,2026,Petrol,,,1,,Vario,,
+40908,6219,"Mojito 125 Custom (RY, SZ) (7 KW / 10 hp)",7,10,06/2007,2013,2007,2013,Mixture,,,1,,Vario,,
+40909,6219,"Mojito 150 (RY) (8 KW / 11 hp)",8,11,2004,2026,2004,2026,Petrol,,,1,,Vario,,
+40910,6219,"Mojito 50 CatCon. (TF, PK) (2 KW / 3 hp)",2,3,1999,2003,1999,2003,Mixture,,,1,,Vario,,
+40911,6219,"Mojito 50 Custom CatCon. (TF, PK) (2 KW / 3 hp)",2,3,1999,2004,1999,2004,Mixture,,,1,,Vario,,
+40912,6219,"Mojito 50 Custom CatCon. (TF) (3 KW / 4 hp)",3,4,2005,2013,2005,2013,Mixture,,,1,,Vario,,
+40913,6220,"Moto 6.5 (MH00) (31 KW / 42 hp)",31,42,1995,2000,1995,2000,Petrol,,,1,,Chain,,
+40914,6221,"MX 125 (TZ) (11 KW / 15 hp)",11,15,2004,2007,2004,2007,Mixture,,,1,,Chain,,
+40915,6221,"MX 125 (TZ) (18 KW / 24 hp)",18,24,2004,2007,2004,2007,Mixture,,,1,,Chain,,
+40916,6221,"MX 50 (ST) (6 KW / 8 hp)",6,8,2003,2005,2003,2005,Mixture,,,1,,Chain,,
+40917,6222,"Rally 50 (MD) (2 KW / 3 hp)",2,3,1990,1996,1990,1996,Mixture,,,1,,Vario,,
+40918,6222,"Rally 50 (MD) (3 KW / 4 hp)",3,4,1990,1996,1990,1996,Mixture,,,1,,Vario,,
+40919,6222,"Rally 50 AC CatCon. (MD) (3 KW / 4 hp)",3,4,1995,2003,1995,2003,Mixture,,,1,,Vario,,
+40920,6222,"Rally 50 LC CatCon. (MD) (3 KW / 4 hp)",3,4,1997,1998,1997,1998,Mixture,,,1,,Vario,,
+40921,6223,"Red Rose 125 (BC) (20 KW / 27 hp)",20,27,1989,1992,1989,1992,Mixture,,,1,,Chain,,
+40922,6223,"Red Rose 50 (GI) (2 KW / 3 hp)",2,3,1988,1994,1988,1994,Mixture,,,1,,Chain,,
+40923,6224,"RST 1000 Futura (PW) (72 KW / 98 hp)",72,98,2001,2003,2001,2003,Petrol,,,2,,Chain,,
+40924,6224,"RST 1000 Futura (PW) (78 KW / 106 hp)",78,106,2001,2003,2001,2003,Petrol,,,2,,Chain,,
+40925,6224,"RST 1000 Futura (PW) (84 KW / 114 hp)",84,114,2001,2003,2001,2003,Petrol,,,2,,Chain,,
+40926,6225,"RSV 1000 R (RR) (105 KW / 143 hp)",105,143,2004,2010,2004,2010,Petrol,,,2,,Chain,,
+40927,6225,"RSV 1000 R Factory (RR) (102 KW / 139 hp)",102,139,2004,2005,2004,2005,Petrol,,,2,,Chain,,
+40928,6225,"RSV 1000 R Factory (RR) (105 KW / 143 hp)",105,143,2006,2011,2006,2011,Petrol,,,2,,Chain,,
+40929,6225,"RSV Mille (ME) (72 KW / 98 hp)",72,98,1998,2000,1998,2000,Petrol,,,2,,Chain,,
+40930,6225,"RSV Mille (ME) (87 KW / 118 hp)",87,118,1998,2000,1998,2000,Petrol,,,2,,Chain,,
+40931,6225,"RSV Mille (ME) (92 KW / 125 hp)",92,125,1998,2000,1998,2000,Petrol,,,2,,Chain,,
+40932,6225,"RSV Mille R (ME) (87 KW / 118 hp)",87,118,2000,2000,2000,2000,Petrol,,,2,,Chain,,
+40933,6225,"RSV Mille R (RP) (92 KW / 125 hp)",92,125,2001,2003,2001,2003,Petrol,,,2,,Chain,,
+40934,6225,"RSV Mille R (RR) (102 KW / 139 hp)",102,139,2004,2005,2004,2005,Petrol,,,2,,Chain,,
+40935,6225,"RSV Mille SP (107 KW / 146 hp)",107,146,2000,2000,2000,2000,Petrol,,,2,,Chain,,
+40936,6226,"RSV4 ABS (RK) (135 KW / 184 hp)",135,184,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40937,6226,"RSV4 Factory (RK) (132 KW / 180 hp)",132,180,03/2009,2011,2009,2011,Petrol,,,4,,Chain,,
+40938,6226,"RSV4 Factory (RK) (78 KW / 106 hp)",78,106,03/2009,2011,2009,2011,Petrol,,,4,,Chain,,
+40939,6226,"RSV4 Factory ABS (RK) (135 KW / 184 hp)",135,184,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40940,6226,"RSV4 Factory Aprc (132 KW / 180 hp)",132,180,2011,2013,2011,2013,Petrol,,,4,,Chain,,
+40941,6226,"RSV4 R (132 KW / 180 hp)",132,180,09/2009,2011,2009,2011,Petrol,,,4,,Chain,,
+40942,6226,"RSV4 R (RK) (132 KW / 180 hp)",132,180,04/2011,2013,2011,2013,Petrol,,,4,,Chain,,
+40943,6226,"RSV4 RF 1000 (KE, KE1) (148 KW / 201 hp)",148,201,2017,2026,2017,2026,Petrol,,,4,,Chain,,
+40944,6226,"RSV4 RF 1000 (RK) (148 KW / 201 hp)",148,201,2015,2026,2015,2026,Petrol,,,4,,Chain,,
+40945,6226,"RSV4 RR 1000 (KE, KE1) (148 KW / 201 hp)",148,201,2017,2026,2017,2026,Petrol,,,4,,Chain,,
+40946,6226,"RSV4 RR 1000 (RK) (148 KW / 201 hp)",148,201,2015,2026,2015,2026,Petrol,,,4,,Chain,,
+40947,6227,"SL 750 Shiver (RA) (70 KW / 95 hp)",70,95,07/2007,2013,2007,2013,Petrol,,,2,,Chain,,
+40948,6227,"SL 750 Shiver ABS (70 KW / 95 hp)",70,95,2014,2026,2014,2026,Petrol,,,2,,Chain,,
+40949,6227,"SL 750 Shiver ABS (RA) (35 KW / 48 hp)",35,48,2014,2026,2014,2026,Petrol,,,2,,Chain,,
+40950,6227,"SL 750 Shiver ABS (RA) (70 KW / 95 hp)",70,95,07/2007,2013,2007,2013,Petrol,,,2,,Chain,,
+40951,6227,"SL 750 Shiver GT (70 KW / 95 hp)",70,95,2009,2013,2009,2013,Petrol,,,2,,Chain,,
+40952,6227,"SL Falco (PA) (87 KW / 118 hp)",87,118,2000,2003,2000,2003,Petrol,,,2,,Chain,,
+40953,6227,"SL SL Falco Edition (PA) (87 KW / 118 hp)",87,118,2001,2002,2001,2002,Petrol,,,2,,Chain,,
+40954,6228,"Sonic AC CatCon. (PB) (2 KW / 3 hp)",2,3,1998,2001,1998,2001,Mixture,,,1,,Vario,,
+40955,6228,"Sonic LC CatCon. (PB) (2 KW / 3 hp)",2,3,1998,1999,1998,1999,Mixture,,,1,,Vario,,
+40956,6228,"Sonic LC CatCon. (PB) (3 KW / 4 hp)",3,4,1998,1999,1998,1999,Mixture,,,1,,Vario,,
+40957,6229,"SXV 450 (VS) (14 KW / 19 hp)",14,19,2007,2007,2007,2007,Petrol,,,2,,Chain,,
+40958,6229,"SXV 450 (VS) (25 KW / 34 hp)",25,34,2006,2006,2006,2006,Petrol,,,2,,Chain,,
+40959,6229,"SXV 450 Replica (VS) (14 KW / 19 hp)",14,19,2006,2011,2006,2011,Petrol,,,2,,Chain,,
+40960,6229,"SXV 550 (VS) (15 KW / 20 hp)",15,20,2007,2007,2007,2007,Petrol,,,2,,Chain,,
+40961,6230,"Tuareg 125 (18 KW / 24 hp)",18,24,1985,1992,1985,1992,Mixture,,,1,,Chain,,
+40962,6230,"Tuareg 50 (3 KW / 4 hp)",3,4,1988,2026,1988,2026,Mixture,,,1,,Chain,,
+40963,6231,"Tuono (RP) (96 KW / 131 hp)",96,131,2003,2003,2003,2003,Petrol,,,2,,Chain,,
+40964,6231,"Tuono 125 (KC1) (11 KW / 15 hp)",11,15,2018,2026,2018,2026,Petrol,,,1,,Chain,,
+40965,6231,"Tuono 660 (KV, 4ZT) (35 KW / 48 hp)",35,48,2021,2026,2021,2026,Petrol,,,2,,Chain,,
+40966,6231,"Tuono 660 Factory (KS, 4ZT) (74 KW / 101 hp)",74,101,2021,2026,2021,2026,Petrol,,,2,,Chain,,
+40967,6231,"Tuono R (RP) (92 KW / 125 hp)",92,125,2004,2005,2004,2005,Petrol,,,2,,Chain,,
+40968,6231,"Tuono R (RR) (102 KW / 139 hp)",102,139,2006,2011,2006,2011,Petrol,,,2,,Chain,,
+40969,6231,"Tuono R (RR) (72 KW / 98 hp)",72,98,2006,2011,2006,2011,Petrol,,,2,,Chain,,
+40970,6231,"Tuono R (RR) (78 KW / 106 hp)",78,106,2006,2011,2006,2011,Petrol,,,2,,Chain,,
+40971,6231,"Tuono R (RR) (98 KW / 133 hp)",98,133,2006,2006,2006,2006,Petrol,,,2,,Chain,,
+40972,6231,"Tuono R Dayona Replica (RR) (102 KW / 139 hp)",102,139,06/2007,2007,2007,2007,Petrol,,,2,,Chain,,
+40973,6231,"Tuono R Factory (RP) (92 KW / 125 hp)",92,125,2004,2005,2004,2005,Petrol,,,2,,Chain,,
+40974,6231,"Tuono R Factory (RR) (102 KW / 139 hp)",102,139,05/2006,2011,2006,2011,Petrol,,,2,,Chain,,
+40975,6231,"Tuono V4 (TY) (125 KW / 170 hp)",125,170,06/2013,2026,2013,2026,Petrol,,,4,,Chain,,
+40976,6231,"Tuono V4 (TY) (78 KW / 106 hp)",78,106,04/2011,2013,2011,2013,Petrol,,,4,,Chain,,
+40977,6231,"Tuono V4 Factory (KG1, KZ, TY, KG) (129 KW / 175 hp)",129,175,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40978,6231,"Tuono V4 Factory (KG1, KZ) (78 KW / 106 hp)",78,106,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40979,6231,"Tuono V4 Factory (TY) (125 KW / 170 hp)",125,170,06/2013,2026,2013,2026,Petrol,,,4,,Chain,,
+40980,6231,"Tuono V4 Factory (TY) (78 KW / 106 hp)",78,106,04/2011,2013,2011,2013,Petrol,,,4,,Chain,,
+40981,6231,"Tuono V4 R (TY) (123 KW / 167 hp)",123,167,04/2011,2013,2011,2013,Petrol,,,4,,Chain,,
+40982,6231,"Tuono V4 R Aprc (123 KW / 167 hp)",123,167,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40983,6231,"Tuono V4 R Aprc (TY) (123 KW / 167 hp)",123,167,04/2011,2013,2011,2013,Petrol,,,4,,Chain,,
+40984,6231,"Tuono V4 RR (KG1) (129 KW / 175 hp)",129,175,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40985,6231,"Tuono V4 RR (KG1) (78 KW / 106 hp)",78,106,2014,2026,2014,2026,Petrol,,,4,,Chain,,
+40986,6232,"6.35 Tuareg Wind (20 KW / 27 hp)",20,27,1986,1988,1986,1988,Petrol,,,1,,Chain,,
+40987,6232,"Tuareg Wind 600 (33 KW / 45 hp)",33,45,1988,1991,1988,1991,Petrol,,,1,,Chain,,
+40988,6232,"Tuareg Wind 600 (35 KW / 48 hp)",35,48,1988,1991,1988,1991,Petrol,,,1,,Chain,,
+42809,6648,"Elite 125 (8 KW / 11 hp)",8,11,2012,2026,2012,2026,Petrol,,,1,,Vario,,
+42810,6648,"Elite 125 (SA3) (11 KW / 15 hp)",11,15,02/2011,2011,2011,2011,Petrol,,,1,,Vario,,
+42811,6648,"Elite 350i (17 KW / 23 hp)",17,23,2012,2026,2012,2026,Petrol,,,1,,Vario,,
+42812,6648,"Elite 350i (SA3) (15 KW / 20 hp)",15,20,02/2011,2011,2011,2011,Petrol,,,1,,Vario,,
+42813,6649,"Urban 125 (11 KW / 15 hp)",11,15,2012,2026,2012,2026,Petrol,,,1,,Vario,,
+42814,6649,"Urban 125 (SA3) (11 KW / 15 hp)",11,15,02/2011,2011,2011,2011,Petrol,,,1,,Vario,,
+42815,6649,"Urban 350i (17 KW / 23 hp)",17,23,2012,2026,2012,2026,Petrol,,,1,,Vario,,
+42816,6649,"Urban 350i (SA3) (15 KW / 20 hp)",15,20,02/2011,2011,2011,2011,Petrol,,,1,,Vario,,
+43012,6692,"AD 250 (16 KW / 21 hp)",16,21,2006,2026,2006,2026,Petrol,,,1,,Vario,,
+43013,6693,"Air Tec 1 (2 KW / 3 hp)",2,3,2006,2026,2006,2026,Mixture,,,1,,Vario,,
+43014,6694,"Cat 100 (6 KW / 8 hp)",6,8,2007,2026,2007,2026,Mixture,,,1,,Vario,,
+43015,6694,"Cat 125 B (6 KW / 8 hp)",6,8,2007,2026,2007,2026,Petrol,,,1,,Vario,,
+43016,6694,"Cat 50 (3 KW / 5 hp)",3,5,2007,2026,2007,2026,Mixture,,,1,,Vario,,
+43017,6695,"Byte 50 (4 KW / 6 hp)",4,6,1997,2026,1997,2026,Mixture,,,1,,Vario,,
+43018,6696,"Carosello 50 (4 KW / 6 hp)",4,6,1997,2026,1997,2026,Mixture,,,1,,Vario,,
+43019,6697,"Hacker 50 (4 KW / 6 hp)",4,6,1997,2026,1997,2026,Mixture,,,1,,Vario,,
+43020,6698,"Skeggia (4 KW / 6 hp)",4,6,1999,2026,1999,2026,Mixture,,,1,,Vario,,
+59925,7072,"42.38 T, Truck Tractor, 4X2 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE0681G,
+59926,7072,"42.38, Platform/Chassis, 4X2 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681G,
+59927,7072,"42.41 T, 42.42 T, Truck Tractor, 4X2 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE3681D, F3BE0681V",
+59928,7072,"42.41, 42.42, Platform/Chassis, 4X2 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE3681D, F3BE0681V",
+59929,7072,"42.44 T, Truck Tractor, 4X2 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE0681C, F3BE3681G",
+59930,7072,"42.44, Platform/Chassis, 4X2 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59931,7072,"42.48 T, Truck Tractor, 4X2 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE0681E, F3BE3681F",
+59932,7072,"42.48, Platform/Chassis, 4X2 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59933,7072,"42.52 T, Truck Tractor, 4X2 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE3681E,
+59934,7072,"42.56 T, Truck Tractor, 4X2 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE3681A,
+59935,7072,"44.38 T, Truck Tractor, 4X4 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE0681G,
+59936,7072,"44.38, Platform/Chassis, 4X4 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681G,
+59937,7072,"44.41 T, 44.42 T, Truck Tractor, 4X4 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE3681D, F3BE0681V",
+59938,7072,"44.41, 44.42, Platform/Chassis, 4X4 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE3681D, F3BE0681V",
+59939,7072,"44.44 T, Truck Tractor, 4X4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59940,7072,"44.44, Platform/Chassis, 4X4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59941,7072,"44.48 T, Truck Tractor, 4X4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE0681E, F3BE3681F",
+59942,7072,"44.48, Platform/Chassis, 4X4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59943,7072,"44.52 T, Truck Tractor, 4X4 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE3681E,
+59944,7072,"44.56 T, Truck Tractor, 4X4 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE3681A,
+59945,7072,"64.38 T, Truck Tractor, 6x4 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE0681G,
+59946,7072,"64.38, Platform/Chassis, 6x4 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681G,
+59947,7072,"64.41 T, 64.42 T, Truck Tractor, 6x4 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE3681D, F3BE0681V",
+59948,7072,"64.41, 64.42, Platform/Chassis, 6x4 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE3681D, F3BE0681V",
+59949,7072,"64.44 T, Truck Tractor, 6x4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59950,7072,"64.44, Platform/Chassis, 6x4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59951,7072,"64.48 T, Truck Tractor, 6x4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE0681E, F3BE3681F",
+59952,7072,"64.48, Platform/Chassis, 6x4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59953,7072,"64.50, Platform/Chassis, 6x4 (368 KW / 500 hp)",368,500,09/2014,2026,2014,2026,,,,,Platform/Chassis,,F3HFE611B,
+59954,7072,"64.52 T, Truck Tractor, 6x4 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE3681E,
+59955,7072,"64.52, Platform/Chassis, 6x4 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE3681E,
+59956,7072,"64.54 T, Truck Tractor, 6x4 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,"Truck Tractor",,,
+59957,7072,"64.54, Platform/Chassis, 6x4 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59958,7072,"64.56 T, Truck Tractor, 6x4 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,"Truck Tractor",,,
+59959,7072,"64.56, Platform/Chassis, 6x4 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681A, F3HFE611A",
+59960,7072,"66.38 T, Truck Tractor, 6x6 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE0681G,
+59961,7072,"66.38, Platform/Chassis, 6x6 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681G,
+59962,7072,"66.41 T, 66.42 T, Truck Tractor, 6x6 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE3681D, F3BE0681V",
+59963,7072,"66.41, 66.42, Platform/Chassis, 6x6 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE3681D, F3BE0681V",
+59964,7072,"66.44 T, Truck Tractor, 6x6 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59965,7072,"66.44, Platform/Chassis, 6x6 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59966,7072,"66.48 T, Truck Tractor, 6x6 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,"Truck Tractor",,"F3BE0681E, F3BE3681F",
+59967,7072,"66.48, Platform/Chassis, 6x6 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59968,7072,"66.52 T, Truck Tractor, 6x6 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE3681E,
+59969,7072,"66.52, Platform/Chassis, 6x6 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE3681E,
+59970,7072,"66.54 T, Truck Tractor, 6x6 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE0681A,
+59971,7072,"66.54, Platform/Chassis, 6x6 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59972,7072,"66.56 T, Truck Tractor, 6x6 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,"Truck Tractor",,F3BE0681A,
+59973,7072,"66.56, Platform/Chassis, 6x6 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59974,7072,"84.38, Platform/Chassis, 8x4/4 (280 KW / 381 hp)",280,381,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681G,
+59975,7072,"84.41, 84.42, Platform/Chassis, 8x4/4 (302 KW / 411 hp)",302,411,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE3681D, F3BE0681V",
+59976,7072,"84.44, Platform/Chassis, 8x4/4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59977,7072,"84.48, Platform/Chassis, 8x4/4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59978,7072,"84.50, Platform/Chassis, 8x4/4 (368 KW / 500 hp)",368,500,09/2014,2026,2014,2026,,,,,Platform/Chassis,,F3HFE611B,
+59979,7072,"84.52, Platform/Chassis, 8x4/4 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE3681E,
+59980,7072,"84.54, Platform/Chassis, 8x4/4 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59981,7072,"84.56, Platform/Chassis, 8x4/4 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681A, F3HFE611A",
+59982,7072,"86.44, Platform/Chassis, 8x6/4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681C, F3BE3681G",
+59983,7072,"86.48, Platform/Chassis, 8x6/4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59984,7072,"86.52, Platform/Chassis, 8x6/4 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE3681E,
+59985,7072,"86.54, Platform/Chassis, 8x6/4 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59986,7072,"86.56, Platform/Chassis, 8x6/4 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59987,7072,"88.44, Platform/Chassis, 8x8/4 (324 KW / 441 hp)",324,441,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681C,
+59988,7072,"88.48, Platform/Chassis, 8x8/4 (353 KW / 480 hp)",353,480,12/2011,2026,2011,2026,,,,,Platform/Chassis,,"F3BE0681E, F3BE3681F",
+59989,7072,"88.52, Platform/Chassis, 8x8/4 (382 KW / 520 hp)",382,520,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE3681E,
+59990,7072,"88.54, Platform/Chassis, 8x8/4 (397 KW / 540 hp)",397,540,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59991,7072,"88.56, Platform/Chassis, 8x8/4 (412 KW / 560 hp)",412,560,12/2011,2026,2011,2026,,,,,Platform/Chassis,,F3BE0681A,
+59992,7073,"42.33, Platform/Chassis, 4X2 (243 KW / 330 hp)",243,330,06/2007,2026,2007,2026,,,,,Platform/Chassis,,F2BE3681B,
+59993,7073,"42.36 T, Truck Tractor, 4X2 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681J,
+59994,7073,"42.36, Platform/Chassis, 4X2 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681J,
+59995,7073,"42.38, Platform/Chassis, 4X2 (272 KW / 370 hp)",272,370,2005,2026,2005,2026,,,,,Platform/Chassis,,8210.42K.,
+59996,7073,"42.40 T, Truck Tractor, 4X2 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681H,
+59997,7073,"42.40, Platform/Chassis, 4X2 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681H,
+59998,7073,"42.41 T, Truck Tractor, 4X2 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681D,
+59999,7073,"42.41, Platform/Chassis, 4X2 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681D,
+60000,7073,"42.42, Platform/Chassis, 4X2 (309 KW / 420 hp)",309,420,2005,2026,2005,2026,,,,,Platform/Chassis,,8210.42L.,
+60001,7073,"42.44 T, Truck Tractor, 4X2 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681G,
+60002,7073,"42.44, Platform/Chassis, 4X2 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681G,
+60003,7073,"42.45 T, Truck Tractor, 4X2 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681D,
+60004,7073,"42.45, Platform/Chassis, 4X2 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681D,
+60005,7073,"42.48 T, Truck Tractor, 4X2 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681F,
+60006,7073,"42.48, Platform/Chassis, 4X2 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60007,7073,"42.50 T, Truck Tractor, 4X2 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681K,
+60008,7073,"42.50, Platform/Chassis, 4X2 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60009,7073,"42.52 T, Truck Tractor, 4X2 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681E,
+60010,7073,"42.56 T, Truck Tractor, 4X2 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681A,
+60011,7073,"44.33, Platform/Chassis, 4X4 (243 KW / 330 hp)",243,330,06/2007,2026,2007,2026,,,,,Platform/Chassis,,F2BE3681B,
+60012,7073,"44.36 T, Truck Tractor, 4X4 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681J,
+60013,7073,"44.36, Platform/Chassis, 4X4 (265 KW / 360 hp)",265,360,06/2007,2026,2007,2026,,,,,Platform/Chassis,,F2BE3681A,
+60014,7073,"44.40 T, Truck Tractor, 4X4 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681H,
+60015,7073,"44.40, 44.41, Platform/Chassis, 4X4 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,Platform/Chassis,,"F3BE0681H, F3BE3681D",
+60016,7073,"44.41 T, Truck Tractor, 4X4 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681D,
+60017,7073,"44.44 T, Truck Tractor, 4X4 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681G,
+60018,7073,"44.44, 44.45, Platform/Chassis, 4X4 (324 KW / 440 hp)",324,440,2005,2026,2005,2026,,,,,Platform/Chassis,,"F3BE0681D, F3BE3681G",
+60019,7073,"44.45 T, Truck Tractor, 4X4 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681D,
+60020,7073,"44.48 T, Truck Tractor, 4X4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681F,
+60021,7073,"44.48, Platform/Chassis, 4X4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60022,7073,"44.50 T, Truck Tractor, 4X4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681K,
+60023,7073,"44.50, Platform/Chassis, 4X4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60024,7073,"44.52 T, Truck Tractor, 4X4 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681E,
+60025,7073,"44.56 T, Truck Tractor, 4X4 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681A,
+60026,7073,"64.36 T, Truck Tractor, 6x4 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681J,
+60027,7073,"64.36, Platform/Chassis, 6x4 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681J,
+60028,7073,"64.40 T, Truck Tractor, 6x4 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681H,
+60029,7073,"64.40, Platform/Chassis, 6x4 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681H,
+60030,7073,"64.41 T, Truck Tractor, 6x4 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681D,
+60031,7073,"64.41, Platform/Chassis, 6x4 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681D,
+60032,7073,"64.42, Platform/Chassis, 6x4 (309 KW / 420 hp)",309,420,2005,2026,2005,2026,,,,,Platform/Chassis,,8210.42L.,
+60033,7073,"64.44 T, Truck Tractor, 6x4 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681G,
+60034,7073,"64.44, Platform/Chassis, 6x4 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681G,
+60035,7073,"64.45 T, Truck Tractor, 6x4 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681D,
+60036,7073,"64.45, Platform/Chassis, 6x4 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681D,
+60037,7073,"64.48 T, Truck Tractor, 6x4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681F,
+60038,7073,"64.48, Platform/Chassis, 6x4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60039,7073,"64.50 T, Truck Tractor, 6x4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681K,
+60040,7073,"64.50, Platform/Chassis, 6x4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60041,7073,"64.52 T, Truck Tractor, 6x4 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681E,
+60042,7073,"64.52, Platform/Chassis, 6x4 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681E,
+60043,7073,"64.56 T, Truck Tractor, 6x4 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681A,
+60044,7073,"64.56, Platform/Chassis, 6x4 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681A,
+60045,7073,"66.36 T, Truck Tractor, 6x6 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681J,
+60046,7073,"66.36, Platform/Chassis, 6x6 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681J,
+60047,7073,"66.40 T, Truck Tractor, 6x6 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681H,
+60048,7073,"66.40, Platform/Chassis, 6x6 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681H,
+60049,7073,"66.41 T, Truck Tractor, 6x6 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681D,
+60050,7073,"66.41, Platform/Chassis, 6x6 (302 KW / 410 hp)",302,410,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681D,
+60051,7073,"66.42, Platform/Chassis, 6x6 (309 KW / 420 hp)",309,420,2005,2026,2005,2026,,,,,Platform/Chassis,,8210.42L.,
+60052,7073,"66.44 T, Truck Tractor, 6x6 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681G,
+60053,7073,"66.44, Platform/Chassis, 6x6 (324 KW / 440 hp)",324,440,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681G,
+60054,7073,"66.45 T, Truck Tractor, 6x6 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681D,
+60055,7073,"66.45, Platform/Chassis, 6x6 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681D,
+60056,7073,"66.48 T, Truck Tractor, 6x6 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681F,
+60057,7073,"66.48, Platform/Chassis, 6x6 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60058,7073,"66.50 T, Truck Tractor, 6x6 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,"Truck Tractor",,F3BE0681K,
+60059,7073,"66.50, Platform/Chassis, 6x6 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60060,7073,"66.52 T, Truck Tractor, 6x6 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681E,
+60061,7073,"66.52, Platform/Chassis, 6x6 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681E,
+60062,7073,"66.54, Platform/Chassis, 6x6 (397 KW / 540 hp)",397,540,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE0681A,
+60063,7073,"66.56 T, Truck Tractor, 6x6 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,"Truck Tractor",,F3BE3681A,
+60064,7073,"66.56, Platform/Chassis, 6x6 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681A,
+60065,7073,"84.36, Platform/Chassis, 8x4/4 (265 KW / 360 hp)",265,360,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681J,
+60066,7073,"84.40, 84.41, Platform/Chassis, 8x4/4 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,Platform/Chassis,,"F3BE0681H, F3BE3681D",
+60067,7073,"84.42, Platform/Chassis, 8x4/4 (309 KW / 420 hp)",309,420,2005,2026,2005,2026,,,,,Platform/Chassis,,8210.42L.,
+60068,7073,"84.44, 84.45, Platform/Chassis, 8x4/4 (324 KW / 440 hp)",324,440,2005,2026,2005,2026,,,,,Platform/Chassis,,"F3BE0681D, F3BE3681G",
+60069,7073,"84.48, Platform/Chassis, 8x4/4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60070,7073,"84.50, Platform/Chassis, 8x4/4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60071,7073,"84.52, Platform/Chassis, 8x4/4 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681E,
+60072,7073,"84.54, Platform/Chassis, 8x4/4 (397 KW / 540 hp)",397,540,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681A,
+60073,7073,"84.56, Platform/Chassis, 8x4/4 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681A,
+60074,7073,"86.40, Platform/Chassis, 8x6/4 (294 KW / 400 hp)",294,400,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681H,
+60075,7073,"86.44, 86.45, Platform/Chassis, 8x6/4 (324 KW / 440 hp)",324,440,2005,2026,2005,2026,,,,,Platform/Chassis,,"F3BE0681D, F3BE3681G",
+60076,7073,"86.48, Platform/Chassis, 8x6/4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60077,7073,"86.50, Platform/Chassis, 8x6/4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60078,7073,"86.52, Platform/Chassis, 8x6/4 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681E,
+60079,7073,"86.54, Platform/Chassis, 8x6/4 (397 KW / 540 hp)",397,540,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681A,
+60080,7073,"86.56, Platform/Chassis, 8x6/4 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681A,
+60081,7073,"88.45, Platform/Chassis, 8x8/4 (330 KW / 450 hp)",330,450,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681D,
+60082,7073,"88.48, Platform/Chassis, 8x8/4 (353 KW / 480 hp)",353,480,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681F,
+60083,7073,"88.50, Platform/Chassis, 8x8/4 (367 KW / 500 hp)",367,500,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681K,
+60084,7073,"88.52, Platform/Chassis, 8x8/4 (382 KW / 520 hp)",382,520,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681E,
+60085,7073,"88.54, Platform/Chassis, 8x8/4 (397 KW / 540 hp)",397,540,2005,2026,2005,2026,,,,,Platform/Chassis,,F3BE0681A,
+60086,7073,"88.56, Platform/Chassis, 8x8/4 (412 KW / 560 hp)",412,560,03/2007,2026,2007,2026,,,,,Platform/Chassis,,F3BE3681A,
+60087,7074,"42.42 T, Truck Tractor, 4X2 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42L.,
+60088,7074,"42.42, Platform/Chassis, 4X2 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42L.,
+60089,7074,"44.34, Platform/Chassis, 4X4 (254 KW / 345 hp)",254,345,1996,2026,1996,2026,,,,,Platform/Chassis,,8460.41K.,
+60090,7074,"44.38 T, Truck Tractor, 4X4 (272 KW / 370 hp)",272,370,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42K.,
+60091,7074,"44.38, Platform/Chassis, 4X4 (272 KW / 370 hp)",272,370,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42K.,
+60092,7074,"44.42 T, Truck Tractor, 4X4 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42L.,
+60093,7074,"44.42, Platform/Chassis, 4X4 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42L.,
+60094,7074,"64.34, Platform/Chassis, 6x4 (254 KW / 345 hp)",254,345,1996,2026,1996,2026,,,,,Platform/Chassis,,8460.41K.,
+60095,7074,"64.38 T, Truck Tractor, 6x4 (272 KW / 370 hp)",272,370,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42K.,
+60096,7074,"64.38, Platform/Chassis, 6x4 (272 KW / 370 hp)",272,370,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42K.,
+60097,7074,"64.42 T, Truck Tractor, 6x4 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42L.,
+60098,7074,"64.42, Platform/Chassis, 6x4 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42L.,
+60099,7074,"64.45 T, Platform/Chassis, 6x4 (324 KW / 440 hp)",324,440,1996,2026,1996,2026,,,,,Platform/Chassis,,8280.42B,
+60100,7074,"64.45, Platform/Chassis, 6x4 (324 KW / 440 hp)",324,440,1996,2026,1996,2026,,,,,Platform/Chassis,,8280.42B,
+60101,7074,"64.47, Platform/Chassis, 6x4 (346 KW / 470 hp)",346,470,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42M,
+60102,7074,"64.52 T, Truck Tractor, 6x4 (378 KW / 514 hp)",378,514,1996,2026,1996,2026,,,,,"Truck Tractor",,"8280.42S. TCA",
+60103,7074,"64.52, Platform/Chassis, 6x4 (378 KW / 514 hp)",378,514,1996,2026,1996,2026,,,,,Platform/Chassis,,"8280.42S. TCA",
+60104,7074,"66.38 T, Truck Tractor, 6x6 (272 KW / 370 hp)",272,370,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42K.,
+60105,7074,"66.38, Platform/Chassis, 6x6 (272 KW / 370 hp)",272,370,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42K.,
+60106,7074,"66.42 T, Truck Tractor, 6x6 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,"Truck Tractor",,8210.42L.,
+60107,7074,"66.42, Platform/Chassis, 6x6 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42L.,
+60108,7074,"66.45 T, Truck Tractor, 6x6 (324 KW / 440 hp)",324,440,1996,2026,1996,2026,,,,,"Truck Tractor",,8280.42B,
+60109,7074,"66.45, Platform/Chassis, 6x6 (324 KW / 440 hp)",324,440,1996,2026,1996,2026,,,,,Platform/Chassis,,8280.42B,
+60110,7074,"66.52 T, Truck Tractor, 6x6 (378 KW / 514 hp)",378,514,1996,2026,1996,2026,,,,,"Truck Tractor",,"8280.42S. TCA",
+60111,7074,"66.52, Platform/Chassis, 6x6 (378 KW / 514 hp)",378,514,1996,2026,1996,2026,,,,,Platform/Chassis,,"8280.42S. TCA",
+60112,7074,"84.47, Platform/Chassis, 8x4 (346 KW / 470 hp)",346,470,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42M,
+60113,7074,"84.52, Platform/Chassis, 8x4 (378 KW / 514 hp)",378,514,1996,2026,1996,2026,,,,,Platform/Chassis,,"8280.42S. TCA",
+60114,7074,"86.42, Platform/Chassis, 8x6/4 (309 KW / 420 hp)",309,420,1996,2026,1996,2026,,,,,Platform/Chassis,,8210.42L.,
+60115,7074,"86.45, Platform/Chassis, 8x6/4 (324 KW / 440 hp)",324,440,1996,2026,1996,2026,,,,,Platform/Chassis,,8280.42B,
+60116,7074,"86.52, Platform/Chassis, 8x6/4 (378 KW / 514 hp)",378,514,1998,2026,1998,2026,,,,,Platform/Chassis,,"8280.42S. TCA",
+60117,7075,"42.36 T, Truck Tractor, 4X2 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681J,
+60118,7075,"42.36, Platform/Chassis, 4X2 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681J,
+60119,7075,"42.40 T, Truck Tractor, 4X2 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681H,
+60120,7075,"42.40, Platform/Chassis, 4X2 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681H,
+60121,7075,"42.45 T, Truck Tractor, 4X2 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681D,
+60122,7075,"42.45, Platform/Chassis, 4X2 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60123,7075,"44.36 T, Truck Tractor, 4X4 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681J,
+60124,7075,"44.36, Platform/Chassis, 4X4 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681J,
+60125,7075,"44.40 T, Truck Tractor, 4X4 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681H,
+60126,7075,"44.40, Platform/Chassis, 4X4 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681H,
+60127,7075,"44.45 T, Truck Tractor, 4X4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681D,
+60128,7075,"44.45, Platform/Chassis, 4X4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60129,7075,"64.36 T, Truck Tractor, 6x4 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681J,
+60130,7075,"64.36, Platform/Chassis, 6x4 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681J,
+60131,7075,"64.40 T, Truck Tractor, 6x4 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681H,
+60132,7075,"64.40, Platform/Chassis, 6x4 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681H,
+60133,7075,"64.45 T, Truck Tractor, 6x4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681D,
+60134,7075,"64.45, Platform/Chassis, 6x4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60135,7075,"64.50 T, Truck Tractor, 6x4 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681F,
+60136,7075,"64.50, Platform/Chassis, 6x4 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681F,
+60137,7075,"66.36 T, Truck Tractor, 6x6 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681J,
+60138,7075,"66.36, Platform/Chassis, 6x6 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681J,
+60139,7075,"66.40 T, Truck Tractor, 6x6 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681H,
+60140,7075,"66.40, Platform/Chassis, 6x6 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681H,
+60141,7075,"66.45 T, Truck Tractor, 6x6 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681D,
+60142,7075,"66.45, Platform/Chassis, 6x6 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60143,7075,"66.50 T, Truck Tractor, 6x6 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,"Truck Tractor",,F3BE0681F,
+60144,7075,"66.50, Platform/Chassis, 6x6 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681F,
+60145,7075,"84.36, Platform/Chassis, 8x4 (265 KW / 360 hp)",265,360,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681J,
+60146,7075,"84.40, Platform/Chassis, 8x4 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681H,
+60147,7075,"84.45, Platform/Chassis, 8x4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60148,7075,"84.50, Platform/Chassis, 8x4 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681F,
+60149,7075,"86.40, Platform/Chassis, 8x6/4 (294 KW / 400 hp)",294,400,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681H,
+60150,7075,"86.45, Platform/Chassis, 8x6/4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60151,7075,"86.50, Platform/Chassis, 8x6/4 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681F,
+60152,7075,"88.45, Platform/Chassis, 8x8/4 (330 KW / 450 hp)",330,450,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681D,
+60153,7075,"88.50, Platform/Chassis, 8x8/4 (367 KW / 500 hp)",367,500,2000,2026,2000,2026,,,,,Platform/Chassis,,F3BE0681F,
+60938,7185,Mandator,,,1990,2026,1990,2026,,,,,,,,
+60939,7185,"Mandator Major Tilt CAB",,,1990,2026,1990,2026,,,,,,,,
+60940,7185,"Marshall Tilt CAB",,,1990,2026,1990,2026,,,,,,,,
+60941,7185,"Mercury Tilt CAB",,,1990,2026,1990,2026,,,,,,,,
+60942,7185,"Monarch Tilt CAB",,,1990,2026,1990,2026,,,,,,,,
+60943,7185,Ranger,,,1990,2026,1990,2026,,,,,,,,
+60944,7185,"Ranger 4M4",,,1990,2026,1990,2026,,,,,,,,
+60945,7185,Reliance,,,1990,2026,1990,2026,,,,,,,,
+60946,7185,Swift,,,1990,2026,1990,2026,,,,,,,,
+60947,7186,"1012, Platform/Chassis, 4X2 (88 KW / 120 hp)",88,120,10/2013,2026,2013,2026,,,,,Platform/Chassis,,,
+60948,7186,"1212, Platform/Chassis, 4X2 (88 KW / 120 hp)",88,120,10/2013,2026,2013,2026,,,,,Platform/Chassis,,,
+60949,7186,"1214, Platform/Chassis, 4X2 (88 KW / 120 hp)",88,120,10/2013,2026,2013,2026,,,,,Platform/Chassis,,,
+60950,7187,"Borderer Tractor T3246Xbl,T3246RR",,,1990,2026,1990,2026,,,,,,,,
+60951,7187,"Borderer Tractor T3446C,T3448XB",,,1990,2026,1990,2026,,,,,,,,
+60952,7187,"Defender Haul L3086C,L3086CL",,,1990,2026,1990,2026,,,,,,,,
+60953,7187,"Defender Haul L3086XL,L3086Xbl",,,1990,2026,1990,2026,,,,,,,,
+60954,7187,"Defender Tipper 2686XB",,,1990,2026,1990,2026,,,,,,,,
+60955,7187,"Defender Tipper S2466X",,,1990,2026,1990,2026,,,,,,,,
+60956,7187,"Defender Tipper S3086C,S3086CL",,,1990,2026,1990,2026,,,,,,,,
+60957,7187,"Defender Tipper S3086Xbl,S3086XB",,,1990,2026,1990,2026,,,,,,,,
+60958,7187,"Searcher Haul 2466X",,,1990,2026,1990,2026,,,,,,,,
+60959,7187,"Searcher Tipper S2466XL",,,1990,2026,1990,2026,,,,,,,,
+60960,7187,"Ventura Tractor T4568XB,T4566C",,,1990,2026,1990,2026,,,,,,,,
+60961,7187,"Ventura Tractor T7566C,T7568XB",,,1990,2026,1990,2026,,,,,,,,
+60962,7188,"D 100, Platform/Chassis, 4X2 (110 KW / 150 hp)",110,150,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-150,
+60963,7188,"D 100, Platform/Chassis, 4X2 (125 KW / 170 hp)",125,170,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-170,
+60964,7188,"D 100.160, Platform/Chassis, 4X2 (117 KW / 160 hp)",117,160,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60965,7188,"D 100.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60966,7188,"D 110.160, Platform/Chassis, 4X2 (117 KW / 160 hp)",117,160,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60967,7188,"D 110.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60968,7188,"D 120, Platform/Chassis, 4X2 (110 KW / 150 hp)",110,150,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-150,
+60969,7188,"D 120, Platform/Chassis, 4X2 (125 KW / 170 hp)",125,170,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-170,
+60970,7188,"D 120.160, Platform/Chassis, 4X2 (117 KW / 160 hp)",117,160,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-160,
+60971,7188,"D 120.160, Platform/Chassis, 4X4 (117 KW / 160 hp)",117,160,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60972,7188,"D 120.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-185,
+60973,7188,"D 120.185, Platform/Chassis, 4X4 (136 KW / 185 hp)",136,185,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-185,
+60974,7188,"D 120.207, Platform/Chassis, 4X2 (152 KW / 207 hp)",152,207,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-207,
+60975,7188,"D 120.207, Platform/Chassis, 4X4 (152 KW / 207 hp)",152,207,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-207,
+60976,7188,"D 60, Platform/Chassis, 4X2 (110 KW / 150 hp)",110,150,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-150,
+60977,7188,"D 60, Platform/Chassis, 4X2 (125 KW / 170 hp)",125,170,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-170,
+60978,7188,"D 60.160, Platform/Chassis, 4X2 (117 KW / 159 hp)",117,159,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60979,7188,"D 60.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60980,7188,"D 65.160, Platform/Chassis, 4X2 (117 KW / 159 hp)",117,159,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60981,7188,"D 65.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60982,7188,"D 70.160, Platform/Chassis, 4X2 (117 KW / 159 hp)",117,159,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60983,7188,"D 70.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60984,7188,"D 75 T, Truck Tractor, 4X2 (110 KW / 150 hp)",110,150,10/2001,2026,2001,2026,,,,,"Truck Tractor",,ISBe-150,
+60985,7188,"D 75 T, Truck Tractor, 4X2 (125 KW / 170 hp)",125,170,10/2001,2026,2001,2026,,,,,"Truck Tractor",,ISBe-170,
+60986,7188,"D 75, Platform/Chassis, 4X2 (110 KW / 150 hp)",110,150,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-150,
+60987,7188,"D 75, Platform/Chassis, 4X2 (125 KW / 170 hp)",125,170,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-170,
+60988,7188,"D 75.160, Platform/Chassis, 4X2 (117 KW / 160 hp)",117,160,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-160,
+60989,7188,"D 75.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-185,
+60990,7188,"D 75.207, Platform/Chassis, 4X2 (152 KW / 207 hp)",152,207,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-207,
+60991,7188,"D 75.62, Platform/Chassis, 4X2 (110 KW / 150 hp)",110,150,2005,2026,2005,2026,,,,,Platform/Chassis,,ISBe-150,
+60992,7188,"D 80.160, Platform/Chassis, 4X2 (117 KW / 159 hp)",117,159,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60993,7188,"D 80.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60994,7188,"D 85.160, Platform/Chassis, 4X2 (117 KW / 159 hp)",117,159,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-160,
+60995,7188,"D 85.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,03/2008,2026,2008,2026,,,,,Platform/Chassis,,ISBe5-185,
+60996,7188,"D 90, Platform/Chassis, 4X2 (110 KW / 150 hp)",110,150,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-150,
+60997,7188,"D 90, Platform/Chassis, 4X2 (125 KW / 170 hp)",125,170,10/2001,2026,2001,2026,,,,,Platform/Chassis,,ISBe-170,
+60998,7188,"D 90.160, Platform/Chassis, 4X2 (117 KW / 160 hp)",117,160,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-160,
+60999,7188,"D 90.185, Platform/Chassis, 4X2 (136 KW / 185 hp)",136,185,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-185,
+61000,7188,"D 90.207, Platform/Chassis, 4X2 (152 KW / 207 hp)",152,207,06/2009,2026,2009,2026,,,,,Platform/Chassis,,ISBe5-207,
+61001,7189,"All 12 V vehicles",,,1990,2026,1990,2026,,,,,,,,
+61002,7190,TL,,,1990,2026,1990,2026,,,,,,,,
+61003,7190,TM,,,1990,2026,1990,2026,,,,,,,,
+62034,7353,"38 Cruiser",,,1990,2026,1990,2026,,,,,,,,
+62035,7354,"30 cruiser",,,1990,2026,1990,2026,,,,,,,,
+62036,7354,40vision,,,1990,2026,1990,2026,,,,,,,,
+62037,7354,"Bavaria 30,33,37,39",,,1990,2026,1990,2026,,,,,,,,
+62038,7355,"34 cruiser",,,1990,2026,1990,2026,,,,,,,,
+62054,7359,"Erma 670",,,1990,2026,1990,2026,,,,,,,,
+62059,7362,"Amel 54 *24V",,,1990,2026,1990,2026,,,,,,,,
+62077,7375,345.0,,,1990,2026,1990,2026,,,,,,,,
+62078,7375,"435 / 495",,,1990,2026,1990,2026,,,,,,,,
+62079,7376,"Comfortina 39",,,1990,2026,1990,2026,,,,,,,,
+62080,7377,"32 CS",,,1990,2026,1990,2026,,,,,,,,
